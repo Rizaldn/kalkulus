@@ -1,0 +1,3428 @@
+1
+00:00:00,000 --> 00:00:01,920
+[S01] Coba lihat benda-benda di sekitarmu.
+
+2
+00:00:02,400 --> 00:00:03,040
+[S01] Gelas,
+
+3
+00:00:03,320 --> 00:00:04,200
+[S01] fas bunga,
+
+4
+00:00:04,580 --> 00:00:05,120
+[S01] mangkuk,
+
+5
+00:00:05,320 --> 00:00:05,960
+[S01] atau kubah.
+
+6
+00:00:06,300 --> 00:00:07,400
+[S01] Bentuknya melengkung,
+
+7
+00:00:07,660 --> 00:00:09,000
+[S01] tetapi punya satu kesamaan.
+
+8
+00:00:09,440 --> 00:00:10,840
+[S01] Kalau diputar pada porosnya,
+
+9
+00:00:11,060 --> 00:00:12,280
+[S01] bentuknya tetap terlihat sama.
+
+10
+00:00:12,980 --> 00:00:13,620
+[S01] Fertanyaannya,
+
+11
+00:00:14,020 --> 00:00:16,060
+[S01] bagaimana cara menghitung volume benda melengkung
+
+12
+00:00:16,060 --> 00:00:16,700
+[S01] seperti ini?
+
+13
+00:00:17,280 --> 00:00:18,800
+[S01] Rumus balok atau tabung saja,
+
+14
+00:00:19,100 --> 00:00:19,980
+[S01] jelas tidak cukup.
+
+15
+00:00:20,320 --> 00:00:21,020
+[S01] Di video ini,
+
+16
+00:00:21,300 --> 00:00:22,980
+[S01] kita akan memakai integral.
+
+17
+00:00:23,480 --> 00:00:23,940
+[S01] Tujuhannya,
+
+18
+00:00:24,040 --> 00:00:25,040
+[S01] bukan menghafal rumus,
+
+19
+00:00:25,280 --> 00:00:27,480
+[S01] tetapi paham dari mana setiap rumus
+
+20
+00:00:27,480 --> 00:00:28,020
+[S01] itu datang.
+
+21
+00:00:29,080 --> 00:00:31,420
+[S02] Kita mulai dari bidang datar.
+
+22
+00:00:31,860 --> 00:00:32,840
+[S02] Garis mendatar ini,
+
+23
+00:00:33,220 --> 00:00:34,040
+[S02] sumbu x,
+
+24
+00:00:34,220 --> 00:00:35,140
+[S02] garis tegak ini,
+
+25
+00:00:35,300 --> 00:00:35,800
+[S02] sumbu y.
+
+26
+00:00:36,200 --> 00:00:38,080
+[S02] Lalu ada sebuah kurva,
+
+27
+00:00:38,440 --> 00:00:40,320
+[S02] y sama dengan fx.
+
+28
+00:00:40,620 --> 00:00:41,220
+[S02] Artinya,
+
+29
+00:00:41,760 --> 00:00:42,980
+[S02] di setiap posisi x,
+
+30
+00:00:43,360 --> 00:00:45,920
+[S02] nilai fx menunjukkan tinggi kurva di
+
+31
+00:00:45,920 --> 00:00:46,460
+[S02] tempat itu.
+
+32
+00:00:47,160 --> 00:00:49,500
+[S02] Daerah yang diarsir ini dibatasi oleh
+
+33
+00:00:49,500 --> 00:00:50,100
+[S02] kurva,
+
+34
+00:00:50,540 --> 00:00:51,320
+[S02] sumbu x,
+
+35
+00:00:51,720 --> 00:00:53,260
+[S02] garis x sama dengan a,
+
+36
+00:00:53,600 --> 00:00:55,060
+[S02] dan garis x sama dengan b.
+
+37
+00:00:55,440 --> 00:00:56,080
+[S02] Daerah ini,
+
+38
+00:00:56,280 --> 00:00:56,760
+[S02] datar,
+
+39
+00:00:57,000 --> 00:00:57,720
+[S02] dua dimensi.
+
+40
+00:00:57,720 --> 00:00:59,120
+[S02] Dia punya luas,
+
+41
+00:00:59,360 --> 00:01:00,640
+[S02] tetapi belum punya volume.
+
+42
+00:01:01,340 --> 00:01:02,140
+[S02] Sekarang,
+
+43
+00:01:02,260 --> 00:01:04,200
+[S02] jadikan sumbu x sebagai poros,
+
+44
+00:01:04,420 --> 00:01:06,860
+[S02] lalu putar daerah tadi satu putaran
+
+45
+00:01:06,860 --> 00:01:07,240
+[S02] penuh,
+
+46
+00:01:07,420 --> 00:01:08,960
+[S02] 360 derajat.
+
+47
+00:01:09,300 --> 00:01:11,200
+[S02] Perhatikan jajak yang ditinggalkannya.
+
+48
+00:01:11,940 --> 00:01:12,160
+[S02] Nah,
+
+49
+00:01:12,660 --> 00:01:14,580
+[S02] ruang yang disapu oleh daerah itu
+
+50
+00:01:14,580 --> 00:01:16,500
+[S02] membentuk benda tiga dimensi.
+
+51
+00:01:16,800 --> 00:01:18,860
+[S02] Inilah yang disebut benda putar.
+
+52
+00:01:19,420 --> 00:01:21,860
+[S02] Garis tempat daerah itu berputar disebut
+
+53
+00:01:21,860 --> 00:01:22,780
+[S02] sumbu putar.
+
+54
+00:01:22,780 --> 00:01:25,480
+[S02] Amati satu titik pada kurva.
+
+55
+00:01:25,860 --> 00:01:26,700
+[S02] Saat berputar,
+
+56
+00:01:26,960 --> 00:01:28,940
+[S02] titik itu bergerak membentuk lingkaran.
+
+57
+00:01:29,240 --> 00:01:31,660
+[S02] Jaraknya ke sumbu putar menjadi jari
+
+58
+00:01:31,660 --> 00:01:32,500
+[S02] -jari lingkaran.
+
+59
+00:01:32,820 --> 00:01:33,100
+[S02] Jadi,
+
+60
+00:01:33,220 --> 00:01:35,020
+[S02] kalau benda ini dipotong tega keluru
+
+61
+00:01:35,020 --> 00:01:35,680
+[S02] sumbu x,
+
+62
+00:01:35,920 --> 00:01:38,900
+[S02] permukaan potongannya yang disebut penampang berbentuk
+
+63
+00:01:38,900 --> 00:01:39,460
+[S02] lingkaran.
+
+64
+00:01:40,640 --> 00:01:41,360
+[S03] Lalu,
+
+65
+00:01:41,600 --> 00:01:42,740
+[S03] berapa volumenya?
+
+66
+00:01:43,260 --> 00:01:44,800
+[S03] Karena sisinya melengkung,
+
+67
+00:01:45,160 --> 00:01:46,980
+[S03] tidak ada rumus bangun ruang biasa
+
+68
+00:01:46,980 --> 00:01:47,920
+[S03] yang langsung cocok.
+
+69
+00:01:47,920 --> 00:01:48,940
+[S03] Triknya,
+
+70
+00:01:49,360 --> 00:01:51,780
+[S03] kita iris benda ini menjadi potongan
+
+71
+00:01:51,780 --> 00:01:52,660
+[S03] -potongan tipis.
+
+72
+00:01:53,160 --> 00:01:56,160
+[S03] Setiap potongan hampir menyurupai tabung pendek,
+
+73
+00:01:56,540 --> 00:01:58,020
+[S03] volumen tabung gampang dihitung,
+
+74
+00:01:58,280 --> 00:02:00,480
+[S03] yaitu luas alas dikali tebal.
+
+75
+00:02:01,140 --> 00:02:03,560
+[S03] Tebal tiap potongan kita sebut delta
+
+76
+00:02:03,560 --> 00:02:04,160
+[S03] x,
+
+77
+00:02:04,400 --> 00:02:07,180
+[S03] artinya selisih atau potongan kecil dari
+
+78
+00:02:07,180 --> 00:02:07,600
+[S03] x.
+
+79
+00:02:08,240 --> 00:02:10,480
+[S03] Kalau volumen semua potongan dijumlahkan,
+
+80
+00:02:10,780 --> 00:02:12,900
+[S03] kita mendapat taksiran volumen benda.
+
+81
+00:02:13,260 --> 00:02:15,460
+[S03] Taksiran karena tepi potongan yang rata
+
+82
+00:02:15,460 --> 00:02:17,040
+[S03] belum pas mengikuti lengkungan.
+
+83
+00:02:17,900 --> 00:02:20,920
+[S03] Sekarang kita buat irisannya makin tipis.
+
+84
+00:02:21,240 --> 00:02:22,180
+[S03] 6 potong,
+
+85
+00:02:22,340 --> 00:02:22,980
+[S03] lalu 12,
+
+86
+00:02:23,500 --> 00:02:24,020
+[S03] 24,
+
+87
+00:02:24,740 --> 00:02:25,280
+[S03] 48.
+
+88
+00:02:26,220 --> 00:02:26,600
+[S03] Lihat,
+
+89
+00:02:27,020 --> 00:02:29,660
+[S03] bentuk tangganya makin halus dan angka
+
+90
+00:02:29,660 --> 00:02:32,040
+[S03] taksirannya makin dekat ke polumen sebenarnya.
+
+91
+00:02:32,520 --> 00:02:34,840
+[S03] Ketika tebal irisan menuju 0 dan
+
+92
+00:02:34,840 --> 00:02:36,680
+[S03] banyaknya irisan menuju tahingga,
+
+93
+00:02:36,960 --> 00:02:38,860
+[S03] penjumlahan itu menjadi integral.
+
+94
+00:02:39,380 --> 00:02:41,660
+[S03] Lambang integral yang panjang ini sebenarnya
+
+95
+00:02:41,660 --> 00:02:43,200
+[S03] berasal dari huruf s,
+
+96
+00:02:43,460 --> 00:02:45,420
+[S03] singkatan dari sum atau jumlah.
+
+97
+00:02:45,420 --> 00:02:47,540
+[S03] Jadi bacanya begini.
+
+98
+00:02:47,920 --> 00:02:50,380
+[S03] Jumlahkan semua volumen super tipis,
+
+99
+00:02:50,560 --> 00:02:52,880
+[S03] DV mulai dari batas A sampai
+
+100
+00:02:52,880 --> 00:02:53,460
+[S03] batas B.
+
+101
+00:02:53,940 --> 00:02:56,460
+[S03] Ingat satu resep ini sepanjang video.
+
+102
+00:02:56,960 --> 00:02:57,460
+[S03] Pertama,
+
+103
+00:02:57,860 --> 00:02:59,220
+[S03] cari volumen satu irisan.
+
+104
+00:02:59,720 --> 00:03:00,060
+[S03] Kedua,
+
+105
+00:03:00,520 --> 00:03:01,220
+[S03] integralkan.
+
+106
+00:03:02,600 --> 00:03:04,820
+[S04] Bentuk irisannya bisa berbeda-beda.
+
+107
+00:03:05,060 --> 00:03:07,760
+[S04] Dan dari situlah lahir 3 metode.
+
+108
+00:03:08,280 --> 00:03:08,740
+[S04] Yang pertama,
+
+109
+00:03:09,300 --> 00:03:10,140
+[S04] metode chakram.
+
+110
+00:03:10,600 --> 00:03:13,620
+[S04] Irisannya seperti coin pipi yang penuh.
+
+111
+00:03:13,620 --> 00:03:14,740
+[S04] Yang kedua,
+
+112
+00:03:15,160 --> 00:03:16,280
+[S04] metode cincin.
+
+113
+00:03:16,680 --> 00:03:19,400
+[S04] Irisannya seperti chakram yang tengahnya berlubang.
+
+114
+00:03:19,940 --> 00:03:20,860
+[S04] Yang ketiga,
+
+115
+00:03:21,480 --> 00:03:22,740
+[S04] metode kulitabung.
+
+116
+00:03:23,200 --> 00:03:26,420
+[S04] Irisannya seperti pipa berdinding sangat tipis.
+
+117
+00:03:26,960 --> 00:03:28,120
+[S04] Kita bahas satu per satu.
+
+118
+00:03:28,520 --> 00:03:30,900
+[S04] Pelan-pelan mulai dari yang paling
+
+119
+00:03:30,900 --> 00:03:31,360
+[S04] sederhana.
+
+120
+00:03:34,110 --> 00:03:36,470
+[S05] Metode chakram dipake ketika ada era
+
+121
+00:03:36,470 --> 00:03:39,170
+[S05] yang diputar menempel penuh pada sumbu
+
+122
+00:03:39,170 --> 00:03:39,590
+[S05] putar.
+
+123
+00:03:39,830 --> 00:03:41,730
+[S05] Karena tidak ada celah benda yang
+
+124
+00:03:41,730 --> 00:03:44,250
+[S05] terbentuk pada tanpa lubang di tengahnya.
+
+125
+00:03:44,250 --> 00:03:45,430
+[S05] Contoh soalnya,
+
+126
+00:03:45,910 --> 00:03:48,010
+[S05] daerah di bawah kurva Y sama
+
+127
+00:03:48,010 --> 00:03:49,390
+[S05] dengan akar X.
+
+128
+00:03:49,630 --> 00:03:51,430
+[S05] Dari X sama dengan 0 sampai
+
+129
+00:03:51,430 --> 00:03:52,810
+[S05] X sama dengan 1.
+
+130
+00:03:53,150 --> 00:03:54,870
+[S05] Diputar mengelilingi sumbu X.
+
+131
+00:03:55,310 --> 00:03:56,390
+[S05] Berapa volumenya?
+
+132
+00:03:57,270 --> 00:03:58,490
+[S05] Kita kenali dulu kurvanya.
+
+133
+00:03:58,990 --> 00:04:00,370
+[S05] Di X sama dengan 0,
+
+134
+00:04:00,490 --> 00:04:01,150
+[S05] tingginya 0.
+
+135
+00:04:01,510 --> 00:04:03,790
+[S05] Di X sama dengan 0,25,
+
+136
+00:04:04,230 --> 00:04:06,830
+[S05] tingginya akar dari 0,25.
+
+137
+00:04:07,150 --> 00:04:08,430
+[S05] Yaitu 0,5.
+
+138
+00:04:08,890 --> 00:04:10,550
+[S05] Dan di X sama dengan 1,
+
+139
+00:04:10,990 --> 00:04:11,850
+[S05] tingginya 1.
+
+140
+00:04:11,850 --> 00:04:14,230
+[S05] Daerah di bawah kurva inilah yang
+
+141
+00:04:14,230 --> 00:04:15,170
+[S05] akan kita putar.
+
+142
+00:04:15,530 --> 00:04:16,610
+[S05] Perhatikan sisi bawahnya.
+
+143
+00:04:16,990 --> 00:04:19,070
+[S05] Menempel tepat pada sumbu X.
+
+144
+00:04:19,390 --> 00:04:20,750
+[S05] Dari ujung ke ujung.
+
+145
+00:04:21,070 --> 00:04:23,130
+[S05] Itu tanda bahwa metode chakram cocok.
+
+146
+00:04:24,250 --> 00:04:27,090
+[S06] Ambil satu irisan vertikal yang sangat
+
+147
+00:04:27,090 --> 00:04:28,490
+[S06] tipis di posisi X.
+
+148
+00:04:28,770 --> 00:04:30,590
+[S06] Lebarnya kita sebut DX.
+
+149
+00:04:31,170 --> 00:04:32,190
+[S06] Saking tipisnya,
+
+150
+00:04:32,570 --> 00:04:34,470
+[S06] tinggi irisan boleh diangkap sama dari
+
+151
+00:04:34,470 --> 00:04:36,210
+[S06] sisi kiri sampai sisi kanan.
+
+152
+00:04:36,650 --> 00:04:38,610
+[S06] Tinggi irisan ini sama dengan tinggi
+
+153
+00:04:38,610 --> 00:04:38,970
+[S06] kurva,
+
+154
+00:04:39,290 --> 00:04:40,790
+[S06] yaitu akar X.
+
+155
+00:04:40,790 --> 00:04:42,270
+[S06] Perhatikan juga arahnya.
+
+156
+00:04:42,730 --> 00:04:45,050
+[S06] Irisan ini berdiri tegak lurus terhadap
+
+157
+00:04:45,050 --> 00:04:45,670
+[S06] sumbu putar.
+
+158
+00:04:45,930 --> 00:04:48,650
+[S06] Artinya membentuk sudut 90 derajat.
+
+159
+00:04:49,170 --> 00:04:49,870
+[S06] Sekarang,
+
+160
+00:04:50,170 --> 00:04:52,410
+[S06] putar hanya irisan ini mengelilingi sumbu
+
+161
+00:04:52,410 --> 00:04:52,730
+[S06] X.
+
+162
+00:04:53,090 --> 00:04:53,890
+[S06] seprempat putaran,
+
+163
+00:04:54,370 --> 00:04:55,230
+[S06] setengah putaran,
+
+164
+00:04:55,590 --> 00:04:56,650
+[S06] tiga perempat putaran,
+
+165
+00:04:57,150 --> 00:04:58,410
+[S06] dan satu putaran penuh.
+
+166
+00:04:58,890 --> 00:05:01,250
+[S06] Jejaknya membentuk lingkaran penuh yang punya
+
+167
+00:05:01,250 --> 00:05:02,330
+[S06] sedikit ketebalan.
+
+168
+00:05:02,590 --> 00:05:04,370
+[S06] Bentuk seperti coin inilah yang kita
+
+169
+00:05:04,370 --> 00:05:05,030
+[S06] sebut chakram.
+
+170
+00:05:05,190 --> 00:05:06,890
+[S06] Atau kalau mau lebih formal,
+
+171
+00:05:07,330 --> 00:05:08,430
+[S06] tabung yang sangat pendek.
+
+172
+00:05:09,690 --> 00:05:11,850
+[S07] Setiap irisan di posisi X yang
+
+173
+00:05:11,850 --> 00:05:14,110
+[S07] berbeda menghasilkan chakramnya sendiri.
+
+174
+00:05:14,530 --> 00:05:16,350
+[S07] Didekat X sama dengan nol,
+
+175
+00:05:16,630 --> 00:05:17,570
+[S07] chakramnya kecil.
+
+176
+00:05:17,850 --> 00:05:18,910
+[S07] Makin ke kanan,
+
+177
+00:05:19,230 --> 00:05:20,510
+[S07] akar X makin besar.
+
+178
+00:05:20,970 --> 00:05:23,030
+[S07] Jadi chakramnya juga makin besar.
+
+179
+00:05:23,690 --> 00:05:26,890
+[S07] Susun banyak chakram merdampingan dan bentuk
+
+180
+00:05:26,890 --> 00:05:28,030
+[S07] bendahnya mulai keliatan.
+
+181
+00:05:28,530 --> 00:05:30,990
+[S07] Awalnya masih bertingkat seperti tangga.
+
+182
+00:05:31,370 --> 00:05:31,930
+[S07] Tetapi,
+
+183
+00:05:32,130 --> 00:05:34,410
+[S07] makin tipis chakramnya dan makin banyak
+
+184
+00:05:34,410 --> 00:05:34,990
+[S07] jumlahnya,
+
+185
+00:05:34,990 --> 00:05:38,230
+[S07] permukaannya makin halus sampai menjadi benda
+
+186
+00:05:38,230 --> 00:05:39,330
+[S07] padat yang mulus,
+
+187
+00:05:39,770 --> 00:05:41,350
+[S07] mirip kubah yang direbahkan.
+
+188
+00:05:42,270 --> 00:05:44,170
+[S08] Kita perbesar satu chakram.
+
+189
+00:05:44,730 --> 00:05:46,870
+[S08] Jari-jari adalah jarak dari pusat
+
+190
+00:05:46,870 --> 00:05:47,890
+[S08] lingkaran ke tepinya.
+
+191
+00:05:48,310 --> 00:05:50,470
+[S08] Pusat chakram ini ada tepat di
+
+192
+00:05:50,470 --> 00:05:52,650
+[S08] sumbu putar dan tepinya ada di
+
+193
+00:05:52,650 --> 00:05:52,950
+[S08] kurva.
+
+194
+00:05:53,350 --> 00:05:55,370
+[S08] Maka jari-jarinya sama dengan akar
+
+195
+00:05:55,370 --> 00:05:55,710
+[S08] X.
+
+196
+00:05:56,530 --> 00:05:57,370
+[S08] Untuk follow me,
+
+197
+00:05:57,610 --> 00:05:58,890
+[S08] kita butuh luas lingkaran,
+
+198
+00:05:59,010 --> 00:06:00,490
+[S08] yaitu PR Quadrat.
+
+199
+00:06:00,790 --> 00:06:02,330
+[S08] Tapi dari mana rumus itu?
+
+200
+00:06:02,330 --> 00:06:04,730
+[S08] Potong lingkaran menjadi juring-juring,
+
+201
+00:06:05,030 --> 00:06:06,090
+[S08] mirip potongan pizza.
+
+202
+00:06:06,830 --> 00:06:08,310
+[S08] Lalu susun berselang seling.
+
+203
+00:06:08,530 --> 00:06:09,750
+[S08] Satu menghadap ke atas,
+
+204
+00:06:09,910 --> 00:06:10,990
+[S08] satu menghadap ke bawah.
+
+205
+00:06:11,350 --> 00:06:12,590
+[S08] Kalau juringnya diperbanyak,
+
+206
+00:06:12,850 --> 00:06:14,870
+[S08] susunan ini makin mirip persegi panjang.
+
+207
+00:06:15,610 --> 00:06:17,150
+[S08] Sekarang ingat RTP.
+
+208
+00:06:17,550 --> 00:06:20,290
+[S08] P adalah keliling-lingkaran dibagi diameternya.
+
+209
+00:06:20,590 --> 00:06:22,450
+[S08] Kira-kira 3,14.
+
+210
+00:06:22,970 --> 00:06:25,710
+[S08] Jadi keliling-lingkaran sama dengan 2PR.
+
+211
+00:06:26,410 --> 00:06:28,610
+[S08] Tinggi persegi panjang tadi mendekati R.
+
+212
+00:06:28,610 --> 00:06:30,670
+[S08] Alasnya hanya setengah keliling.
+
+213
+00:06:31,010 --> 00:06:33,070
+[S08] Karena setengah lengkungan ada di atas
+
+214
+00:06:33,070 --> 00:06:34,310
+[S08] dan setengahnya dibawah.
+
+215
+00:06:34,670 --> 00:06:35,890
+[S08] Jadi alasnya PR.
+
+216
+00:06:36,430 --> 00:06:37,830
+[S08] Alas di kali tinggi.
+
+217
+00:06:38,310 --> 00:06:39,470
+[S08] PR di kali R.
+
+218
+00:06:39,810 --> 00:06:41,330
+[S08] Sama dengan PR Quadrat.
+
+219
+00:06:42,490 --> 00:06:45,330
+[S09] Chakram adalah tabung yang sangat pendek.
+
+220
+00:06:45,750 --> 00:06:47,490
+[S09] Follow me tabung sama dengan luas
+
+221
+00:06:47,490 --> 00:06:48,530
+[S09] alas di kali tebal.
+
+222
+00:06:48,990 --> 00:06:51,230
+[S09] Luas alasnya PR Quadrat.
+
+223
+00:06:51,610 --> 00:06:52,810
+[S09] Tebalnya DX.
+
+224
+00:06:53,530 --> 00:06:55,530
+[S09] Jadi follow me satu chakram kita
+
+225
+00:06:55,530 --> 00:06:56,530
+[S09] sebut DV.
+
+226
+00:06:56,530 --> 00:06:59,670
+[S09] Sama dengan PR Quadrat DX.
+
+227
+00:07:00,710 --> 00:07:03,410
+[S09] Sekarang ganti R dengan akar X.
+
+228
+00:07:03,750 --> 00:07:06,230
+[S09] Akar X yang dikuadratkan kembali menjadi
+
+229
+00:07:06,230 --> 00:07:06,710
+[S09] X.
+
+230
+00:07:07,030 --> 00:07:10,490
+[S09] Jadi DV sama dengan PX DX.
+
+231
+00:07:11,450 --> 00:07:13,850
+[S09] Terakhir jumlahkan semua chakram.
+
+232
+00:07:14,110 --> 00:07:15,870
+[S09] Dari X sama dengan 0 sampai
+
+233
+00:07:15,870 --> 00:07:17,050
+[S09] X sama dengan 1.
+
+234
+00:07:17,490 --> 00:07:19,110
+[S09] Penjumlahan itu adalah integral.
+
+235
+00:07:19,890 --> 00:07:22,170
+[S09] V sama dengan integral dari 0
+
+236
+00:07:22,170 --> 00:07:22,870
+[S09] sampai 1.
+
+237
+00:07:23,110 --> 00:07:25,430
+[S09] P di kali akar X Quadrat.
+
+238
+00:07:25,430 --> 00:07:26,390
+[S09] DX.
+
+239
+00:07:27,430 --> 00:07:30,390
+[S09] Bentuk umumnya V sama dengan P
+
+240
+00:07:30,390 --> 00:07:32,410
+[S09] kali integral dari A sampai B.
+
+241
+00:07:32,750 --> 00:07:34,910
+[S09] FX dikuadratkan DX.
+
+242
+00:07:35,530 --> 00:07:37,350
+[S09] P dan pangkat 2 datang dari
+
+243
+00:07:37,350 --> 00:07:38,170
+[S09] luas lingkaran.
+
+244
+00:07:38,590 --> 00:07:40,550
+[S09] DX datang dari tebal chakram.
+
+245
+00:07:40,890 --> 00:07:42,910
+[S09] Dan batas integral datang dari ujung
+
+246
+00:07:42,910 --> 00:07:44,630
+[S09] kiri dan ujung kanan daerah.
+
+247
+00:07:46,090 --> 00:07:48,290
+[S10] Sekarang kita hitung pelan-pelan.
+
+248
+00:07:48,610 --> 00:07:51,450
+[S10] Mulai dari V sama dengan P
+
+249
+00:07:51,450 --> 00:07:53,450
+[S10] kali integral 0 sampai 1.
+
+250
+00:07:53,450 --> 00:07:55,490
+[S10] Akar X Quadrat DX.
+
+251
+00:07:56,130 --> 00:07:58,390
+[S10] P itu bilang tetap atau konstanta.
+
+252
+00:07:58,650 --> 00:08:00,670
+[S10] Jadi boleh diletakkan di luar integral.
+
+253
+00:08:01,830 --> 00:08:02,790
+[S10] Sedarhanakan dulu.
+
+254
+00:08:03,430 --> 00:08:05,890
+[S10] Akar X Quadrat sama dengan X.
+
+255
+00:08:06,150 --> 00:08:08,270
+[S10] Yang perlu diintegralkan tinggal X.
+
+256
+00:08:09,330 --> 00:08:11,850
+[S10] Mengintegralkan berarti mencari antiturunan.
+
+257
+00:08:12,070 --> 00:08:14,270
+[S10] Yaitu fungsi yang kalau diturunkan menghasilkan
+
+258
+00:08:14,270 --> 00:08:14,690
+[S10] X.
+
+259
+00:08:15,110 --> 00:08:16,270
+[S10] Pake aturan pangkat,
+
+260
+00:08:16,470 --> 00:08:17,750
+[S10] pangkatnya ditambah satu.
+
+261
+00:08:18,090 --> 00:08:19,770
+[S10] Lalu dibagi dengan pangkat yang baru.
+
+262
+00:08:19,770 --> 00:08:22,670
+[S10] Aturan ini berlaku selama pangkatnya bukan
+
+263
+00:08:22,670 --> 00:08:23,410
+[S10] minus 1.
+
+264
+00:08:24,350 --> 00:08:26,530
+[S10] X sama dengan X pangkat satu.
+
+265
+00:08:26,870 --> 00:08:28,030
+[S10] Pangkatnya menjadi dua,
+
+266
+00:08:28,370 --> 00:08:29,090
+[S10] lalu dibagi dua.
+
+267
+00:08:29,570 --> 00:08:31,610
+[S10] Hasilnya X Quadrat per dua.
+
+268
+00:08:32,330 --> 00:08:32,650
+[S10] Check.
+
+269
+00:08:33,110 --> 00:08:35,210
+[S10] Turunan X Quadrat per dua memang
+
+270
+00:08:35,210 --> 00:08:35,690
+[S10] X.
+
+271
+00:08:36,430 --> 00:08:38,650
+[S10] Hasilnya ditulis dalam kurung siku dengan
+
+272
+00:08:38,650 --> 00:08:39,890
+[S10] batas 0 dan 1.
+
+273
+00:08:40,170 --> 00:08:42,790
+[S10] Artinya nilai di batas atas dikurangi
+
+274
+00:08:42,790 --> 00:08:43,890
+[S10] nilai di batas bawah.
+
+275
+00:08:44,350 --> 00:08:46,130
+[S10] Masukkan X sama dengan satu.
+
+276
+00:08:46,590 --> 00:08:47,970
+[S10] Hasilnya satu per dua.
+
+277
+00:08:47,970 --> 00:08:50,270
+[S10] Masukkan X sama dengan nol.
+
+278
+00:08:50,530 --> 00:08:51,570
+[S10] Hasilnya nol.
+
+279
+00:08:52,150 --> 00:08:53,930
+[S10] Satu per dua dikurangi nol,
+
+280
+00:08:54,170 --> 00:08:54,970
+[S10] lalu dikali pi.
+
+281
+00:08:55,690 --> 00:08:56,170
+[S10] Jadi,
+
+282
+00:08:56,550 --> 00:08:57,830
+[S10] volumennya pi per dua.
+
+283
+00:08:58,230 --> 00:09:01,190
+[S10] Kira-kira 1,571 satuan volume.
+
+284
+00:09:01,910 --> 00:09:03,090
+[S10] Masuk akal tidak.
+
+285
+00:09:03,770 --> 00:09:05,310
+[S10] Tabung dengan jari-jari satu dan
+
+286
+00:09:05,310 --> 00:09:05,970
+[S10] panjang satu,
+
+287
+00:09:06,270 --> 00:09:07,150
+[S10] volumenya pi.
+
+288
+00:09:07,670 --> 00:09:09,270
+[S10] Benda kita ada di dalam tabung
+
+289
+00:09:09,270 --> 00:09:09,550
+[S10] itu,
+
+290
+00:09:09,750 --> 00:09:11,570
+[S10] dan volumenya tepat setengahnya.
+
+291
+00:09:12,150 --> 00:09:13,850
+[S10] Dengan cakram berhingga,
+
+292
+00:09:14,190 --> 00:09:16,050
+[S10] jari-jarinya diambil di ujung kanan
+
+293
+00:09:16,050 --> 00:09:16,750
+[S10] tiap irisan.
+
+294
+00:09:16,750 --> 00:09:19,750
+[S10] 4 cakram memberi 1,963.
+
+295
+00:09:20,550 --> 00:09:22,730
+[S10] 10 cakram 1,728.
+
+296
+00:09:23,510 --> 00:09:25,970
+[S10] 100 cakram 1,587.
+
+297
+00:09:26,490 --> 00:09:28,190
+[S10] Terus mendekati pi per dua.
+
+298
+00:09:29,210 --> 00:09:29,970
+[S10] Satu jatatan.
+
+299
+00:09:30,570 --> 00:09:32,350
+[S10] Kalau sumbu putarnya sumbu ye,
+
+300
+00:09:32,750 --> 00:09:33,750
+[S10] irisannya mendatar.
+
+301
+00:09:34,170 --> 00:09:36,990
+[S10] Jari-jarinya geye dan integralnya terhadap
+
+302
+00:09:36,990 --> 00:09:37,250
+[S10] ye.
+
+303
+00:09:37,690 --> 00:09:38,970
+[S10] Ide nya persis sama.
+
+304
+00:09:41,230 --> 00:09:44,270
+[S11] Metode cincin adalah pengembangan dari metode
+
+305
+00:09:44,270 --> 00:09:44,850
+[S11] cakram.
+
+306
+00:09:44,850 --> 00:09:47,730
+[S11] Dipake ketika ada celah antara daerah
+
+307
+00:09:47,730 --> 00:09:50,390
+[S11] dan sumbu putar sehingga bendanya berongga.
+
+308
+00:09:50,870 --> 00:09:51,630
+[S11] Contohnya,
+
+309
+00:09:51,970 --> 00:09:54,070
+[S11] daerah yang dibatasi ye sama dengan
+
+310
+00:09:54,070 --> 00:09:56,590
+[S11] x dan ye sama dengan x²
+
+311
+00:09:56,590 --> 00:09:58,810
+[S11] diputar mengelilingi sumbu x.
+
+312
+00:09:59,210 --> 00:10:00,530
+[S11] Yang satu garis lurus,
+
+313
+00:10:00,850 --> 00:10:02,070
+[S11] yang satu lagi para bola.
+
+314
+00:10:02,690 --> 00:10:03,170
+[S11] Pertama,
+
+315
+00:10:03,650 --> 00:10:04,710
+[S11] cari titik potongnya,
+
+316
+00:10:04,990 --> 00:10:06,770
+[S11] yaitu tempat kedua kurva bertemu.
+
+317
+00:10:06,770 --> 00:10:07,810
+[S11] Sama kan,
+
+318
+00:10:08,230 --> 00:10:10,010
+[S11] x² sama dengan x.
+
+319
+00:10:10,270 --> 00:10:12,210
+[S11] Pindahkan ruas lalu faktorkan.
+
+320
+00:10:12,550 --> 00:10:14,930
+[S11] X dikali x kurang 1 sama
+
+321
+00:10:14,930 --> 00:10:15,550
+[S11] dengan 0.
+
+322
+00:10:15,910 --> 00:10:18,330
+[S11] Jadi x sama dengan 0 atau
+
+323
+00:10:18,330 --> 00:10:19,490
+[S11] x sama dengan 1.
+
+324
+00:10:19,990 --> 00:10:21,870
+[S11] Dua angka ini menjadi batas integral.
+
+325
+00:10:22,630 --> 00:10:23,530
+[S11] Mana yang diatas?
+
+326
+00:10:24,050 --> 00:10:24,350
+[S11] Coba,
+
+327
+00:10:24,850 --> 00:10:26,610
+[S11] x sama dengan 0,5.
+
+328
+00:10:26,890 --> 00:10:28,170
+[S11] Garis memberi 0,5.
+
+329
+00:10:28,510 --> 00:10:30,190
+[S11] Para bola memberi 0,25.
+
+330
+00:10:30,790 --> 00:10:32,810
+[S11] Jadi diantara 0 dan 1,
+
+331
+00:10:33,250 --> 00:10:34,670
+[S11] garis ada diatas para bola.
+
+332
+00:10:34,670 --> 00:10:37,470
+[S11] Daerah diantara keduanya inilah yang diputar.
+
+333
+00:10:37,950 --> 00:10:38,550
+[S11] Perhatikan,
+
+334
+00:10:38,930 --> 00:10:40,890
+[S11] ada celah diantara daerah ini dan
+
+335
+00:10:40,890 --> 00:10:41,490
+[S11] sumbu x.
+
+336
+00:10:41,770 --> 00:10:43,790
+[S11] Celah itu nantinya menjadi rongga.
+
+337
+00:10:45,030 --> 00:10:47,870
+[S12] Ambil irisan vertikal tipis lebar dx.
+
+338
+00:10:48,410 --> 00:10:49,310
+[S12] Sama seperti tadi,
+
+339
+00:10:49,730 --> 00:10:51,590
+[S12] arahnya tegak lurus terhadap sumbu putar.
+
+340
+00:10:51,950 --> 00:10:52,530
+[S12] Bedanya,
+
+341
+00:10:52,870 --> 00:10:54,810
+[S12] kali ini ujung bawah irisan tidak
+
+342
+00:10:54,810 --> 00:10:55,510
+[S12] menyentuh sumbu.
+
+343
+00:10:56,270 --> 00:10:57,330
+[S12] Ada dua jarak penting.
+
+344
+00:10:57,670 --> 00:10:58,110
+[S12] Pertama,
+
+345
+00:10:58,490 --> 00:10:59,130
+[S12] jari-jari luar.
+
+346
+00:10:59,470 --> 00:11:00,830
+[S12] Ditulis air besar x.
+
+347
+00:11:00,830 --> 00:11:03,070
+[S12] Ini jarak dari sumbu putar ke
+
+348
+00:11:03,070 --> 00:11:04,850
+[S12] ujung irisan yang paling jauh.
+
+349
+00:11:04,930 --> 00:11:06,270
+[S12] Ujung itu ada di garis,
+
+350
+00:11:06,510 --> 00:11:08,370
+[S12] jadi air besar x sama dengan
+
+351
+00:11:08,370 --> 00:11:08,850
+[S12] x.
+
+352
+00:11:09,530 --> 00:11:09,890
+[S12] Kedua,
+
+353
+00:11:10,310 --> 00:11:10,930
+[S12] jari-jari dalam.
+
+354
+00:11:11,390 --> 00:11:12,790
+[S12] Ditulis air kecil x.
+
+355
+00:11:13,190 --> 00:11:14,650
+[S12] Ini jarak dari sumbu putar ke
+
+356
+00:11:14,650 --> 00:11:16,030
+[S12] ujung irisan yang paling dekat.
+
+357
+00:11:16,390 --> 00:11:17,750
+[S12] Ujung itu ada di para bola.
+
+358
+00:11:18,110 --> 00:11:20,150
+[S12] Jadi air kecil x sama dengan
+
+359
+00:11:20,150 --> 00:11:20,710
+[S12] x².
+
+360
+00:11:21,570 --> 00:11:22,410
+[S12] Hati-hati di sini.
+
+361
+00:11:22,770 --> 00:11:24,190
+[S12] Dua jari-jari ini sama-sama
+
+362
+00:11:24,190 --> 00:11:25,410
+[S12] diukur dari sumbu putar.
+
+363
+00:11:25,790 --> 00:11:27,550
+[S12] Jari-jari dalam bukan panjang irisanya.
+
+364
+00:11:27,550 --> 00:11:30,170
+[S12] Panjang irisan hanyalah selisi air dan
+
+365
+00:11:30,170 --> 00:11:30,470
+[S12] air.
+
+366
+00:11:31,670 --> 00:11:34,710
+[S13] Putar irisan ini 360°.
+
+367
+00:11:35,310 --> 00:11:37,930
+[S13] Ujung luar menyapu lingkaran besar berjari
+
+368
+00:11:37,930 --> 00:11:38,590
+[S13] -jari air.
+
+369
+00:11:38,870 --> 00:11:41,570
+[S13] Ujung dalam menyapu lingkaran kecil berjari
+
+370
+00:11:41,570 --> 00:11:42,150
+[S13] -jari air.
+
+371
+00:11:43,390 --> 00:11:45,410
+[S13] Bagian di antara dua lingkaran itu
+
+372
+00:11:45,410 --> 00:11:45,810
+[S13] terisi.
+
+373
+00:11:46,250 --> 00:11:48,130
+[S13] Bagian di dalam lingkaran kecil tetap
+
+374
+00:11:48,130 --> 00:11:48,610
+[S13] kosong.
+
+375
+00:11:48,790 --> 00:11:50,830
+[S13] Karena dari awal tidak ada daerah
+
+376
+00:11:50,830 --> 00:11:51,170
+[S13] di sana.
+
+377
+00:11:51,650 --> 00:11:52,310
+[S13] Hasilnya,
+
+378
+00:11:52,570 --> 00:11:54,250
+[S13] chakram yang berlubang di tengah.
+
+379
+00:11:54,470 --> 00:11:55,490
+[S13] Yaitu cincin.
+
+380
+00:11:56,830 --> 00:11:59,290
+[S13] Sekarang putar seluruh daerah.
+
+381
+00:11:59,510 --> 00:12:00,730
+[S13] Terbentuklah benda utuhnya.
+
+382
+00:12:01,070 --> 00:12:03,150
+[S13] Dari luar bentuknya mirip kerucut.
+
+383
+00:12:04,070 --> 00:12:06,690
+[S13] Tetapi mari kita belah dan buang
+
+384
+00:12:06,690 --> 00:12:07,490
+[S13] sebagian bendanya.
+
+385
+00:12:07,870 --> 00:12:09,010
+[S13] Di dalamnya ada rongga.
+
+386
+00:12:09,990 --> 00:12:12,470
+[S13] Dinding luar berasal dari garis y
+
+387
+00:12:12,470 --> 00:12:13,450
+[S13] sama dengan x.
+
+388
+00:12:13,670 --> 00:12:15,770
+[S13] Dinding rongganya berasal dari para bola
+
+389
+00:12:15,770 --> 00:12:17,290
+[S13] y sama dengan x².
+
+390
+00:12:18,510 --> 00:12:20,470
+[S13] Kita intip dari ujung kanan.
+
+391
+00:12:20,810 --> 00:12:22,790
+[S13] Rongga itu terbuka lebar di x
+
+392
+00:12:22,790 --> 00:12:23,590
+[S13] sama dengan 1.
+
+393
+00:12:23,590 --> 00:12:26,150
+[S13] Lalu menyempit sampai ketitik di x
+
+394
+00:12:26,150 --> 00:12:26,890
+[S13] sama dengan 0.
+
+395
+00:12:27,210 --> 00:12:28,030
+[S13] Di kedua ujung,
+
+396
+00:12:28,230 --> 00:12:29,510
+[S13] tebal dindingnya menjadi 0.
+
+397
+00:12:29,730 --> 00:12:31,770
+[S13] Karena di sana kedua kurva bertemu.
+
+398
+00:12:32,890 --> 00:12:36,070
+[S14] Kita lihat penampang satu cincin tepat
+
+399
+00:12:36,070 --> 00:12:36,710
+[S14] dari depan.
+
+400
+00:12:37,170 --> 00:12:39,490
+[S14] Mulai dari lingkaran penuh berjari-jari
+
+401
+00:12:39,490 --> 00:12:40,330
+[S14] air besar.
+
+402
+00:12:40,950 --> 00:12:42,850
+[S14] Luasnya PR².
+
+403
+00:12:43,730 --> 00:12:44,310
+[S14] Lalu,
+
+404
+00:12:44,550 --> 00:12:47,010
+[S14] keluarkan lingkaran berjari-jari air kecil
+
+405
+00:12:47,010 --> 00:12:47,710
+[S14] dari tengahnya.
+
+406
+00:12:48,250 --> 00:12:50,650
+[S14] Luas yang dibuang PR².
+
+407
+00:12:50,650 --> 00:12:53,650
+[S14] Yang tersisa adalah luas cincin.
+
+408
+00:12:54,250 --> 00:12:57,350
+[S14] PR² dikurangi PR².
+
+409
+00:12:57,990 --> 00:12:59,310
+[S14] Pi bisa di faktorkan.
+
+410
+00:12:59,570 --> 00:13:03,090
+[S14] Sehingga asama dengan pi dikali r²
+
+411
+00:13:03,090 --> 00:13:04,550
+[S14] dikurangi r².
+
+412
+00:13:05,390 --> 00:13:06,210
+[S14] Awas,
+
+413
+00:13:06,490 --> 00:13:07,690
+[S14] jebakan yang sering muncul.
+
+414
+00:13:08,190 --> 00:13:10,470
+[S14] Pi dikali r kurang r,
+
+415
+00:13:10,630 --> 00:13:11,570
+[S14] lalu dikwadratkan.
+
+416
+00:13:12,070 --> 00:13:12,530
+[S14] Itu salah.
+
+417
+00:13:13,170 --> 00:13:15,670
+[S14] Rumus itu hanya menghitung luas lingkaran
+
+418
+00:13:15,670 --> 00:13:18,010
+[S14] kecil yang jari-jarinya selebar cincin.
+
+419
+00:13:18,010 --> 00:13:21,050
+[S14] Buktikan dengan angka di X sama
+
+420
+00:13:21,050 --> 00:13:22,370
+[S14] dengan 0,6.
+
+421
+00:13:22,930 --> 00:13:24,830
+[S14] Air sama dengan 0,6.
+
+422
+00:13:25,150 --> 00:13:27,590
+[S14] Air kecil sama dengan 0,36.
+
+423
+00:13:28,470 --> 00:13:31,450
+[S14] Luas yang benar sekitar 0,724.
+
+424
+00:13:32,090 --> 00:13:33,970
+[S14] Rumus yang salah hanya memberi 0
+
+425
+00:13:33,970 --> 00:13:35,510
+[S14] ,181.
+
+426
+00:13:35,870 --> 00:13:36,990
+[S14] Jauh sekali bedanya.
+
+427
+00:13:38,330 --> 00:13:40,990
+[S15] Cincin ini punya ketebalan DX.
+
+428
+00:13:41,550 --> 00:13:42,670
+[S15] Sama seperti chakram,
+
+429
+00:13:42,950 --> 00:13:45,230
+[S15] volume-nya adalah luas penampang dikali
+
+430
+00:13:45,230 --> 00:13:45,710
+[S15] tebal.
+
+431
+00:13:46,710 --> 00:13:47,170
+[S15] Jadi,
+
+432
+00:13:47,590 --> 00:13:50,050
+[S15] volume-1 cincin dv sama dengan
+
+433
+00:13:50,050 --> 00:13:53,650
+[S15] pi dikali r² dikurangi r² dikali
+
+434
+00:13:53,650 --> 00:13:54,010
+[S15] dx.
+
+435
+00:13:54,690 --> 00:13:56,850
+[S15] Jumlahkan semua cincin dari A sampai
+
+436
+00:13:56,850 --> 00:13:59,310
+[S15] B diperoleh rumus metode cincin.
+
+437
+00:13:59,610 --> 00:14:01,990
+[S15] V sama dengan pi kali integral
+
+438
+00:14:01,990 --> 00:14:03,410
+[S15] dari A sampai B,
+
+439
+00:14:03,730 --> 00:14:06,750
+[S15] rx² dikurangi rx² dx.
+
+440
+00:14:07,290 --> 00:14:07,930
+[S15] Syaratnya,
+
+441
+00:14:08,230 --> 00:14:09,870
+[S15] kedua kurva berada di sisi yang
+
+442
+00:14:09,870 --> 00:14:10,810
+[S15] sama dari sumbu.
+
+443
+00:14:11,030 --> 00:14:13,070
+[S15] Dan kurva luar selalu lebih jauh
+
+444
+00:14:13,070 --> 00:14:13,850
+[S15] dari kurva dalam.
+
+445
+00:14:14,850 --> 00:14:15,910
+[S15] Untuk soal kita,
+
+446
+00:14:16,390 --> 00:14:18,110
+[S15] air sama dengan x dan air
+
+447
+00:14:18,110 --> 00:14:19,170
+[S15] sama dengan x².
+
+448
+00:14:19,690 --> 00:14:20,210
+[S15] Perhatikan,
+
+449
+00:14:20,710 --> 00:14:23,690
+[S15] x² yang dikwadratkan lagi menjadi x².
+
+450
+00:14:24,450 --> 00:14:24,990
+[S15] Maka,
+
+451
+00:14:25,510 --> 00:14:27,210
+[S15] V sama dengan pi kali integral
+
+452
+00:14:27,210 --> 00:14:28,550
+[S15] 0 sampai 1,
+
+453
+00:14:28,930 --> 00:14:31,550
+[S15] x² dikurangi x² dx.
+
+454
+00:14:33,310 --> 00:14:36,330
+[S16] Integralkan suku demi suku dengan aturan
+
+455
+00:14:36,330 --> 00:14:36,890
+[S16] pangkat.
+
+456
+00:14:37,350 --> 00:14:41,090
+[S16] Antiturunan x² adalah x² per tiga.
+
+457
+00:14:41,090 --> 00:14:45,600
+[S16] Antiturunan x²4 adalah x²5 per lima.
+
+458
+00:14:45,870 --> 00:14:46,390
+[S16] Jadi,
+
+459
+00:14:46,990 --> 00:14:50,870
+[S16] V sama dengan pi dikali x²3
+
+460
+00:14:50,870 --> 00:14:54,750
+[S16] dikurangi x²5 per lima dengan batas
+
+461
+00:14:54,750 --> 00:14:56,090
+[S16] 0 sampai 1.
+
+462
+00:14:56,530 --> 00:15:00,890
+[S16] Masukkan batas atas x²1 seperti 3
+
+463
+00:15:00,890 --> 00:15:01,690
+[S16] dikurangi 5.
+
+464
+00:15:02,350 --> 00:15:03,090
+[S16] Batas bawah,
+
+465
+00:15:03,330 --> 00:15:05,010
+[S16] x²0 menghasilkan 0.
+
+466
+00:15:05,010 --> 00:15:07,910
+[S16] Samakan penyebutnya menjadi 15.
+
+467
+00:15:08,590 --> 00:15:10,830
+[S16] 5 per lima belas dikurangi 3
+
+468
+00:15:10,830 --> 00:15:11,850
+[S16] per lima belas.
+
+469
+00:15:11,990 --> 00:15:13,990
+[S16] Hasilnya 2 per lima belas.
+
+470
+00:15:14,470 --> 00:15:15,630
+[S16] Kalikan dengan pi.
+
+471
+00:15:16,070 --> 00:15:18,390
+[S16] Volume bendanya 2pi per lima belas.
+
+472
+00:15:18,650 --> 00:15:21,810
+[S16] Kira-kira 0.4191 volume.
+
+473
+00:15:22,470 --> 00:15:23,950
+[S16] Kita cek dengan cara lain.
+
+474
+00:15:24,290 --> 00:15:26,590
+[S16] Volume benda luar dikurangi volume orangga.
+
+475
+00:15:27,010 --> 00:15:28,730
+[S16] Benda luarnya pi per tiga.
+
+476
+00:15:29,210 --> 00:15:30,410
+[S16] Rongganya pi per lima.
+
+477
+00:15:30,750 --> 00:15:32,650
+[S16] Selisihnya 2pi per lima belas.
+
+478
+00:15:33,870 --> 00:15:36,250
+[S16] Bagaimana kalau sumbu putarnya bukan sumbu
+
+479
+00:15:36,250 --> 00:15:36,590
+[S16] x?
+
+480
+00:15:36,830 --> 00:15:38,490
+[S16] Misalnya garis Y sama dengan minu
+
+481
+00:15:38,490 --> 00:15:38,770
+[S16] 1.
+
+482
+00:15:39,330 --> 00:15:41,650
+[S16] Jari-jari tetap diukur dari sumbu
+
+483
+00:15:41,650 --> 00:15:42,150
+[S16] putar.
+
+484
+00:15:42,530 --> 00:15:44,750
+[S16] Jadi R menjadi X tambah 1.
+
+485
+00:15:45,010 --> 00:15:47,510
+[S16] Dan semuanya R menjadi x² tambah
+
+486
+00:15:47,510 --> 00:15:47,830
+[S16] 1.
+
+487
+00:15:48,550 --> 00:15:50,370
+[S16] Kalau sumbu putarnya sumbu Y,
+
+488
+00:15:50,730 --> 00:15:51,650
+[S16] irisannya mendatar.
+
+489
+00:15:52,030 --> 00:15:53,830
+[S16] Jari-jarinya dinyatakan dalam Y.
+
+490
+00:15:54,190 --> 00:15:55,950
+[S16] Dan integralnya memakai deye.
+
+491
+00:15:58,670 --> 00:16:01,910
+[S17] Sekarang metode ketiga yang paling butuh
+
+492
+00:16:01,910 --> 00:16:02,630
+[S17] imaginasi.
+
+493
+00:16:02,630 --> 00:16:04,710
+[S17] Metode kulitabung.
+
+494
+00:16:04,990 --> 00:16:07,930
+[S17] Soalnya daerah yang dibatasi Y sama
+
+495
+00:16:07,930 --> 00:16:10,950
+[S17] dengan 2x² dikurangi X pangka 3.
+
+496
+00:16:11,370 --> 00:16:13,870
+[S17] Dan Y sama dengan 0 diputar
+
+497
+00:16:13,870 --> 00:16:15,630
+[S17] mengelilingi sumbu Y.
+
+498
+00:16:16,310 --> 00:16:18,250
+[S17] Perhatikan 2 hal baru.
+
+499
+00:16:18,670 --> 00:16:20,470
+[S17] Kurvanya berbentuk bukit.
+
+500
+00:16:20,790 --> 00:16:22,970
+[S17] Dan sumbu putarnya sekarang garis yang
+
+501
+00:16:22,970 --> 00:16:23,430
+[S17] tegak.
+
+502
+00:16:24,030 --> 00:16:26,450
+[S17] Cari titik potong dengan Y sama
+
+503
+00:16:26,450 --> 00:16:27,130
+[S17] dengan 0.
+
+504
+00:16:27,630 --> 00:16:30,490
+[S17] 2x² dikurangi X pangka 3 sama
+
+505
+00:16:30,490 --> 00:16:31,150
+[S17] dengan 0.
+
+506
+00:16:31,150 --> 00:16:35,450
+[S17] Faktorkan X² dikali 2 kurang X
+
+507
+00:16:35,450 --> 00:16:36,390
+[S17] sama dengan 0.
+
+508
+00:16:36,710 --> 00:16:39,110
+[S17] Jadi X sama dengan 0 atau
+
+509
+00:16:39,110 --> 00:16:40,490
+[S17] X sama dengan 2.
+
+510
+00:16:41,170 --> 00:16:43,710
+[S17] Daerahnya membentang dari 0 sampai 2.
+
+511
+00:16:44,110 --> 00:16:46,250
+[S17] Puncak bukitnya ada di X sama
+
+512
+00:16:46,250 --> 00:16:47,550
+[S17] dengan 4 per 3.
+
+513
+00:16:47,810 --> 00:16:50,350
+[S17] Dengan tinggi sekitar 1,19.
+
+514
+00:16:52,050 --> 00:16:54,130
+[S18] Coba dulu metode cincin.
+
+515
+00:16:54,490 --> 00:16:56,550
+[S18] Irisannya harus tegak lurus terhadap sumbu
+
+516
+00:16:56,550 --> 00:16:56,890
+[S18] putar.
+
+517
+00:16:57,310 --> 00:16:58,490
+[S18] Karena sumbunya tegak,
+
+518
+00:16:58,690 --> 00:16:59,830
+[S18] irisannya mendatar.
+
+519
+00:16:59,830 --> 00:17:01,750
+[S18] Lihat ujung-ujungnya.
+
+520
+00:17:02,130 --> 00:17:04,130
+[S18] Ujung kiri dan ujung kanan irisan
+
+521
+00:17:04,130 --> 00:17:06,370
+[S18] sama-sama berada pada kurva yang
+
+522
+00:17:06,370 --> 00:17:06,630
+[S18] sama.
+
+523
+00:17:07,290 --> 00:17:09,350
+[S18] Jari-jari dalam adalah X di
+
+524
+00:17:09,350 --> 00:17:09,930
+[S18] sisi kiri.
+
+525
+00:17:10,450 --> 00:17:12,190
+[S18] Jari-jari luar adalah X di
+
+526
+00:17:12,190 --> 00:17:12,730
+[S18] sisi kanan.
+
+527
+00:17:13,310 --> 00:17:14,330
+[S18] Untuk mendapatkannya,
+
+528
+00:17:14,650 --> 00:17:16,610
+[S18] kita harus menyatakan X dalam Y
+
+529
+00:17:16,610 --> 00:17:18,330
+[S18] dari persamaan pangka 3 ini.
+
+530
+00:17:18,830 --> 00:17:21,110
+[S18] Bisa tetapi rumit sekali.
+
+531
+00:17:21,890 --> 00:17:23,690
+[S18] Jadi kita ganti strategi.
+
+532
+00:17:23,690 --> 00:17:25,810
+[S18] Daripada mengiris tegak lurus sumbu,
+
+533
+00:17:26,070 --> 00:17:28,190
+[S18] kita buat irisan vertikal yang sejajar
+
+534
+00:17:28,190 --> 00:17:29,010
+[S18] dengan sumbu putar.
+
+535
+00:17:30,410 --> 00:17:33,050
+[S19] Inilah irisan vertikal tipis di posisi
+
+536
+00:17:33,050 --> 00:17:35,050
+[S19] X dengan lebar DX.
+
+537
+00:17:35,770 --> 00:17:37,410
+[S19] Ada 3 ukuran yang perlu dicatat.
+
+538
+00:17:37,970 --> 00:17:38,390
+[S19] Pertama,
+
+539
+00:17:38,910 --> 00:17:40,490
+[S19] jarak irisan ke sumbu Y.
+
+540
+00:17:40,950 --> 00:17:42,450
+[S19] Jarak ini nanti menjadi jari-jari.
+
+541
+00:17:42,770 --> 00:17:44,190
+[S19] Besarnya persis X,
+
+542
+00:17:44,430 --> 00:17:46,230
+[S19] jadi R sama dengan X.
+
+543
+00:17:46,850 --> 00:17:47,210
+[S19] Kedua,
+
+544
+00:17:47,730 --> 00:17:48,470
+[S19] tinggi irisan.
+
+545
+00:17:49,070 --> 00:17:50,530
+[S19] Dia berdiri dari Y sama dengan
+
+546
+00:17:50,530 --> 00:17:52,270
+[S19] 0 sampai menyentuh kurva.
+
+547
+00:17:52,270 --> 00:17:55,230
+[S19] Jadi H sama dengan 2x² di
+
+548
+00:17:55,230 --> 00:17:56,570
+[S19] kurangi X pangka 3.
+
+549
+00:17:57,130 --> 00:17:57,690
+[S19] Ketiga,
+
+550
+00:17:57,970 --> 00:17:58,590
+[S19] ketebalannya,
+
+551
+00:17:58,830 --> 00:17:59,870
+[S19] yaitu DX.
+
+552
+00:18:00,590 --> 00:18:01,750
+[S19] Coba geser irisannya.
+
+553
+00:18:02,190 --> 00:18:03,990
+[S19] Jari-jari dan tingginya ikut berubah.
+
+554
+00:18:04,370 --> 00:18:06,110
+[S19] Keduanya bergantung pada X.
+
+555
+00:18:06,530 --> 00:18:06,930
+[S19] Misalnya,
+
+556
+00:18:07,450 --> 00:18:09,150
+[S19] di X sama dengan 1.2,
+
+557
+00:18:09,410 --> 00:18:11,870
+[S19] jari-jarinya 1.2 dan tingginya
+
+558
+00:18:11,870 --> 00:18:13,410
+[S19] 1.152.
+
+559
+00:18:14,970 --> 00:18:15,770
+[S20] Sekarang,
+
+560
+00:18:16,050 --> 00:18:18,570
+[S20] putar irisan ini mengelilingi sumbu Y.
+
+561
+00:18:19,250 --> 00:18:21,030
+[S20] Jaraknya ke sumbu tidak berubah.
+
+562
+00:18:21,030 --> 00:18:23,030
+[S20] Tingginya juga tidak berubah.
+
+563
+00:18:23,490 --> 00:18:26,330
+[S20] Dia menyapus sebuah dinding yang melingkar
+
+564
+00:18:26,330 --> 00:18:26,790
+[S20] sumbu.
+
+565
+00:18:27,850 --> 00:18:28,770
+[S20] Hasilnya,
+
+566
+00:18:29,650 --> 00:18:32,010
+[S20] tabung berdinding sangat tipis.
+
+567
+00:18:32,250 --> 00:18:33,190
+[S20] Kosong di tengah,
+
+568
+00:18:33,510 --> 00:18:35,310
+[S20] terbuka di atas dan dibawah.
+
+569
+00:18:35,770 --> 00:18:37,930
+[S20] Inilah kulit tabung.
+
+570
+00:18:38,670 --> 00:18:40,050
+[S20] Lihat dari atas.
+
+571
+00:18:40,650 --> 00:18:42,530
+[S20] Jarak dari sumbu ke dinding adalah
+
+572
+00:18:42,530 --> 00:18:43,030
+[S20] R.
+
+573
+00:18:43,430 --> 00:18:45,250
+[S20] Dan tebal dindingnya DX.
+
+574
+00:18:46,010 --> 00:18:46,730
+[S20] Dari samping,
+
+575
+00:18:47,090 --> 00:18:48,130
+[S20] tinggi dindingnya H.
+
+576
+00:18:48,970 --> 00:18:51,790
+[S20] Irisan di posisi lain menghasilkan kulit
+
+577
+00:18:51,790 --> 00:18:52,110
+[S20] lain.
+
+578
+00:18:52,570 --> 00:18:53,510
+[S20] Yang dekat sumbu,
+
+579
+00:18:53,930 --> 00:18:54,510
+[S20] ramping,
+
+580
+00:18:54,830 --> 00:18:55,870
+[S20] yang jauh lebih lebar,
+
+581
+00:18:56,250 --> 00:18:57,950
+[S20] dengan tinggi mengikuti kurva.
+
+582
+00:18:59,030 --> 00:19:01,390
+[S20] Semua kulit tersusun berlapis,
+
+583
+00:19:01,630 --> 00:19:03,430
+[S20] seperti lapisan bawang bombai.
+
+584
+00:19:04,210 --> 00:19:05,490
+[S20] Makin tipis kulitnya,
+
+585
+00:19:05,870 --> 00:19:07,810
+[S20] makin mirip susunan itu dengan benda
+
+586
+00:19:07,810 --> 00:19:08,330
+[S20] aslinya.
+
+587
+00:19:08,770 --> 00:19:11,290
+[S20] Sebuah kubah dengan cekungan di tengah.
+
+588
+00:19:12,290 --> 00:19:14,030
+[S21] Ini bagian terpentingnya.
+
+589
+00:19:14,030 --> 00:19:16,690
+[S21] Berapa volume satu kulit tabung,
+
+590
+00:19:16,950 --> 00:19:19,150
+[S21] kita ambil satu dan perhatikan baik
+
+591
+00:19:19,150 --> 00:19:19,410
+[S21] -baik.
+
+592
+00:19:20,070 --> 00:19:22,510
+[S21] Tandai tepi lingkaran bagian atas.
+
+593
+00:19:22,890 --> 00:19:24,590
+[S21] Lingkaran itu berjari-jari R.
+
+594
+00:19:25,090 --> 00:19:25,890
+[S21] Sekarang,
+
+595
+00:19:26,130 --> 00:19:28,270
+[S21] belah dindingnya lurus dari atas ke
+
+596
+00:19:28,270 --> 00:19:28,590
+[S21] bawah.
+
+597
+00:19:29,130 --> 00:19:30,610
+[S21] Buka perlahan,
+
+598
+00:19:30,850 --> 00:19:32,310
+[S21] lalu bentangkan sampai rata.
+
+599
+00:19:33,010 --> 00:19:34,370
+[S21] Dinding yang tadinya melengkung,
+
+600
+00:19:34,710 --> 00:19:36,650
+[S21] berubah menjadi lembaran persegi panjang yang
+
+601
+00:19:36,650 --> 00:19:38,890
+[S21] tipis mirip sebuah balak pipih.
+
+602
+00:19:40,090 --> 00:19:42,070
+[S22] Dari mana panjang lembaran ini?
+
+603
+00:19:42,490 --> 00:19:43,690
+[S22] Kita gulung lagi sebentar.
+
+604
+00:19:44,210 --> 00:19:46,830
+[S22] Tepi lembaran tadi adalah lingkaran berjari
+
+605
+00:19:46,830 --> 00:19:47,450
+[S22] -jari R.
+
+606
+00:19:47,770 --> 00:19:50,030
+[S22] Panjang satu lingkaran disebut keliling,
+
+607
+00:19:50,330 --> 00:19:51,690
+[S22] yaitu 2PR.
+
+608
+00:19:52,130 --> 00:19:52,930
+[S22] Saat diluruskan,
+
+609
+00:19:53,150 --> 00:19:54,110
+[S22] panjangnya tetap.
+
+610
+00:19:54,250 --> 00:19:57,110
+[S22] Jadi panjang lembaran sama dengan 2PR.
+
+611
+00:19:57,890 --> 00:20:00,070
+[S22] Tingginya tidak berubah selama dibentangkan,
+
+612
+00:20:00,310 --> 00:20:01,030
+[S22] tetap H.
+
+613
+00:20:01,490 --> 00:20:03,730
+[S22] Dan tebalnya adalah lebar irisan semula,
+
+614
+00:20:04,070 --> 00:20:04,410
+[S22] DX.
+
+615
+00:20:05,410 --> 00:20:08,150
+[S22] Volume balok adalah panjang dikali tinggi
+
+616
+00:20:08,150 --> 00:20:08,850
+[S22] dikali tebal.
+
+617
+00:20:09,150 --> 00:20:11,050
+[S22] Maka volume 1 kulit tabung,
+
+618
+00:20:11,230 --> 00:20:14,210
+[S22] DV sama dengan 2PR dikali H
+
+619
+00:20:14,210 --> 00:20:14,910
+[S22] dikali DX.
+
+620
+00:20:15,630 --> 00:20:16,910
+[S22] Mungkin kamu bertanya,
+
+621
+00:20:17,390 --> 00:20:19,450
+[S22] bukankah lingkaran luar sedikit lebih panjang
+
+622
+00:20:19,450 --> 00:20:20,510
+[S22] daripada lingkaran dalam?
+
+623
+00:20:21,030 --> 00:20:21,650
+[S22] Betul.
+
+624
+00:20:22,110 --> 00:20:23,190
+[S22] Mari cek secara tepat,
+
+625
+00:20:23,470 --> 00:20:24,670
+[S22] seperti metode cincin.
+
+626
+00:20:25,070 --> 00:20:27,610
+[S22] Volume kulit sama dengan Pi dikali
+
+627
+00:20:27,610 --> 00:20:29,930
+[S22] R luar quadrat dikurangi R dalam
+
+628
+00:20:29,930 --> 00:20:31,190
+[S22] quadrat dikali H.
+
+629
+00:20:31,190 --> 00:20:34,930
+[S22] Faktorkan selisih quadratnya menjadi R luar
+
+630
+00:20:34,930 --> 00:20:37,170
+[S22] tambah R dalam dikali R luar
+
+631
+00:20:37,170 --> 00:20:38,250
+[S22] kurang R dalam.
+
+632
+00:20:38,610 --> 00:20:39,310
+[S22] Sekarang,
+
+633
+00:20:39,350 --> 00:20:41,710
+[S22] misalkan R adalah rata-rata keduanya.
+
+634
+00:20:42,070 --> 00:20:45,410
+[S22] Maka jumlahnya 2R dan selisihnya tebal
+
+635
+00:20:45,410 --> 00:20:45,750
+[S22] dinding,
+
+636
+00:20:46,010 --> 00:20:46,210
+[S22] DX.
+
+637
+00:20:47,330 --> 00:20:50,550
+[S22] Hasilnya tepat 2PR dikali H dikali
+
+638
+00:20:50,550 --> 00:20:51,030
+[S22] DX.
+
+639
+00:20:51,430 --> 00:20:53,590
+[S22] Jadi rumus tadi bukan sekadar kira
+
+640
+00:20:53,590 --> 00:20:53,850
+[S22] -kira.
+
+641
+00:20:54,190 --> 00:20:56,330
+[S22] Asalkan R diukur sampai ke tengah
+
+642
+00:20:56,330 --> 00:20:56,570
+[S22] dinding.
+
+643
+00:20:58,490 --> 00:21:00,630
+[S23] Sekarang isi dengan data soal.
+
+644
+00:21:00,630 --> 00:21:02,470
+[S23] Jadi jarinya X,
+
+645
+00:21:02,810 --> 00:21:05,510
+[S23] tingginya 2X quadrat dikurangi X pangka
+
+646
+00:21:05,510 --> 00:21:05,890
+[S23] 3,
+
+647
+00:21:06,350 --> 00:21:07,330
+[S23] tebalnya DX.
+
+648
+00:21:08,110 --> 00:21:10,830
+[S23] Volume satu kulit menjadi DV sama
+
+649
+00:21:10,830 --> 00:21:14,550
+[S23] dengan 2PX dikali 2X quadrat dikurangi
+
+650
+00:21:14,550 --> 00:21:15,490
+[S23] X pangka 3,
+
+651
+00:21:15,870 --> 00:21:16,290
+[S23] DX.
+
+652
+00:21:17,130 --> 00:21:18,450
+[S23] Jumlahkan semua kulit,
+
+653
+00:21:18,570 --> 00:21:20,730
+[S23] mulai dari yang paling dalam DX
+
+654
+00:21:20,730 --> 00:21:22,850
+[S23] sama dengan 0 sampai yang paling
+
+655
+00:21:22,850 --> 00:21:24,430
+[S23] luar DX sama dengan 2.
+
+656
+00:21:25,150 --> 00:21:26,730
+[S23] Kenapa bukan dari minus 2 sampai
+
+657
+00:21:26,730 --> 00:21:27,050
+[S23] 2?
+
+658
+00:21:27,050 --> 00:21:29,830
+[S23] Karena satu putaran penuh dari daerah
+
+659
+00:21:29,830 --> 00:21:31,930
+[S23] di sisi kanan sudah mencakup sisi
+
+660
+00:21:31,930 --> 00:21:32,230
+[S23] kiri.
+
+661
+00:21:32,590 --> 00:21:34,130
+[S23] Sisi kiri itu hasil putaran,
+
+662
+00:21:34,450 --> 00:21:35,290
+[S23] bukan daerah baru.
+
+663
+00:21:35,770 --> 00:21:36,850
+[S23] Kalau dimasukkan lagi,
+
+664
+00:21:37,150 --> 00:21:38,630
+[S23] volumenya terhitung dua kali.
+
+665
+00:21:39,270 --> 00:21:39,910
+[S23] Jadi,
+
+666
+00:21:40,570 --> 00:21:42,670
+[S23] V sama dengan integral dari 0
+
+667
+00:21:42,670 --> 00:21:43,310
+[S23] sampai 2,
+
+668
+00:21:43,710 --> 00:21:47,270
+[S23] 2PX dikali 2X quadrat dikurangi X
+
+669
+00:21:47,270 --> 00:21:47,890
+[S23] pangka 3,
+
+670
+00:21:48,170 --> 00:21:48,570
+[S23] DX.
+
+671
+00:21:49,430 --> 00:21:50,410
+[S23] Bentuk umumnya,
+
+672
+00:21:50,770 --> 00:21:53,170
+[S23] V sama dengan integral dari A
+
+673
+00:21:53,170 --> 00:21:53,770
+[S23] sampai B,
+
+674
+00:21:54,090 --> 00:21:57,950
+[S23] 2PX FX DX dengan A tidak
+
+675
+00:21:57,950 --> 00:21:58,450
+[S23] negatif.
+
+676
+00:21:58,770 --> 00:22:00,310
+[S23] 2PX itu keliling,
+
+677
+00:22:00,670 --> 00:22:03,010
+[S23] FX tinggi dan DX tebal.
+
+678
+00:22:04,410 --> 00:22:05,810
+[S24] Itahitung pelan-pelan.
+
+679
+00:22:06,190 --> 00:22:06,710
+[S24] Pertama,
+
+680
+00:22:07,190 --> 00:22:09,890
+[S24] keluarkan konstanta 2P dari integral.
+
+681
+00:22:10,810 --> 00:22:11,650
+[S24] Lalu,
+
+682
+00:22:11,730 --> 00:22:13,330
+[S24] kalikan X ke dalam korung.
+
+683
+00:22:13,750 --> 00:22:16,870
+[S24] X kali 2X quadrat menjadi 2X
+
+684
+00:22:16,870 --> 00:22:17,410
+[S24] pangka 3.
+
+685
+00:22:17,410 --> 00:22:20,250
+[S24] X kali X pangka 3 menjadi
+
+686
+00:22:20,250 --> 00:22:21,570
+[S24] X pangkat 4.
+
+687
+00:22:22,630 --> 00:22:23,430
+[S24] Sekarang,
+
+688
+00:22:23,510 --> 00:22:26,630
+[S24] integralnya 2P kali integral 0 sampai
+
+689
+00:22:26,630 --> 00:22:26,970
+[S24] 2,
+
+690
+00:22:27,330 --> 00:22:29,970
+[S24] 2X pangka 3 dikurangi X pangkat
+
+691
+00:22:29,970 --> 00:22:30,670
+[S24] 4 DX.
+
+692
+00:22:31,510 --> 00:22:35,070
+[S24] Antiturunan 2X pangka 3 adalah 2X
+
+693
+00:22:35,070 --> 00:22:36,370
+[S24] pangkat 4 per 4.
+
+694
+00:22:36,810 --> 00:22:39,670
+[S24] Disederhanakan menjadi X pangkat 4 per
+
+695
+00:22:39,670 --> 00:22:39,950
+[S24] 2.
+
+696
+00:22:40,650 --> 00:22:43,490
+[S24] Antiturunan X pangkat 4 adalah X
+
+697
+00:22:43,490 --> 00:22:44,830
+[S24] pangkat 5 per 5.
+
+698
+00:22:44,830 --> 00:22:45,790
+[S24] Jadi,
+
+699
+00:22:46,050 --> 00:22:48,590
+[S24] V sama dengan 2P dikali X
+
+700
+00:22:48,590 --> 00:22:51,270
+[S24] pangkat 4 per 2 dikurangi X
+
+701
+00:22:51,270 --> 00:22:53,370
+[S24] pangkat 5 per 5 dari 0
+
+702
+00:22:53,370 --> 00:22:54,030
+[S24] sampai 2.
+
+703
+00:22:54,730 --> 00:22:56,670
+[S24] Masukkan X sama dengan 2.
+
+704
+00:22:57,150 --> 00:22:58,890
+[S24] 2 pangkat 4 itu 16,
+
+705
+00:22:59,490 --> 00:23:01,010
+[S24] dibagi 2 menjadi 8.
+
+706
+00:23:01,590 --> 00:23:03,650
+[S24] 2 pangkat 5 itu 32,
+
+707
+00:23:04,210 --> 00:23:06,570
+[S24] dibagi 5 menjadi 32 per 5.
+
+708
+00:23:07,190 --> 00:23:08,950
+[S24] Batas bawah menghasilkan 0.
+
+709
+00:23:09,590 --> 00:23:12,210
+[S24] 8 sama dengan 40 per 5.
+
+710
+00:23:12,210 --> 00:23:15,350
+[S24] 40 per 5 dikurangi 32 per
+
+711
+00:23:15,350 --> 00:23:17,510
+[S24] 5 sama dengan 8 per 5.
+
+712
+00:23:17,890 --> 00:23:18,650
+[S24] Terakhir,
+
+713
+00:23:18,950 --> 00:23:21,650
+[S24] 2P dikali 8 per 5 hasilnya
+
+714
+00:23:21,650 --> 00:23:23,050
+[S24] 16P per 5.
+
+715
+00:23:23,510 --> 00:23:24,490
+[S24] Itulah volume-nya.
+
+716
+00:23:24,810 --> 00:23:27,510
+[S24] Kira-kira 10,05 satuan volume.
+
+717
+00:23:28,090 --> 00:23:29,950
+[S24] Cek dengan kulit berhingga.
+
+718
+00:23:30,270 --> 00:23:32,210
+[S24] Jari-jari diambil di tengah tiap
+
+719
+00:23:32,210 --> 00:23:32,570
+[S24] irisan.
+
+720
+00:23:33,230 --> 00:23:35,490
+[S24] 4 kulit memberi 10,55.
+
+721
+00:23:36,130 --> 00:23:38,010
+[S24] 8 kulit 10,18.
+
+722
+00:23:38,890 --> 00:23:40,890
+[S24] 40 kulit 10,06.
+
+723
+00:23:40,890 --> 00:23:42,450
+[S24] Mendekati hasil kita.
+
+724
+00:23:43,290 --> 00:23:45,150
+[S24] Kalau sumbu putarnya sumbu X,
+
+725
+00:23:45,410 --> 00:23:46,190
+[S24] kulitnya rebah.
+
+726
+00:23:46,550 --> 00:23:47,910
+[S24] Jari-jarinya Y.
+
+727
+00:23:48,290 --> 00:23:49,490
+[S24] Tingginya G,
+
+728
+00:23:49,890 --> 00:23:49,970
+[S24] Y.
+
+729
+00:23:50,330 --> 00:23:51,530
+[S24] Dan tebalnya D,
+
+730
+00:23:51,870 --> 00:23:51,950
+[S24] Y.
+
+731
+00:23:54,470 --> 00:23:56,450
+[S25] Sekarang kita jajarkan ketiganya.
+
+732
+00:23:57,010 --> 00:23:57,910
+[S25] Sebelum diputar,
+
+733
+00:23:58,210 --> 00:24:00,710
+[S25] ketiganya sama-sama persegi panjang tipis.
+
+734
+00:24:01,070 --> 00:24:04,010
+[S25] Bedanya ada pada posisinya terhadap sumbu
+
+735
+00:24:04,010 --> 00:24:04,390
+[S25] putar.
+
+736
+00:24:05,310 --> 00:24:06,190
+[S25] Pada chakram,
+
+737
+00:24:06,610 --> 00:24:07,910
+[S25] irisan menempel pada sumbu.
+
+738
+00:24:08,350 --> 00:24:09,290
+[S25] Pada cincin,
+
+739
+00:24:09,630 --> 00:24:11,790
+[S25] ada celah antara irisan dan sumbu.
+
+740
+00:24:11,790 --> 00:24:13,950
+[S25] Keduanya tegak lurus sumbu putar.
+
+741
+00:24:14,650 --> 00:24:15,650
+[S25] Pada kulit tabung,
+
+742
+00:24:15,910 --> 00:24:18,010
+[S25] irisan berdiri sejajar dengan sumbu.
+
+743
+00:24:18,790 --> 00:24:20,290
+[S25] Putar ketiganya bersamaan.
+
+744
+00:24:20,950 --> 00:24:22,430
+[S25] Hasilnya chakram penuh,
+
+745
+00:24:22,730 --> 00:24:24,510
+[S25] cincin berlubang dan kulit tabung.
+
+746
+00:24:25,150 --> 00:24:26,130
+[S25] Soal lubang,
+
+747
+00:24:26,450 --> 00:24:28,090
+[S25] bendanya chakram padat.
+
+748
+00:24:28,450 --> 00:24:30,130
+[S25] Bendanya cincin berongga.
+
+749
+00:24:30,630 --> 00:24:32,350
+[S25] Satu kulit tabung memang selalu kosong
+
+750
+00:24:32,350 --> 00:24:32,870
+[S25] di tengah.
+
+751
+00:24:33,170 --> 00:24:35,390
+[S25] Tetapi gabungan semua kulit bisa membentuk
+
+752
+00:24:35,390 --> 00:24:36,930
+[S25] benda padat maupun berongga.
+
+753
+00:24:37,730 --> 00:24:39,150
+[S25] Komponen hitungannya begini.
+
+754
+00:24:39,150 --> 00:24:42,970
+[S25] Chakram P r² di kali tebal.
+
+755
+00:24:43,450 --> 00:24:47,210
+[S25] Cincin P r² besar dikurangi r²
+
+756
+00:24:47,210 --> 00:24:48,470
+[S25] kecil di kali tebal.
+
+757
+00:24:49,110 --> 00:24:49,770
+[S25] Kulit tabung,
+
+758
+00:24:49,970 --> 00:24:51,950
+[S25] keliling di kali tinggi di kali
+
+759
+00:24:51,950 --> 00:24:52,310
+[S25] tebal.
+
+760
+00:24:53,310 --> 00:24:55,750
+[S26] Mau pake dx atau deye?
+
+761
+00:24:56,050 --> 00:24:58,010
+[S26] Ikuti arah ketebalan irisan.
+
+762
+00:24:58,450 --> 00:24:59,910
+[S26] Kalau diputar pada sumbu x,
+
+763
+00:25:00,150 --> 00:25:01,870
+[S26] chakram dan cincin memakai dx.
+
+764
+00:25:02,250 --> 00:25:04,110
+[S26] Sedangkan kulit tabung memakai deye.
+
+765
+00:25:04,490 --> 00:25:05,790
+[S26] Kalau diputar pada sumbu y,
+
+766
+00:25:06,070 --> 00:25:06,530
+[S26] kebalikannya.
+
+767
+00:25:06,530 --> 00:25:08,730
+[S26] Chakram dan cincin memakai deye.
+
+768
+00:25:08,970 --> 00:25:10,310
+[S26] Kulit tabung memakai dx.
+
+769
+00:25:11,270 --> 00:25:12,470
+[S26] Cara memilih metodonya.
+
+770
+00:25:12,870 --> 00:25:13,450
+[S26] Lihat dulu,
+
+771
+00:25:13,850 --> 00:25:16,150
+[S26] irisan arah mana yang batasnya paling
+
+772
+00:25:16,150 --> 00:25:17,810
+[S26] mudah ditulis sebagai fungsi.
+
+773
+00:25:18,330 --> 00:25:20,130
+[S26] Kalau irisan tegak lurus mudah dibuat,
+
+774
+00:25:20,370 --> 00:25:20,970
+[S26] cek celahnya.
+
+775
+00:25:21,370 --> 00:25:22,170
+[S26] Tidak ada celah,
+
+776
+00:25:22,370 --> 00:25:22,930
+[S26] pake chakram.
+
+777
+00:25:23,290 --> 00:25:23,950
+[S26] Ada celah,
+
+778
+00:25:24,250 --> 00:25:24,790
+[S26] pake cincin.
+
+779
+00:25:25,310 --> 00:25:27,090
+[S26] Kalau irisan tegak lurus memaksa kita
+
+780
+00:25:27,090 --> 00:25:28,590
+[S26] membalik fungsi yang rumit,
+
+781
+00:25:28,910 --> 00:25:30,030
+[S26] coba irisan sejajar,
+
+782
+00:25:30,190 --> 00:25:31,410
+[S26] yaitu kulit tabung.
+
+783
+00:25:31,710 --> 00:25:33,490
+[S26] Kadang dua cara sama-sama bisa.
+
+784
+00:25:33,950 --> 00:25:34,890
+[S26] Contoh cincin tadi.
+
+785
+00:25:34,890 --> 00:25:37,210
+[S26] Kalau dikerjakan dengan kulit tabung terhadap
+
+786
+00:25:37,210 --> 00:25:37,430
+[S26] ye,
+
+787
+00:25:37,710 --> 00:25:39,250
+[S26] hasilnya juga dua pi per lima
+
+788
+00:25:39,250 --> 00:25:39,630
+[S26] belas.
+
+789
+00:25:39,910 --> 00:25:40,990
+[S26] Metode boleh beda,
+
+790
+00:25:41,250 --> 00:25:42,570
+[S26] volume-nya tetap sama.
+
+791
+00:25:43,970 --> 00:25:45,110
+[S27] Mari kita rangkum.
+
+792
+00:25:45,690 --> 00:25:47,670
+[S27] Ide besarnya cuma satu.
+
+793
+00:25:48,090 --> 00:25:50,550
+[S27] Volume sama dengan jumlah dari bagian
+
+794
+00:25:50,550 --> 00:25:52,230
+[S27] -bagian yang sangat tipis.
+
+795
+00:25:52,670 --> 00:25:54,290
+[S27] Cari volume satu bagian,
+
+796
+00:25:54,550 --> 00:25:56,030
+[S27] lalu integralkan.
+
+797
+00:25:56,810 --> 00:25:57,790
+[S27] Metode chakram,
+
+798
+00:25:58,150 --> 00:26:00,450
+[S27] luas lingkaran di kali tebal.
+
+799
+00:26:00,450 --> 00:26:03,990
+[S27] V sama dengan p kali integral
+
+800
+00:26:03,990 --> 00:26:06,830
+[S27] fx² dx.
+
+801
+00:26:07,450 --> 00:26:08,550
+[S27] Metode cincin,
+
+802
+00:26:08,910 --> 00:26:11,790
+[S27] lingkaran luar dikurangi lingkaran dalam di
+
+803
+00:26:11,790 --> 00:26:12,290
+[S27] kali tebal.
+
+804
+00:26:12,770 --> 00:26:15,250
+[S27] V sama dengan p kali integral
+
+805
+00:26:15,250 --> 00:26:19,150
+[S27] r² dikurangi r² dx.
+
+806
+00:26:20,010 --> 00:26:21,210
+[S27] Metode kulit tabung,
+
+807
+00:26:21,530 --> 00:26:23,570
+[S27] keliling di kali tinggi di kali
+
+808
+00:26:23,570 --> 00:26:23,930
+[S27] tebal.
+
+809
+00:26:24,270 --> 00:26:27,370
+[S27] V sama dengan integral dua px
+
+810
+00:26:27,370 --> 00:26:29,170
+[S27] fx dx.
+
+811
+00:26:29,170 --> 00:26:31,410
+[S27] Tiga contoh kita hasilnya,
+
+812
+00:26:31,710 --> 00:26:32,370
+[S27] pi per dua,
+
+813
+00:26:32,690 --> 00:26:34,130
+[S27] dua pi per lima belas,
+
+814
+00:26:34,310 --> 00:26:36,510
+[S27] dan enam belas pi per lima.
+
+815
+00:26:37,730 --> 00:26:38,410
+[S28] Sekarang,
+
+816
+00:26:38,570 --> 00:26:39,410
+[S28] uji pemahamanmu.
+
+817
+00:26:39,690 --> 00:26:41,430
+[S28] Jeda videonya kalau perlu dan jawab
+
+818
+00:26:41,430 --> 00:26:42,690
+[S28] dulu sebelum jawabannya muncul.
+
+819
+00:26:43,490 --> 00:26:43,910
+[S28] Satu,
+
+820
+00:26:44,390 --> 00:26:47,130
+[S28] kenapa luas cincin pi kali r²
+
+821
+00:26:47,130 --> 00:26:48,230
+[S28] dikurangi r²?
+
+822
+00:26:48,650 --> 00:26:50,990
+[S28] Bukan pi kali r kurang r
+
+823
+00:26:50,990 --> 00:26:51,670
+[S28] dikuadratkan.
+
+824
+00:26:52,510 --> 00:26:54,650
+[S28] Karena kita mengurangkan dua luas.
+
+825
+00:26:54,970 --> 00:26:56,730
+[S28] Lingkaran luar dikurangi lingkaran dalam.
+
+826
+00:26:57,610 --> 00:26:57,950
+[S28] Dua,
+
+827
+00:26:58,290 --> 00:27:00,030
+[S28] daerah di bawah garis y sama
+
+828
+00:27:00,030 --> 00:27:02,110
+[S28] dengan x dari nol sampai dua
+
+829
+00:27:02,110 --> 00:27:03,710
+[S28] diputar pada sumbu x.
+
+830
+00:27:03,950 --> 00:27:04,870
+[S28] Berapa volumenya?
+
+831
+00:27:05,670 --> 00:27:06,310
+[S28] Pake cakram,
+
+832
+00:27:06,750 --> 00:27:09,230
+[S28] pi kali integral x² dari nol
+
+833
+00:27:09,230 --> 00:27:11,510
+[S28] sampai dua hasilnya delapan pi per
+
+834
+00:27:11,510 --> 00:27:11,770
+[S28] tiga.
+
+835
+00:27:12,070 --> 00:27:13,210
+[S28] Bendahnya sebuah kerucut.
+
+836
+00:27:13,730 --> 00:27:14,190
+[S28] Tiga,
+
+837
+00:27:14,770 --> 00:27:16,890
+[S28] dalam rumus kulit tabung apa arti
+
+838
+00:27:16,890 --> 00:27:17,790
+[S28] dua pi x,
+
+839
+00:27:18,010 --> 00:27:19,290
+[S28] fx dan dx?
+
+840
+00:27:20,150 --> 00:27:20,610
+[S28] Keliling,
+
+841
+00:27:21,130 --> 00:27:22,170
+[S28] tinggi dan tebal.
+
+842
+00:27:22,170 --> 00:27:23,370
+[S28] Empat,
+
+843
+00:27:23,690 --> 00:27:25,930
+[S28] daerah diantara y sama dengan x
+
+844
+00:27:25,930 --> 00:27:28,530
+[S28] kurang x² dan sumbu x diputar
+
+845
+00:27:28,530 --> 00:27:29,270
+[S28] pada sumbu y.
+
+846
+00:27:29,510 --> 00:27:30,510
+[S28] Berapa volumenya?
+
+847
+00:27:31,390 --> 00:27:33,170
+[S28] Pake kulit tabung dari nol sampai
+
+848
+00:27:33,170 --> 00:27:33,550
+[S28] satu.
+
+849
+00:27:34,070 --> 00:27:36,650
+[S28] Dua pi dikali sepertiga dikurangi seperampat.
+
+850
+00:27:36,990 --> 00:27:38,330
+[S28] Hasilnya pi per enam.
+
+851
+00:27:39,130 --> 00:27:39,910
+[S28] Tentangan terakhir,
+
+852
+00:27:40,290 --> 00:27:42,710
+[S28] jelaskan kepada temanmu tanpa melihat catatan
+
+853
+00:27:42,710 --> 00:27:45,350
+[S28] mengapa volumen kulit tabung adalah keliling
+
+854
+00:27:45,350 --> 00:27:46,490
+[S28] kali tinggi kali tebal.
+
+855
+00:27:46,910 --> 00:27:47,370
+[S28] Kalau bisa,
+
+856
+00:27:47,670 --> 00:27:48,790
+[S28] kamu sudah siap presentasi.
+
+857
+00:27:49,210 --> 00:27:50,790
+[S28] Selamat belajar dan sampai jumpa.
+
