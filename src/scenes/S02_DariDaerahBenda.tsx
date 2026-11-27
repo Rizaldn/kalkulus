@@ -1,197 +1,362 @@
 import * as React from 'react';
 import { useCurrentFrame } from 'remotion';
+import { WARNA, easeInOut, easeOut, fadeIn, ramp } from '../anim';
+import { Body } from '../components/Body';
+import { PanelLine } from '../components/PanelLine';
+import { SceneTitle } from '../components/SceneTitle';
+import { Sfx } from '../components/Sfx';
+import {
+  AX_Y,
+  SY,
+  X_A,
+  X_B,
+  bodyPath,
+  curvePath,
+  f,
+  regionPath,
+  toPx,
+  toPyDown,
+  toPyUp,
+} from '../geometry';
+import { cueFrame } from '../timing';
 
-// Warna tetap dari naskah
-const WARNA = {
-  kurvaUtama: '#4CC9F0',
-  kurvaKedua: '#B794FF',
-  sumbuPutar: '#FFD166',
-  jariJari: '#FFA53D',
-  jariJariDalam: '#3DDC97',
-  ketebala: '#FF6B9D',
-  latar: '#1a1a2e',
-};
+const ID = 'S02';
+const c = (p: RegExp, frac = 0): number => cueFrame(ID, p, frac);
 
-export const S02_DariDaerahBenda = () => {
+const PANEL_X = 1230;
+const X_FOCUS = 2.2; // titik yang diamati di bagian akhir
+const X_CUT = 2.9; // posisi bidang potong
+
+export const S02_DariDaerahBenda: React.FC = () => {
   const frame = useCurrentFrame();
 
-  // Normalisasi frame relatif ke scene ini (mulai dari 940)
-  const sceneFrame = frame - 940;
-  const sceneDuration = 3372 - 940; // 2433 frame
-  const t = sceneDuration > 0 ? sceneFrame / sceneDuration : 0;
+  // ---- Waktu kunci (frame lokal) ----
+  const tAxisX = c(/Garis mendatar/);
+  const tLabelX = c(/^sumbu x/);
+  const tAxisY = c(/garis tegak/);
+  const tLabelY = c(/^sumbu y/);
+  const tCurve0 = c(/sebuah kurva/);
+  const tCurve1 = c(/sama dengan f\(x\)/, 1);
+  const tPoint0 = c(/^Artinya/);
+  const tPoint1 = c(/^tempat itu/, 1);
+  const tFxLabel = c(/nilai f\(x\)/);
+  const tRegion0 = c(/Daerah yang diarsir/);
+  const tRegion1 = c(/garis x sama dengan b/, 1);
+  const tLineA = c(/garis x sama dengan a/);
+  const tLineB = c(/garis x sama dengan b/);
+  const tFlat = c(/^datar/);
+  const tNoVolume = c(/belum punya volume/);
+  const tAxisRot = c(/jadikan sumbu x/);
+  const tSpin0 = c(/lalu putar daerah/);
+  const tSpin1 = c(/360 derajat/, 1);
+  const tSolid = c(/ruang yang disapu/);
+  const t3D = c(/benda tiga dimensi/);
+  const tNamed = c(/Inilah yang disebut benda putar/);
+  const tAxisName = c(/Garis tempat daerah/);
+  const tPoint = c(/Amati satu titik/);
+  const tOrbit = c(/membentuk lingkaran/);
+  const tRadius = c(/Jaraknya/);
+  const tSo = c(/^Jadi,/);
+  const tCut0 = c(/dipotong/);
+  const tCut1 = c(/dipotong/, 1); // bidang berhenti saat kalimat "dipotong tegak lurus" selesai
+  const tSection = c(/penampang/);
 
-  // Progress per shot
-  // Shot A: frame 940-1497 (557 frame), durasi 18.6 dtk
-  // Shot B: frame 1497-1972 (475 frame), durasi 15.8 dtk
-  // Shot C: frame 1972-2797 (825 frame), durasi 15.3 dtk
-  // Shot D: frame 2797-3372 (575 frame), durasi 12.2 dtk
-  // Shot E: frame 3343-3373 (transisi)
+  // ---- Nilai animasi ----
+  const axisXP = ramp(frame, tAxisX, tAxisX + 24, 0, 1, easeOut);
+  const axisYP = ramp(frame, tAxisY, tAxisY + 24, 0, 1, easeOut);
+  const curveP = ramp(frame, tCurve0, tCurve1, 0, 1, easeInOut);
 
-  // Progress animasi kurva (0-1) pada rentang frame absolut 940-2431 (shot D dimulai)
-  const curveFrameStart = 940;
-  const curveFrameEnd = 2431;
+  // titik bergerak menyusuri kurva (pengukuran tinggi f(x))
+  const pointP = ramp(frame, tPoint0, tPoint1, 0, 1, easeInOut);
+  const px0 = X_A + (X_B - X_A) * pointP;
+  const pointShow = fadeIn(frame, tPoint0, 10) * (1 - ramp(frame, tRegion0 + 10, tRegion0 + 30));
 
-  const inCurveRange = frame >= curveFrameStart && frame <= curveFrameEnd;
-  const progress = inCurveRange
-    ? (frame - curveFrameStart) / (curveFrameEnd - curveFrameStart)
-    : 0;
+  // arsiran tumbuh dari x = a ke x = b
+  const regionP = ramp(frame, tRegion0, tRegion1, 0, 1, easeInOut);
 
-  // Posisi titik bergerak (default di tengah bila di luar rentang)
-  let xPos = 960;
-  let yPos = 500;
-  if (inCurveRange && progress > 0 && progress < 1) {
-    // x dari 100 ke 1400
-    xPos = 100 + progress * 1300;
-    // y = sqrt(x), di-scale
-    const xNormalized = (xPos - 100) / 1300;
-    yPos = 100 + Math.sqrt(xNormalized) * 500;
-  }
+  // putaran
+  const theta = ramp(frame, tSpin0, tSpin1, 0, 2 * Math.PI);
+  const spinning = frame >= tSpin0 && frame < tSpin1;
+  const thetaDeg = Math.round((theta * 180) / Math.PI);
+  const regionFlip = Math.cos(theta);
+  const trailOpacity = ramp(frame, tSpin0, tSpin1 - 20, 0, 0.2);
+
+  // benda utuh
+  const solidP = ramp(frame, tSolid, tSolid + 30);
+  const ringsP = ramp(frame, t3D, t3D + 24);
+  const capsP = ramp(frame, t3D + 6, t3D + 30);
+  const regionVisible = 1 - 0.85 * ramp(frame, tSolid, tSolid + 20); // daerah datar memudar jadi benda
+
+  // sumbu putar: kuning putus-putus, berdenyut saat disebut namanya
+  const axisRotP = ramp(frame, tAxisRot, tAxisRot + 18);
+  const axisGlow = Math.sin(Math.PI * ramp(frame, tAxisName, tAxisName + 40));
+
+  // titik pada kurva yang berputar membentuk lingkaran
+  const orbitP = ramp(frame, tOrbit, tOrbit + 18);
+  const phi = ramp(frame, tOrbit, tOrbit + 60, 0, 2 * Math.PI) + (frame - tOrbit - 60) * 0.045 * (frame > tOrbit + 60 ? 1 : 0);
+  const ryF = f(X_FOCUS) * SY;
+  const ex = toPx(X_FOCUS);
+  const dotX = ex + 28 * Math.sin(phi);
+  const dotY = AX_Y - ryF * Math.cos(phi);
+  const focusShow = fadeIn(frame, tPoint, 12) * (1 - 0.55 * ramp(frame, tSo, tSo + 20));
+
+  // bidang potong menggeser dari x = a ke x = X_CUT, lalu menjadi lingkaran penampang
+  const cutX = X_A + (X_CUT - X_A) * ramp(frame, tCut0, tCut1, 0, 1, easeInOut);
+  const cutShow = fadeIn(frame, tCut0, 12);
+  const cutRy = f(cutX) * SY;
 
   return (
     <svg width="1920" height="1080" viewBox="0 0 1920 1080">
       <rect width="1920" height="1080" fill={WARNA.latar} />
+      <SceneTitle id={ID} frame={frame} />
 
-      <g>
-        {/* Sumbu x dan y */}
-        <line
-          x1={100}
-          y1={700}
-          x2={1700}
-          y2={700}
-          stroke={WARNA.sumbuPutar}
-          strokeWidth={3}
-        />
-        <line
-          x1={400}
-          y1={100}
-          x2={400}
-          y2={700}
-          stroke={WARNA.sumbuPutar}
-          strokeWidth={3}
-        />
+      {/* ====== Benda putar (muncul setelah daerah diputar) ====== */}
+      {theta > 0 && (
+        <path d={bodyPath()} fill={WARNA.kurvaUtama} opacity={spinning || frame < tSolid ? trailOpacity : 0} />
+      )}
+      <Body fill={solidP} outline={solidP} rings={ringsP} caps={capsP} />
 
-        {/* Kurva y = sqrt(x) - digambar dari kiri ke kanan */}
-        <g>
-          {/* Axis labels */}
-          <text x={1720} y={720} fontSize={24} fill="#888" textAnchor="end">
-            x
-          </text>
-          <text x={380} y={50} fontSize={24} fill="#888" textAnchor="middle">
-            y
-          </text>
-
-          {/* Path kurva tetap */}
+      {/* ====== Daerah datar (arsiran), ikut berputar saat theta berubah ====== */}
+      <g
+        opacity={regionVisible}
+        transform={`translate(0 ${AX_Y}) scale(1 ${spinning ? regionFlip : 1}) translate(0 ${-AX_Y})`}
+      >
+        {regionP > 0 && (
           <path
-            d={`M400 100 Q${900} 100 ${900} 300 C${1100} 400 ${1400} 600 ${1600} 700`}
-            stroke={WARNA.kurvaUtama}
-            strokeWidth={4}
-            fill="none"
+            d={regionPath(X_A + (X_B - X_A) * regionP)}
+            fill={WARNA.kurvaUtama}
+            opacity={0.38}
           />
-          {/* Titik bergerak pada kurva */}
-          <circle cx={xPos} cy={yPos} r={10} fill={WARNA.jariJari} />
-          {/* Garis tinggi ke sumbu x */}
+        )}
+      </g>
+
+      {/* ====== Sumbu ====== */}
+      <line
+        x1={toPx(0) - 40}
+        y1={AX_Y}
+        x2={toPx(0) - 40 + (toPx(4.2) - toPx(0) + 40) * axisXP}
+        y2={AX_Y}
+        stroke={axisRotP > 0 ? WARNA.sumbuPutar : '#cfd3e6'}
+        strokeWidth={axisRotP > 0 ? 4 + 5 * axisGlow : 3}
+        strokeDasharray={axisRotP > 0 ? '16 9' : undefined}
+      />
+      <line
+        x1={toPx(0)}
+        y1={AX_Y + 60}
+        x2={toPx(0)}
+        y2={AX_Y + 60 - (AX_Y + 60 - 150) * axisYP}
+        stroke="#cfd3e6"
+        strokeWidth={3}
+      />
+      <text x={toPx(4.2) + 12} y={AX_Y + 34} fontSize={34} fontStyle="italic" fontFamily="Georgia, serif" fill="#cfd3e6" opacity={fadeIn(frame, tLabelX, 10)}>
+        x
+      </text>
+      <text x={toPx(0) + 16} y={170} fontSize={34} fontStyle="italic" fontFamily="Georgia, serif" fill="#cfd3e6" opacity={fadeIn(frame, tLabelY, 10)}>
+        y
+      </text>
+
+      {/* ====== Kurva y = f(x) ====== */}
+      <path
+        d={curvePath(toPx, toPyUp)}
+        pathLength={1}
+        strokeDasharray="1 1"
+        strokeDashoffset={1 - curveP}
+        stroke={WARNA.kurvaUtama}
+        strokeWidth={6}
+        strokeLinecap="round"
+        fill="none"
+      />
+
+      {/* Titik pengukur tinggi kurva */}
+      {pointShow > 0 && (
+        <g opacity={pointShow}>
           <line
-            x1={xPos}
-            y1={yPos}
-            x2={xPos}
-            y2={700}
+            x1={toPx(px0)}
+            y1={AX_Y}
+            x2={toPx(px0)}
+            y2={toPyUp(f(px0))}
             stroke={WARNA.jariJari}
-            strokeWidth={2}
-            strokeDasharray="5, 5"
+            strokeWidth={3}
+            strokeDasharray="7 6"
           />
-        </g>
-
-        {/* Daerah diarsir */}
-        <g fill={WARNA.kurvaUtama} opacity={0.3}>
-          <path d="M400 700 L400 100 L1700 700 L1700 100 Z" />
-        </g>
-
-        {/* Label daerah */}
-        <text x={960} y={350} fontSize={36} fill="#fff" textAnchor="middle">
-          Daerah diarsir
-        </text>
-
-        {/* Panah melingkar dan sudut theta (Shot C onwards) */}
-        {frame >= 1972 && frame <= 3372 && (
-          <g>
-            {/* Lingkaran lintasan di sumbu x */}
-            <circle
-              cx={960}
-              cy={700}
-              r={150}
-              fill="none"
-              stroke={WARNA.sumbuPutar}
-              strokeWidth={2}
-              opacity={t > 0.5 ? 1 : 0}
-            />
-
-            {/* Panah theta */}
-            <line
-              x1={960}
-              y1={700}
-              x2={960 + 120 * Math.cos(t * 2 * Math.PI)}
-              y2={700 - 120 * Math.sin(t * 2 * Math.PI)}
-              stroke={WARNA.jariJari}
-              strokeWidth={4}
-              strokeLinecap="round"
-            />
-
-            {/* Tanda sudut */}
-            <line
-              x1={960}
-              y1={700}
-              x2={960 + 80 * Math.cos(t * 2 * Math.PI)}
-              y2={700 - 80 * Math.sin(t * 2 * Math.PI)}
-              stroke={WARNA.sumbuPutar}
-              strokeWidth={2}
-              strokeDasharray="5, 5"
-            />
-          </g>
-        )}
-
-        {/* Label theta */}
-        {frame >= 1972 && frame <= 3372 && (
+          <circle cx={toPx(px0)} cy={toPyUp(f(px0))} r={11} fill={WARNA.jariJari} />
           <text
-            x={1100}
-            y={680}
-            fontSize={24}
-            fill="#888"
-            transform={`rotate(${t * 360} 1100 680)`}
-            textAnchor="middle"
+            x={toPx(px0) + 16}
+            y={(AX_Y + toPyUp(f(px0))) / 2}
+            fontSize={34}
+            fontStyle="italic"
+            fontFamily="Georgia, serif"
+            fill={WARNA.jariJari}
+            opacity={fadeIn(frame, tFxLabel, 10)}
           >
-            θ
+            f(x)
           </text>
-        )}
+        </g>
+      )}
 
-        {/* Benda putar transparan (Shot D) */}
-        {frame >= 2797 && frame <= 3372 && (
-          <g opacity={0.5}>
-            {/* Setengah benda putar sisi kanan */}
-            <path
-              d="M960 700 Q960 300 1520 700 Q1520 500 1160 700 Z"
-              fill="#e94560"
-              opacity={0.3}
+      {/* Batas a dan b */}
+      {[
+        { x: X_A, t: tLineA, label: 'a' },
+        { x: X_B, t: tLineB, label: 'b' },
+      ].map(({ x, t, label }) => {
+        const p = ramp(frame, t, t + 16, 0, 1, easeOut);
+        if (p <= 0) return null;
+        return (
+          <g key={label} opacity={regionVisible > 0.5 ? 1 : 0.6}>
+            <line
+              x1={toPx(x)}
+              y1={AX_Y}
+              x2={toPx(x)}
+              y2={AX_Y - (AX_Y - toPyUp(f(x))) * p}
+              stroke={WARNA.kurvaKedua}
+              strokeWidth={3}
+              strokeDasharray="8 6"
             />
-            <text x={1200} y={720} fontSize={24} fill="#fff" textAnchor="middle">
-              Benda Putar
+            <text
+              x={toPx(x)}
+              y={AX_Y + 38}
+              fontSize={34}
+              fontStyle="italic"
+              fontFamily="Georgia, serif"
+              fill={WARNA.kurvaKedua}
+              textAnchor="middle"
+              opacity={p}
+            >
+              {label}
             </text>
           </g>
-        )}
+        );
+      })}
 
-        {/* Label shot descriptions */}
-        <text x={50} y={980} fontSize={20} fill="#888">
-          Shot A: Sumbu & kurva digambar
+      {/* Label daerah datar */}
+      <PanelLine frame={frame} at={tFlat} x={toPx(2.1)} y={AX_Y - 44} size={32} fill="#ffffff" anchor="middle" out={tSpin0}>
+        daerah datar (2D)
+      </PanelLine>
+      <PanelLine frame={frame} at={tNoVolume} x={toPx(2.1)} y={AX_Y - 4} size={28} fill={WARNA.teksRedup} anchor="middle" italic out={tSpin0}>
+        punya luas, belum punya volume
+      </PanelLine>
+
+      {/* Label sumbu putar */}
+      <PanelLine frame={frame} at={tAxisRot} x={toPx(3.88)} y={AX_Y - 16} size={26} fill={WARNA.sumbuPutar}>
+        sumbu putar
+      </PanelLine>
+
+      {/* ====== Orbit titik pada kurva ====== */}
+      {orbitP > 0 || focusShow > 0 ? (
+        <g opacity={focusShow}>
+          <circle cx={ex} cy={toPyUp(f(X_FOCUS))} r={11} fill={WARNA.jariJari} opacity={frame < tOrbit ? 1 : 0.5} />
+          <ellipse
+            cx={ex}
+            cy={AX_Y}
+            rx={28}
+            ry={ryF}
+            fill="none"
+            stroke={WARNA.jariJari}
+            strokeWidth={3}
+            strokeDasharray="9 7"
+            opacity={orbitP}
+          />
+          {orbitP > 0 && (
+            <>
+              <line
+                x1={ex}
+                y1={AX_Y}
+                x2={dotX}
+                y2={dotY}
+                stroke={WARNA.jariJari}
+                strokeWidth={frame >= tRadius ? 6 : 3}
+                opacity={frame >= tRadius ? 1 : 0.6}
+              />
+              <circle cx={dotX} cy={dotY} r={11} fill={WARNA.jariJari} />
+            </>
+          )}
+          <text
+            x={ex - 24}
+            y={AX_Y - ryF * 0.5}
+            fontSize={34}
+            fontStyle="italic"
+            fontFamily="Georgia, serif"
+            fill={WARNA.jariJari}
+            textAnchor="end"
+            opacity={fadeIn(frame, tRadius, 12)}
+          >
+            r = f(x)
+          </text>
+        </g>
+      ) : null}
+
+      {/* ====== Bidang potong dan penampang berbentuk lingkaran ====== */}
+      {cutShow > 0 && (
+        <g opacity={cutShow}>
+          <ellipse
+            cx={toPx(cutX)}
+            cy={AX_Y}
+            rx={28}
+            ry={cutRy}
+            fill={WARNA.jariJari}
+            fillOpacity={0.32}
+            stroke={WARNA.jariJari}
+            strokeWidth={4}
+          />
+          <PanelLine frame={frame} at={tSection} x={toPx(X_CUT)} y={toPyDown(f(X_CUT)) + 70} size={32} fill={WARNA.jariJari} anchor="middle">
+            penampang = lingkaran
+          </PanelLine>
+        </g>
+      )}
+
+      {/* Nama benda */}
+      <PanelLine frame={frame} at={tNamed} x={toPx(2.1)} y={toPyDown(1.4) + 70} size={44} fill="#ffffff" anchor="middle" weight={700} out={tPoint}>
+        benda putar
+      </PanelLine>
+
+      {/* ====== Panel rumus kanan ====== */}
+      <PanelLine frame={frame} at={tCurve0} x={PANEL_X} y={250} size={64} fill={WARNA.kurvaUtama} italic>
+        y = f(x)
+      </PanelLine>
+      <PanelLine frame={frame} at={tLineA} x={PANEL_X} y={330} size={46} fill={WARNA.kurvaKedua} italic>
+        a ≤ x ≤ b
+      </PanelLine>
+      <PanelLine frame={frame} at={tSpin0} x={PANEL_X} y={470} size={52} fill={WARNA.sumbuPutar}>
+        θ : 0° → 360°
+      </PanelLine>
+      {frame >= tSpin0 && (
+        <text
+          x={PANEL_X}
+          y={540}
+          fontSize={46}
+          fill="#ffffff"
+          fontFamily="Georgia, serif"
+          opacity={fadeIn(frame, tSpin0, 10)}
+        >
+          {`θ = ${thetaDeg}°`}
         </text>
-        <text x={50} y={1010} fontSize={20} fill="#888">
-          Shot B: Arsiran daerah
-        </text>
-        <text x={50} y={1030} fontSize={20} fill="#888">
-          Shot C: Panah melingkar & theta 0°→360°
-        </text>
-        <text x={50} y={1050} fontSize={20} fill="#888">
-          Shot D: Benda utuh transparan
-        </text>
-      </g>
+      )}
+      <PanelLine frame={frame} at={tNamed} x={PANEL_X} y={660} size={50} fill="#ffffff" weight={700}>
+        Benda putar
+      </PanelLine>
+      <PanelLine frame={frame} at={tNamed + 8} x={PANEL_X} y={710} size={30} fill={WARNA.teksRedup} italic>
+        (solid of revolution)
+      </PanelLine>
+      <PanelLine frame={frame} at={tRadius} x={PANEL_X} y={830} size={48} fill={WARNA.jariJari} italic>
+        jari-jari = f(x)
+      </PanelLine>
+
+      {/* ====== SFX ====== */}
+      <Sfx name="click" at={tAxisX} />
+      <Sfx name="pop" at={tLabelX} />
+      <Sfx name="click" at={tAxisY} />
+      <Sfx name="pop" at={tLabelY} />
+      <Sfx name="sweep" at={tCurve0} volume={0.18} />
+      <Sfx name="pop" at={tPoint0} />
+      <Sfx name="click" at={tRegion0} />
+      <Sfx name="pop" at={tLineA} />
+      <Sfx name="pop" at={tLineB} />
+      <Sfx name="activation" at={tSpin0} />
+      <Sfx name="click" at={tSolid} />
+      <Sfx name="chime" at={tNamed} />
+      <Sfx name="pop" at={tPoint} />
+      <Sfx name="click" at={tRadius} />
+      <Sfx name="pop" at={tSection} />
     </svg>
   );
 };

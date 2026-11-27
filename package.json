@@ -4,7 +4,9 @@
   "private": true,
   "scripts": {
     "dev": "remotion preview src/index.ts",
-    "build": "remotion render src/index.ts Intro out/intro.mp4",
+    "timing": "node scripts/generate-timing.mjs",
+    "build": "remotion render src/index.ts Video out/video.mp4",
+    "build:intro": "remotion render src/index.ts Intro out/intro.mp4",
     "test": "tsc --noEmit"
   },
   "dependencies": {

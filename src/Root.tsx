@@ -1,22 +1,31 @@
 import * as React from 'react';
 import { Composition } from 'remotion';
-import { IntroComposition } from './IntroComposition';
+import { Timeline } from './Timeline';
+import { FPS, SCENES, TOTAL_FRAMES } from './timing';
 
-export const FPS = 30;
-// Scene S01-S04: frame 0 - 6821 (6822 frame)
-export const INTRO_DURATION = 6822;
+// "Intro" hanya S01-S04: praktis untuk pratinjau cepat.
+const INTRO_SCENES = 4;
 
 export const Root = () => {
-  // Untuk sekarang hanya Intro (scene S01-S04).
-  // Composition lain ditambahkan seiring progres fase berikutnya.
   return (
-    <Composition
-      id="Intro"
-      component={IntroComposition}
-      durationInFrames={INTRO_DURATION}
-      fps={FPS}
-      width={1920}
-      height={1080}
-    />
+    <>
+      <Composition
+        id="Video"
+        component={Timeline}
+        durationInFrames={TOTAL_FRAMES}
+        fps={FPS}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="Intro"
+        component={Timeline}
+        durationInFrames={SCENES[INTRO_SCENES].startFrame}
+        fps={FPS}
+        width={1920}
+        height={1080}
+        defaultProps={{ count: INTRO_SCENES }}
+      />
+    </>
   );
 };

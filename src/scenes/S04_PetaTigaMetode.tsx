@@ -1,141 +1,163 @@
 import * as React from 'react';
 import { useCurrentFrame } from 'remotion';
+import { WARNA, easeOut, fadeIn, ramp } from '../anim';
+import { PanelLine } from '../components/PanelLine';
+import { Sfx } from '../components/Sfx';
+import { cueFrame } from '../timing';
 
-const WARNA = {
-  background: '#1a1a2e',
-  cardActive: '#16213e',
-  cardInactive: '#0f3460',
-  teks: '#4cc9f0',
-  teksPutih: '#fff',
-  oranye: '#ffa53d',
+const ID = 'S04';
+const c = (p: RegExp, frac = 0): number => cueFrame(ID, p, frac);
+
+const CARD_W = 540;
+const CARD_H = 600;
+const CARD_Y = 190;
+const CARD_X = [80, 690, 1300];
+const CARD_CY = CARD_Y + 300; // pusat gambar di dalam kartu
+
+type Kind = 'cakram' | 'cincin' | 'kulit';
+
+const METODE: { kind: Kind; nama: string; rumus: string; ket: string; warna: string }[] = [
+  { kind: 'cakram', nama: '1 · Metode Cakram', rumus: 'V = ∫ π [f(x)]² dx', ket: 'irisan seperti koin pipih penuh', warna: WARNA.kurvaUtama },
+  { kind: 'cincin', nama: '2 · Metode Cincin', rumus: 'V = ∫ π ( R² − r² ) dx', ket: 'irisan seperti cakram berlubang', warna: WARNA.jariJariDalam },
+  { kind: 'kulit', nama: '3 · Metode Kulit Tabung', rumus: 'V = ∫ 2π r h dx', ket: 'irisan seperti pipa berdinding tipis', warna: WARNA.jariJari },
+];
+
+/** Gambar irisan: elips (tampak miring) dengan titik yang berputar sebagai penanda putaran. */
+const Irisan: React.FC<{ kind: Kind; cx: number; cy: number; warna: string; frame: number }> = ({
+  kind,
+  cx,
+  cy,
+  warna,
+  frame,
+}) => {
+  const phi = frame * 0.06;
+  const spin = (rx: number, ry: number): { x: number; y: number } => ({
+    x: cx + rx * Math.cos(phi),
+    y: cy + ry * Math.sin(phi),
+  });
+
+  if (kind === 'cakram') {
+    const t = 26; // tebal
+    const dot = spin(120, 44);
+    return (
+      <g>
+        <ellipse cx={cx} cy={cy + t} rx={120} ry={44} fill={warna} fillOpacity={0.45} />
+        <rect x={cx - 120} y={cy} width={240} height={t} fill={warna} fillOpacity={0.45} />
+        <ellipse cx={cx} cy={cy} rx={120} ry={44} fill={warna} fillOpacity={0.85} stroke="#fff" strokeOpacity={0.6} strokeWidth={2} />
+        <circle cx={dot.x} cy={dot.y} r={8} fill="#fff" />
+      </g>
+    );
+  }
+  if (kind === 'cincin') {
+    const t = 26;
+    const dot = spin(120, 44);
+    return (
+      <g>
+        <ellipse cx={cx} cy={cy + t} rx={120} ry={44} fill={warna} fillOpacity={0.4} />
+        <rect x={cx - 120} y={cy} width={240} height={t} fill={warna} fillOpacity={0.4} />
+        <ellipse cx={cx} cy={cy} rx={120} ry={44} fill={warna} fillOpacity={0.85} stroke="#fff" strokeOpacity={0.6} strokeWidth={2} />
+        <ellipse cx={cx} cy={cy} rx={52} ry={19} fill={WARNA.latar} stroke="#fff" strokeOpacity={0.6} strokeWidth={2} />
+        <circle cx={dot.x} cy={dot.y} r={8} fill="#fff" />
+      </g>
+    );
+  }
+  // kulit tabung: pipa tegak berdinding tipis
+  const top = cy - 100;
+  const bot = cy + 100;
+  const dot = { x: cx + 86 * Math.cos(phi), y: top + 32 * Math.sin(phi) };
+  return (
+    <g>
+      <rect x={cx - 90} y={top} width={180} height={bot - top} fill={warna} fillOpacity={0.55} />
+      <ellipse cx={cx} cy={bot} rx={90} ry={32} fill={warna} fillOpacity={0.55} />
+      <ellipse cx={cx} cy={top} rx={90} ry={32} fill={warna} fillOpacity={0.9} stroke="#fff" strokeOpacity={0.6} strokeWidth={2} />
+      <ellipse cx={cx} cy={top} rx={74} ry={26} fill={WARNA.latar} stroke="#fff" strokeOpacity={0.6} strokeWidth={2} />
+      <circle cx={dot.x} cy={dot.y} r={8} fill="#fff" />
+    </g>
+  );
 };
 
-export const S04_PetaTigaMetode = () => {
+export const S04_PetaTigaMetode: React.FC = () => {
   const frame = useCurrentFrame();
-  // Scene S04 mulai frame 5966, berakhir frame 6821
-  const sceneFrame = frame - 5966;
-  const sceneDuration = 6821 - 5966; // 856 frame
 
-  const progress = sceneDuration > 0 ? sceneFrame / sceneDuration : 0;
+  const tShapes = c(/Bentuk irisannya/);
+  const tThree = c(/3 metode/);
+  const tAct = [c(/Yang pertama/), c(/Yang kedua/), c(/Yang ketiga/)];
+  const tName = [c(/metode cakram/), c(/metode cincin/), c(/metode kulit tabung/)];
+  const tDesc = [c(/koin pipih/), c(/berlubang/), c(/pipa berdinding/)];
+  const tOneByOne = c(/satu per satu/);
+
+  // kartu aktif: yang terakhir diperkenalkan
+  let active = -1;
+  tAct.forEach((t, i) => {
+    if (frame >= t) active = i;
+  });
+  const allEqual = frame >= tOneByOne;
 
   return (
     <svg width="1920" height="1080" viewBox="0 0 1920 1080">
-      <rect width="1920" height="1080" fill={WARNA.background} />
+      <rect width="1920" height="1080" fill={WARNA.latar} />
 
-      <g>
-        {/* Judul */}
-        <text
-          x={960}
-          y={80}
-          fontSize={40}
-          fontFamily="Georgia, serif"
-          fill={WARNA.teksPutih}
-          textAnchor="middle"
-        >
-          Tiga Metode Menghitung Volume
-        </text>
+      <PanelLine frame={frame} at={tShapes} x={960} y={110} size={60} fill="#ffffff" anchor="middle" weight={700}>
+        Tiga Metode Menghitung Volume
+      </PanelLine>
+      <PanelLine frame={frame} at={tThree} x={960} y={160} size={30} fill={WARNA.teksRedup} anchor="middle" italic>
+        bentuk irisan menentukan metodenya
+      </PanelLine>
 
-        {/* Tiga kartu berdampingan */}
-        {['Cakram', 'Cincin', 'Kulit Tabung'].map((method, index) => {
-          const cardWidth = 600;
-          const cardHeight = 400;
-          const startX = 960 - cardWidth * 1.5 + index * cardWidth + 100;
-          const isActive = progress > index * (1 / 3);
+      {METODE.map((m, i) => {
+        const x = CARD_X[i];
+        const enter = ramp(frame, tThree + i * 8, tThree + i * 8 + 18, 0, 1, easeOut);
+        const isActive = allEqual || i === active;
+        const focus = ramp(frame, tAct[i], tAct[i] + 14, 0, 1, easeOut);
+        const dim = allEqual ? 1 : active === -1 ? 0.55 : i === active ? 1 : 0.5;
+        const scale = allEqual ? 1 : 1 + 0.04 * focus * (i === active ? 1 : 0);
+        const nameIn = fadeIn(frame, tName[i], 12);
+        const descIn = fadeIn(frame, tDesc[i], 12);
 
-          // Animasi muncul per kartu
-          const scale = isActive ? 1 : 0.8;
-          const opacity = isActive ? 1 : 0.3;
+        return (
+          <g
+            key={m.kind}
+            opacity={enter * dim}
+            transform={`translate(${x + CARD_W / 2} ${CARD_Y + CARD_H / 2}) scale(${scale}) translate(${-(x + CARD_W / 2)} ${-(CARD_Y + CARD_H / 2)}) translate(0 ${(1 - enter) * 40})`}
+          >
+            <rect
+              x={x}
+              y={CARD_Y}
+              width={CARD_W}
+              height={CARD_H}
+              rx={26}
+              fill={isActive ? '#16213e' : '#10182f'}
+              stroke={isActive ? m.warna : '#2b3558'}
+              strokeWidth={isActive ? 5 : 2}
+            />
+            <text x={x + CARD_W / 2} y={CARD_Y + 80} fontSize={40} fontFamily="Georgia, serif" fontWeight={700} fill="#ffffff" textAnchor="middle" opacity={nameIn}>
+              {m.nama}
+            </text>
+            <Irisan kind={m.kind} cx={x + CARD_W / 2} cy={CARD_CY - 10} warna={m.warna} frame={frame} />
+            <text x={x + CARD_W / 2} y={CARD_Y + 440} fontSize={30} fontFamily="Georgia, serif" fontStyle="italic" fill={m.warna} textAnchor="middle" opacity={descIn}>
+              {m.ket}
+            </text>
+            <text x={x + CARD_W / 2} y={CARD_Y + 520} fontSize={36} fontFamily="Georgia, serif" fill="#ffffff" textAnchor="middle" opacity={descIn}>
+              {m.rumus}
+            </text>
+          </g>
+        );
+      })}
 
-          return (
-            <g
-              key={method}
-              transform={`translate(${startX}, 200) scale(${scale})`}
-              opacity={opacity}
-            >
-              {/* Kartu latar */}
-              <rect
-                width={cardWidth}
-                height={cardHeight}
-                fill={index === 0 ? WARNA.cardActive : WARNA.cardInactive}
-                rx={20}
-                ry={20}
-              />
+      <PanelLine frame={frame} at={tOneByOne} x={960} y={880} size={38} fill={WARNA.sumbuPutar} anchor="middle">
+        kita bahas satu per satu
+      </PanelLine>
 
-              {/* Nama metode */}
-              <text
-                x={cardWidth / 2}
-                y={100}
-                fontSize={36}
-                fontFamily="Georgia, serif"
-                fill={WARNA.teksPutih}
-                textAnchor="middle"
-              >
-                {method}
-              </text>
-
-              {/* Rumus pendek */}
-              <text
-                x={cardWidth / 2}
-                y={200}
-                fontSize={24}
-                fill={WARNA.oranye}
-                textAnchor="middle"
-              >
-                {['∫ π r² dx', '∫ π (R² − r²) dx', '∫ 2π r h dx'][index]}
-              </text>
-
-              {/* Deskripsi singkat */}
-              <text
-                x={cardWidth / 2}
-                y={300}
-                fontSize={20}
-                fill={isActive ? WARNA.teks : '#888'}
-                textAnchor="middle"
-              >
-                {
-                  [
-                    'Irisan tegak lurus sumbu',
-                    'Irisan tegak lurus tapi ada celah',
-                    'Irisan sejajar sumbu',
-                  ][index]
-                }
-              </text>
-
-              {/* Objek kecil di dalam kartu */}
-              <g
-                transform={`translate(${cardWidth / 2}, ${cardHeight - 150}) rotate(${frame * 0.5})`}
-              >
-                <circle
-                  cx={0}
-                  cy={0}
-                  r={50}
-                  fill={index === 0 ? '#e94560' : index === 1 ? '#4f5bd5' : '#ffb400'}
-                />
-                <line x1={0} y1={0} x2={0} y2={80} stroke={WARNA.teks} strokeWidth={2} />
-              </g>
-            </g>
-          );
-        })}
-
-        {/* Panel komponen dari storyboard */}
-        <g transform="translate(100, 700)">
-          <text x={0} y={0} fontSize={24} fill={WARNA.teks} textAnchor="start">
-            Rencana Komponen (dari storyboard):
-          </text>
-          <text x={0} y={30} fontSize={20} fill="#888" textAnchor="start">
-            • Intro: Judul dan peta metode (S01, S04)
-          </text>
-          <text x={0} y={50} fontSize={20} fill="#888" textAnchor="start">
-            • Graph2D: Sumbu, kurva, arsiran (S02, S05, S11, S17)
-          </text>
-          <text x={0} y={70} fontSize={20} fill="#888" textAnchor="start">
-            • RevolveAnimation: Sapuan dengan sudut θ (S02, S06, S13, S20)
-          </text>
-          <text x={0} y={90} fontSize={20} fill="#888" textAnchor="start">
-            • Solid3D: Benda utuh Three.js (S03, S07, S10, S13)
-          </text>
-        </g>
-      </g>
+      {/* ====== SFX ====== */}
+      <Sfx name="pop" at={tShapes} />
+      <Sfx name="click" at={tThree} />
+      {tAct.map((t, i) => (
+        <Sfx key={`act-${i}`} name="pop" at={t} />
+      ))}
+      {tDesc.map((t, i) => (
+        <Sfx key={`desc-${i}`} name="click" at={t} />
+      ))}
+      <Sfx name="chime" at={tOneByOne} />
     </svg>
   );
 };
