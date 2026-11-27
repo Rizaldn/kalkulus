@@ -1,6 +1,5 @@
 import * as React from 'react';
 import { useCurrentFrame } from 'remotion';
-import { Canvas } from '@remotion/canvas';
 import { S01_HookJudul } from './scenes/S01_HookJudul';
 import { S02_DariDaerahBenda } from './scenes/S02_DariDaerahBenda';
 import { S03_MengapaIntegral } from './scenes/S03_MengapaIntegral';

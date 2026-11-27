@@ -1,19 +1,22 @@
-import { Canvas } from '@remotion/canvas';
+import * as React from 'react';
+import { Composition } from 'remotion';
 import { IntroComposition } from './IntroComposition';
 
+export const FPS = 30;
+// Scene S01-S04: frame 0 - 6821 (6822 frame)
+export const INTRO_DURATION = 6822;
+
 export const Root = () => {
-  // For now, render the Intro composition (scenes S01-S04)
-  // Additional scenes will be composed as we progress through phases
+  // Untuk sekarang hanya Intro (scene S01-S04).
+  // Composition lain ditambahkan seiring progres fase berikutnya.
   return (
-    <Canvas
-      title="Aplikasi Integral: Volume Benda Putar"
-      subtitle="Kalkulus - Metode Cakram, Cincin, dan Kulit Tabung"
-      productId="volume-benda-putar"
-      showNavBar
-      allowStop
-      overwrite
-    >
-      <IntroComposition />
-    </Canvas>
+    <Composition
+      id="Intro"
+      component={IntroComposition}
+      durationInFrames={INTRO_DURATION}
+      fps={FPS}
+      width={1920}
+      height={1080}
+    />
   );
 };

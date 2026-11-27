@@ -3,15 +3,16 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "dev": "remotion preview",
-    "build": "remotion render",
+    "dev": "remotion preview src/index.ts",
+    "build": "remotion render src/index.ts Intro out/intro.mp4",
     "test": "tsc --noEmit"
   },
   "dependencies": {
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
-    "remotion": "^4.0.539",
-    "@remotion/three": "^4.0.539",
+    "remotion": "4.0.547",
+    "@remotion/cli": "4.0.547",
+    "@remotion/three": "4.0.547",
     "three": "^0.158.0",
     "@react-three/fiber": "^8.13.5",
     "@react-three/drei": "^9.88.0"

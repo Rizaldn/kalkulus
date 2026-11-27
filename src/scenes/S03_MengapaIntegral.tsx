@@ -1,7 +1,5 @@
 import * as React from 'react';
-import { useCurrentFrame, useValue } from 'remotion';
-import { Canvas } from '@remotion/canvas';
-import { Group, Circle, Path, Line, Use, Text, Rect } from '@remotion/svg';
+import { random, useCurrentFrame } from 'remotion';
 
 const WARNA = {
   latar: '#1a1a2e',
@@ -21,10 +19,12 @@ export const S03_MengapaIntegral = () => {
   const progress = sceneDuration > 0 ? sceneFrame / sceneDuration : 0;
 
   return (
-    <Canvas width={1920} height={1080} style={{ backgroundColor: WARNA.latar }}>
-      <Group>
+    <svg width="1920" height="1080" viewBox="0 0 1920 1080">
+      <rect width="1920" height="1080" fill={WARNA.latar} />
+
+      <g>
         {/* Judul scene */}
-        <Text
+        <text
           x={960}
           y={100}
           fontSize={48}
@@ -33,11 +33,11 @@ export const S03_MengapaIntegral = () => {
           textAnchor="middle"
         >
           Mengapa Integral Bisa Menghitung Volume?
-        </Text>
+        </text>
 
         {/* Benda putar dari S02, dengan bidang iris */}
         <g opacity={0.5}>
-          <Line
+          <line
             x1={960}
             y1={100}
             x2={960}
@@ -46,7 +46,7 @@ export const S03_MengapaIntegral = () => {
             strokeWidth={2}
             strokeDasharray="5, 5"
           />
-          <Line
+          <line
             x1={400}
             y1={500}
             x2={1480}
@@ -62,19 +62,19 @@ export const S03_MengapaIntegral = () => {
           <g>
             {/* Benda putar sampingan */}
             <g>
-              <Circle cx={960} cy={500} r={300} fill="#e94560" opacity={0.2} />
-              <Circle cx={960} cy={500} r={200} fill="#21c35c" opacity={0.2} />
+              <circle cx={960} cy={500} r={300} fill="#e94560" opacity={0.2} />
+              <circle cx={960} cy={500} r={200} fill="#21c35c" opacity={0.2} />
             </g>
 
             {/* Satu irisan yang ditarik keluar */}
-            <Rect
+            <rect
               x={900}
               y={500 - 20}
               width={20}
               height={40}
-              fill={Warna.irisan}
+              fill={WARNA.irisan}
             />
-            <Line
+            <line
               x1={960}
               y1={500}
               x2={900}
@@ -82,24 +82,12 @@ export const S03_MengapaIntegral = () => {
               stroke={WARNA.dx}
               strokeWidth={2}
             />
-            <Text
-              x={880}
-              y={480}
-              fontSize={20}
-              fill="#000"
-              textAnchor="end"
-            >
+            <text x={880} y={480} fontSize={20} fill="#000" textAnchor="end">
               Δx
-            </Text>
-            <Text
-              x={960}
-              y={520}
-              fontSize={20}
-              fill="#000"
-              textAnchor="middle"
-            >
+            </text>
+            <text x={960} y={520} fontSize={20} fill="#000" textAnchor="middle">
               V = πr²Δx
-            </Text>
+            </text>
           </g>
         )}
 
@@ -107,35 +95,29 @@ export const S03_MengapaIntegral = () => {
         {frame >= 3726 && frame <= 5457 && (
           <g>
             {/* Label Σ */}
-            <Text
-              x={100}
-              y={200}
-              fontSize={36}
-              fill={WARNA.nBaris}
-              textAnchor="middle"
-            >
+            <text x={100} y={200} fontSize={36} fill={WARNA.nBaris} textAnchor="middle">
               Σ ΔV ≈ ...
-            </Text>
+            </text>
 
             {/* Irisan yang menyala berurutan */}
-            {Array.from({ length: 48 }, (_, i) => i).map((i, idx) => {
-              const irisanIndex = Math.min(i, 47);
+            {Array.from({ length: 48 }, (_, i) => {
               const nProgress = progress * 48;
               const nValue = Math.min(Math.floor(nProgress), 48);
               const isActive = i < nValue;
 
+              // random() dari Remotion bersifat deterministik (seed tetap),
+              // jadi posisi irisan tidak berubah-ubah di setiap frame.
+              const offsetX = (random(`irisan-x-${i}`) - 0.5) * 200;
+              const offsetY = (random(`irisan-y-${i}`) - 0.5) * 200;
+
               return (
                 <g
                   key={i}
-                  transform={`translate(${960 + (Math.random() - 0.5) * 200}, ${500 + (Math.random() - 0.5) * 200})`}
+                  transform={`translate(${960 + offsetX}, ${500 + offsetY})`}
                   opacity={isActive ? 1 : 0.3}
                 >
-                  <Rect
-                    width={20}
-                    height={40}
-                    fill={Warna.irisan}
-                  />
-                  <Line
+                  <rect width={20} height={40} fill={WARNA.irisan} />
+                  <line
                     x1={1020}
                     y1={500}
                     x2={1020}
@@ -149,15 +131,9 @@ export const S03_MengapaIntegral = () => {
             })}
 
             {/* Panel rumus */}
-            <Text
-              x={1800}
-              y={200}
-              fontSize={36}
-              fill={WARNA.nBaris}
-              textAnchor="middle"
-            >
+            <text x={1800} y={200} fontSize={36} fill={WARNA.nBaris} textAnchor="middle">
               V ≈ Σ ΔVᵢ
-            </Text>
+            </text>
           </g>
         )}
 
@@ -165,132 +141,62 @@ export const S03_MengapaIntegral = () => {
         {frame >= 5458 && frame <= 5965 && (
           <g>
             {/* Σ berubah menjadi ∫ */}
-            <Text
-              x={600}
-              y={300}
-              fontSize={48}
-              fill={WARNA.nBaris}
-            >
+            <text x={600} y={300} fontSize={48} fill={WARNA.nBaris}>
               ∫
-            </Text>
+            </text>
 
             {/* Rumus lengkap */}
-            <Text
-              x={960}
-              y={400}
-              fontSize={36}
-              fill="#fff"
-              textAnchor="middle"
-            >
+            <text x={960} y={400} fontSize={36} fill="#fff" textAnchor="middle">
               V = ∫ₐᵇ dV
-            </Text>
+            </text>
 
             {/* Panel per simbol */}
             <g>
-              <Text
-                x={800}
-                y={480}
-                fontSize={24}
-                fill="#888"
-              >
+              <text x={800} y={480} fontSize={24} fill="#888">
                 ∫ → jumlah
-              </Text>
-              <Text
-                x={1000}
-                y={480}
-                fontSize={24}
-                fill="#888"
-              >
+              </text>
+              <text x={1000} y={480} fontSize={24} fill="#888">
                 Δx → dx
-              </Text>
-              <Text
-                x={1200}
-                y={480}
-                fontSize={24}
-                fill="#888"
-              >
+              </text>
+              <text x={1200} y={480} fontSize={24} fill="#888">
                 a, b → batas
-              </Text>
+              </text>
             </g>
 
             {/* Tanda-tanda spesifik yang disorot */}
             {progress > 0.8 && (
               <g>
-                <Text
-                  x={960}
-                  y={550}
-                  fontSize={24}
-                  fill="#ffd166"
-                  textAnchor="middle"
-                >
+                <text x={960} y={550} fontSize={24} fill="#ffd166" textAnchor="middle">
                   ∫
-                </Text>
-                <Text
-                  x={960}
-                  y={600}
-                  fontSize={24}
-                  fill="#ffd166"
-                  textAnchor="middle"
-                >
+                </text>
+                <text x={960} y={600} fontSize={24} fill="#ffd166" textAnchor="middle">
                   dV
-                </Text>
-                <Text
-                  x={960}
-                  y={650}
-                  fontSize={24}
-                  fill="#ffd166"
-                  textAnchor="middle"
-                >
+                </text>
+                <text x={960} y={650} fontSize={24} fill="#ffd166" textAnchor="middle">
                   a
-                </Text>
-                <Text
-                  x={960}
-                  y={700}
-                  fontSize={24}
-                  fill="#ffd166"
-                  textAnchor="middle"
-                >
+                </text>
+                <text x={960} y={700} fontSize={24} fill="#ffd166" textAnchor="middle">
                   b
-                </Text>
+                </text>
               </g>
             )}
           </g>
         )}
 
         {/* Label shot descriptions */}
-        <Text
-          x={50}
-          y={980}
-          fontSize={20}
-          fill="#888"
-        >
+        <text x={50} y={980} fontSize={20} fill="#888">
           Shot A: Satu irisan ditarik keluar
-        </Text>
-        <Text
-          x={50}
-          y={1010}
-          fontSize={20}
-          fill="#888"
-        >
+        </text>
+        <text x={50} y={1010} fontSize={20} fill="#888">
           Shot B: Semua irisan + penghitung Σ
-        </Text>
-        <Text
-          x={50}
-          y={1030}
-          fontSize={20}
-          fill="#888"
-        >
+        </text>
+        <text x={50} y={1030} fontSize={20} fill="#888">
           Shot C: n = 6, 12, 24, 48
-        </Text>
-        <Text
-          x={50}
-          y={1050}
-          fontSize={20}
-          fill="#888"
-        >
+        </text>
+        <text x={50} y={1050} fontSize={20} fill="#888">
           Shot D: Σ menjelma ∫, Δx → dx
-        </Text>
-      </Group>
-    </Canvas>
+        </text>
+      </g>
+    </svg>
   );
 };
