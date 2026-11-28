@@ -28,25 +28,6 @@ const toSec = (s) => {
   return +h * 3600 + +m * 60 + +sec + +ms / 1000;
 };
 
-// Koreksi salah ketik hasil transkripsi di narasi_final.srt (file aslinya tidak diubah).
-// Hapus/ubah daftar ini bila SRT sudah dibetulkan di sumbernya.
-const KOREKSI = [
-  [/\bfas bunga\b/g, 'vas bunga'],
-  [/\bFertanyaannya\b/g, 'Pertanyaannya'],
-  [/\bTujuhannya\b/g, 'Tujuannya'],
-  [/\bjajak\b/g, 'jejak'],
-  [/\bfx\b/gi, 'f(x)'],
-  [/\btega keluru\b/g, 'tegak lurus'],
-  [/\bmenyurupai\b/g, 'menyerupai'],
-  [/\bpolumen\b/g, 'volume'],
-  [/\btahingga\b/g, 'tak hingga'],
-  [/\bchakram/gi, (m) => (m[0] === 'C' ? 'Cakram' : 'cakram')],
-  [/\bcoin pipi\b/g, 'koin pipih'],
-  [/\bkulitabung\b/g, 'kulit tabung'],
-  [/\bDV\b/g, 'dV'],
-];
-const koreksi = (text) => KOREKSI.reduce((t, [re, to]) => t.replace(re, to), text);
-
 const srt = readFileSync(join(ROOT, 'narasi_final.srt'), 'utf8').replace(/\r/g, '').trim();
 const cues = [];
 for (const block of srt.split(/\n\n+/)) {
@@ -54,7 +35,7 @@ for (const block of srt.split(/\n\n+/)) {
   const [a, b] = lines[1].split('-->');
   const m = lines.slice(2).join(' ').match(/^\[(S\d+)\]\s*(.*)$/s);
   if (!m) throw new Error(`Cue tanpa tag [Sxx]: ${block}`);
-  cues.push({ scene: m[1], start: toSec(a), end: toSec(b), text: koreksi(m[2].trim()) });
+  cues.push({ scene: m[1], start: toSec(a), end: toSec(b), text: m[2].trim() });
 }
 
 const sceneIds = [...new Set(cues.map((c) => c.scene))];

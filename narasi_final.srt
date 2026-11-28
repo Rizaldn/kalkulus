@@ -8,7 +8,7 @@
 
 3
 00:00:03,320 --> 00:00:04,200
-[S01] fas bunga,
+[S01] vas bunga,
 
 4
 00:00:04,580 --> 00:00:05,120
@@ -36,7 +36,7 @@
 
 10
 00:00:12,980 --> 00:00:13,620
-[S01] Fertanyaannya,
+[S01] Pertanyaannya,
 
 11
 00:00:14,020 --> 00:00:16,060
@@ -64,7 +64,7 @@
 
 17
 00:00:23,480 --> 00:00:23,940
-[S01] Tujuhannya,
+[S01] Tujuannya,
 
 18
 00:00:24,040 --> 00:00:25,040
@@ -104,7 +104,7 @@
 
 27
 00:00:38,440 --> 00:00:40,320
-[S02] y sama dengan fx.
+[S02] y sama dengan f(x).
 
 28
 00:00:40,620 --> 00:00:41,220
@@ -116,7 +116,7 @@
 
 30
 00:00:43,360 --> 00:00:45,920
-[S02] nilai fx menunjukkan tinggi kurva di
+[S02] nilai f(x) menunjukkan tinggi kurva di
 
 31
 00:00:45,920 --> 00:00:46,460
@@ -184,7 +184,7 @@
 
 47
 00:01:09,300 --> 00:01:11,200
-[S02] Perhatikan jajak yang ditinggalkannya.
+[S02] Perhatikan jejak yang ditinggalkannya.
 
 48
 00:01:11,940 --> 00:01:12,160
@@ -236,7 +236,7 @@
 
 60
 00:01:33,220 --> 00:01:35,020
-[S02] kalau benda ini dipotong tega keluru
+[S02] kalau benda ini dipotong tegak lurus
 
 61
 00:01:35,020 --> 00:01:35,680
@@ -284,7 +284,7 @@
 
 72
 00:01:53,160 --> 00:01:56,160
-[S03] Setiap potongan hampir menyurupai tabung pendek,
+[S03] Setiap potongan hampir menyerupai tabung pendek,
 
 73
 00:01:56,540 --> 00:01:58,020
@@ -356,7 +356,7 @@
 
 90
 00:02:29,660 --> 00:02:32,040
-[S03] taksirannya makin dekat ke polumen sebenarnya.
+[S03] taksirannya makin dekat ke volume sebenarnya.
 
 91
 00:02:32,520 --> 00:02:34,840
@@ -364,7 +364,7 @@
 
 92
 00:02:34,840 --> 00:02:36,680
-[S03] banyaknya irisan menuju tahingga,
+[S03] banyaknya irisan menuju tak hingga,
 
 93
 00:02:36,960 --> 00:02:38,860
@@ -392,11 +392,11 @@
 
 99
 00:02:50,560 --> 00:02:52,880
-[S03] DV mulai dari batas A sampai
+[S03] dV mulai dari batas a sampai
 
 100
 00:02:52,880 --> 00:02:53,460
-[S03] batas B.
+[S03] batas b.
 
 101
 00:02:53,940 --> 00:02:56,460
@@ -432,11 +432,11 @@
 
 109
 00:03:09,300 --> 00:03:10,140
-[S04] metode chakram.
+[S04] metode cakram.
 
 110
 00:03:10,600 --> 00:03:13,620
-[S04] Irisannya seperti coin pipi yang penuh.
+[S04] Irisannya seperti koin pipih yang penuh.
 
 111
 00:03:13,620 --> 00:03:14,740
@@ -448,7 +448,7 @@
 
 113
 00:03:16,680 --> 00:03:19,400
-[S04] Irisannya seperti chakram yang tengahnya berlubang.
+[S04] Irisannya seperti cakram yang tengahnya berlubang.
 
 114
 00:03:19,940 --> 00:03:20,860
@@ -456,7 +456,7 @@
 
 115
 00:03:21,480 --> 00:03:22,740
-[S04] metode kulitabung.
+[S04] metode kulit tabung.
 
 116
 00:03:23,200 --> 00:03:26,420
@@ -476,7 +476,7 @@
 
 120
 00:03:34,110 --> 00:03:36,470
-[S05] Metode chakram dipake ketika ada era
+[S05] Metode cakram dipakai ketika daerah
 
 121
 00:03:36,470 --> 00:03:39,170
@@ -500,23 +500,23 @@
 
 126
 00:03:45,910 --> 00:03:48,010
-[S05] daerah di bawah kurva Y sama
+[S05] daerah di bawah kurva y sama
 
 127
 00:03:48,010 --> 00:03:49,390
-[S05] dengan akar X.
+[S05] dengan akar x.
 
 128
 00:03:49,630 --> 00:03:51,430
-[S05] Dari X sama dengan 0 sampai
+[S05] Dari x sama dengan 0 sampai
 
 129
 00:03:51,430 --> 00:03:52,810
-[S05] X sama dengan 1.
+[S05] x sama dengan 1.
 
 130
 00:03:53,150 --> 00:03:54,870
-[S05] Diputar mengelilingi sumbu X.
+[S05] Diputar mengelilingi sumbu x.
 
 131
 00:03:55,310 --> 00:03:56,390
@@ -528,7 +528,7 @@
 
 133
 00:03:58,990 --> 00:04:00,370
-[S05] Di X sama dengan 0,
+[S05] Di x sama dengan 0,
 
 134
 00:04:00,490 --> 00:04:01,150
@@ -536,7 +536,7 @@
 
 135
 00:04:01,510 --> 00:04:03,790
-[S05] Di X sama dengan 0,25,
+[S05] Di x sama dengan 0,25,
 
 136
 00:04:04,230 --> 00:04:06,830
@@ -548,7 +548,7 @@
 
 138
 00:04:08,890 --> 00:04:10,550
-[S05] Dan di X sama dengan 1,
+[S05] Dan di x sama dengan 1,
 
 139
 00:04:10,990 --> 00:04:11,850
@@ -568,7 +568,7 @@
 
 143
 00:04:16,990 --> 00:04:19,070
-[S05] Menempel tepat pada sumbu X.
+[S05] Menempel tepat pada sumbu x.
 
 144
 00:04:19,390 --> 00:04:20,750
@@ -576,7 +576,7 @@
 
 145
 00:04:21,070 --> 00:04:23,130
-[S05] Itu tanda bahwa metode chakram cocok.
+[S05] Itu tanda bahwa metode cakram cocok.
 
 146
 00:04:24,250 --> 00:04:27,090
@@ -584,11 +584,11 @@
 
 147
 00:04:27,090 --> 00:04:28,490
-[S06] tipis di posisi X.
+[S06] tipis di posisi x.
 
 148
 00:04:28,770 --> 00:04:30,590
-[S06] Lebarnya kita sebut DX.
+[S06] Lebarnya kita sebut dx.
 
 149
 00:04:31,170 --> 00:04:32,190
@@ -596,7 +596,7 @@
 
 150
 00:04:32,570 --> 00:04:34,470
-[S06] tinggi irisan boleh diangkap sama dari
+[S06] tinggi irisan boleh dianggap sama dari
 
 151
 00:04:34,470 --> 00:04:36,210
@@ -612,7 +612,7 @@
 
 154
 00:04:39,290 --> 00:04:40,790
-[S06] yaitu akar X.
+[S06] yaitu akar x.
 
 155
 00:04:40,790 --> 00:04:42,270
@@ -640,11 +640,11 @@
 
 161
 00:04:52,410 --> 00:04:52,730
-[S06] X.
+[S06] x.
 
 162
 00:04:53,090 --> 00:04:53,890
-[S06] seprempat putaran,
+[S06] seperempat putaran,
 
 163
 00:04:54,370 --> 00:04:55,230
@@ -668,11 +668,11 @@
 
 168
 00:05:02,590 --> 00:05:04,370
-[S06] Bentuk seperti coin inilah yang kita
+[S06] Bentuk seperti koin inilah yang kita
 
 169
 00:05:04,370 --> 00:05:05,030
-[S06] sebut chakram.
+[S06] sebut cakram.
 
 170
 00:05:05,190 --> 00:05:06,890
@@ -684,19 +684,19 @@
 
 172
 00:05:09,690 --> 00:05:11,850
-[S07] Setiap irisan di posisi X yang
+[S07] Setiap irisan di posisi x yang
 
 173
 00:05:11,850 --> 00:05:14,110
-[S07] berbeda menghasilkan chakramnya sendiri.
+[S07] berbeda menghasilkan cakramnya sendiri.
 
 174
 00:05:14,530 --> 00:05:16,350
-[S07] Didekat X sama dengan nol,
+[S07] Di dekat x sama dengan nol,
 
 175
 00:05:16,630 --> 00:05:17,570
-[S07] chakramnya kecil.
+[S07] cakramnya kecil.
 
 176
 00:05:17,850 --> 00:05:18,910
@@ -704,19 +704,19 @@
 
 177
 00:05:19,230 --> 00:05:20,510
-[S07] akar X makin besar.
+[S07] akar x makin besar.
 
 178
 00:05:20,970 --> 00:05:23,030
-[S07] Jadi chakramnya juga makin besar.
+[S07] Jadi cakramnya juga makin besar.
 
 179
 00:05:23,690 --> 00:05:26,890
-[S07] Susun banyak chakram merdampingan dan bentuk
+[S07] Susun banyak cakram berdampingan dan bentuk
 
 180
 00:05:26,890 --> 00:05:28,030
-[S07] bendahnya mulai keliatan.
+[S07] bendanya mulai kelihatan.
 
 181
 00:05:28,530 --> 00:05:30,990
@@ -728,7 +728,7 @@
 
 183
 00:05:32,130 --> 00:05:34,410
-[S07] makin tipis chakramnya dan makin banyak
+[S07] makin tipis cakramnya dan makin banyak
 
 184
 00:05:34,410 --> 00:05:34,990
@@ -748,7 +748,7 @@
 
 188
 00:05:42,270 --> 00:05:44,170
-[S08] Kita perbesar satu chakram.
+[S08] Kita perbesar satu cakram.
 
 189
 00:05:44,730 --> 00:05:46,870
@@ -760,7 +760,7 @@
 
 191
 00:05:48,310 --> 00:05:50,470
-[S08] Pusat chakram ini ada tepat di
+[S08] Pusat cakram ini ada tepat di
 
 192
 00:05:50,470 --> 00:05:52,650
@@ -776,11 +776,11 @@
 
 195
 00:05:55,370 --> 00:05:55,710
-[S08] X.
+[S08] x.
 
 196
 00:05:56,530 --> 00:05:57,370
-[S08] Untuk follow me,
+[S08] Untuk volume,
 
 197
 00:05:57,610 --> 00:05:58,890
@@ -788,7 +788,7 @@
 
 198
 00:05:59,010 --> 00:06:00,490
-[S08] yaitu PR Quadrat.
+[S08] yaitu πr².
 
 199
 00:06:00,790 --> 00:06:02,330
@@ -824,11 +824,11 @@
 
 207
 00:06:15,610 --> 00:06:17,150
-[S08] Sekarang ingat RTP.
+[S08] Sekarang ingat arti pi.
 
 208
 00:06:17,550 --> 00:06:20,290
-[S08] P adalah keliling-lingkaran dibagi diameternya.
+[S08] Pi adalah keliling lingkaran dibagi diameternya.
 
 209
 00:06:20,590 --> 00:06:22,450
@@ -836,11 +836,11 @@
 
 210
 00:06:22,970 --> 00:06:25,710
-[S08] Jadi keliling-lingkaran sama dengan 2PR.
+[S08] Jadi keliling lingkaran sama dengan 2πr.
 
 211
 00:06:26,410 --> 00:06:28,610
-[S08] Tinggi persegi panjang tadi mendekati R.
+[S08] Tinggi persegi panjang tadi mendekati r.
 
 212
 00:06:28,610 --> 00:06:30,670
@@ -852,83 +852,83 @@
 
 214
 00:06:33,070 --> 00:06:34,310
-[S08] dan setengahnya dibawah.
+[S08] dan setengahnya di bawah.
 
 215
 00:06:34,670 --> 00:06:35,890
-[S08] Jadi alasnya PR.
+[S08] Jadi alasnya πr.
 
 216
 00:06:36,430 --> 00:06:37,830
-[S08] Alas di kali tinggi.
+[S08] Alas dikali tinggi.
 
 217
 00:06:38,310 --> 00:06:39,470
-[S08] PR di kali R.
+[S08] πr dikali r.
 
 218
 00:06:39,810 --> 00:06:41,330
-[S08] Sama dengan PR Quadrat.
+[S08] Sama dengan πr².
 
 219
 00:06:42,490 --> 00:06:45,330
-[S09] Chakram adalah tabung yang sangat pendek.
+[S09] Cakram adalah tabung yang sangat pendek.
 
 220
 00:06:45,750 --> 00:06:47,490
-[S09] Follow me tabung sama dengan luas
+[S09] Volume tabung sama dengan luas
 
 221
 00:06:47,490 --> 00:06:48,530
-[S09] alas di kali tebal.
+[S09] alas dikali tebal.
 
 222
 00:06:48,990 --> 00:06:51,230
-[S09] Luas alasnya PR Quadrat.
+[S09] Luas alasnya πr².
 
 223
 00:06:51,610 --> 00:06:52,810
-[S09] Tebalnya DX.
+[S09] Tebalnya dx.
 
 224
 00:06:53,530 --> 00:06:55,530
-[S09] Jadi follow me satu chakram kita
+[S09] Jadi volume satu cakram kita
 
 225
 00:06:55,530 --> 00:06:56,530
-[S09] sebut DV.
+[S09] sebut dV.
 
 226
 00:06:56,530 --> 00:06:59,670
-[S09] Sama dengan PR Quadrat DX.
+[S09] Sama dengan πr² dx.
 
 227
 00:07:00,710 --> 00:07:03,410
-[S09] Sekarang ganti R dengan akar X.
+[S09] Sekarang ganti r dengan akar x.
 
 228
 00:07:03,750 --> 00:07:06,230
-[S09] Akar X yang dikuadratkan kembali menjadi
+[S09] Akar x yang dikuadratkan kembali menjadi
 
 229
 00:07:06,230 --> 00:07:06,710
-[S09] X.
+[S09] x.
 
 230
 00:07:07,030 --> 00:07:10,490
-[S09] Jadi DV sama dengan PX DX.
+[S09] Jadi dV sama dengan πx dx.
 
 231
 00:07:11,450 --> 00:07:13,850
-[S09] Terakhir jumlahkan semua chakram.
+[S09] Terakhir jumlahkan semua cakram.
 
 232
 00:07:14,110 --> 00:07:15,870
-[S09] Dari X sama dengan 0 sampai
+[S09] Dari x sama dengan 0 sampai
 
 233
 00:07:15,870 --> 00:07:17,050
-[S09] X sama dengan 1.
+[S09] x sama dengan 1.
 
 234
 00:07:17,490 --> 00:07:19,110
@@ -944,27 +944,27 @@
 
 237
 00:07:23,110 --> 00:07:25,430
-[S09] P di kali akar X Quadrat.
+[S09] π dikali akar x kuadrat.
 
 238
 00:07:25,430 --> 00:07:26,390
-[S09] DX.
+[S09] dx.
 
 239
 00:07:27,430 --> 00:07:30,390
-[S09] Bentuk umumnya V sama dengan P
+[S09] Bentuk umumnya V sama dengan π
 
 240
 00:07:30,390 --> 00:07:32,410
-[S09] kali integral dari A sampai B.
+[S09] kali integral dari a sampai b.
 
 241
 00:07:32,750 --> 00:07:34,910
-[S09] FX dikuadratkan DX.
+[S09] f(x) dikuadratkan dx.
 
 242
 00:07:35,530 --> 00:07:37,350
-[S09] P dan pangkat 2 datang dari
+[S09] π dan pangkat 2 datang dari
 
 243
 00:07:37,350 --> 00:07:38,170
@@ -972,7 +972,7 @@
 
 244
 00:07:38,590 --> 00:07:40,550
-[S09] DX datang dari tebal chakram.
+[S09] dx datang dari tebal cakram.
 
 245
 00:07:40,890 --> 00:07:42,910
@@ -988,7 +988,7 @@
 
 248
 00:07:48,610 --> 00:07:51,450
-[S10] Mulai dari V sama dengan P
+[S10] Mulai dari V sama dengan π
 
 249
 00:07:51,450 --> 00:07:53,450
@@ -996,11 +996,11 @@
 
 250
 00:07:53,450 --> 00:07:55,490
-[S10] Akar X Quadrat DX.
+[S10] Akar x kuadrat dx.
 
 251
 00:07:56,130 --> 00:07:58,390
-[S10] P itu bilang tetap atau konstanta.
+[S10] π itu bilang tetap atau konstanta.
 
 252
 00:07:58,650 --> 00:08:00,670
@@ -1008,15 +1008,15 @@
 
 253
 00:08:01,830 --> 00:08:02,790
-[S10] Sedarhanakan dulu.
+[S10] Sederhanakan dulu.
 
 254
 00:08:03,430 --> 00:08:05,890
-[S10] Akar X Quadrat sama dengan X.
+[S10] Akar x kuadrat sama dengan x.
 
 255
 00:08:06,150 --> 00:08:08,270
-[S10] Yang perlu diintegralkan tinggal X.
+[S10] Yang perlu diintegralkan tinggal x.
 
 256
 00:08:09,330 --> 00:08:11,850
@@ -1028,11 +1028,11 @@
 
 258
 00:08:14,270 --> 00:08:14,690
-[S10] X.
+[S10] x.
 
 259
 00:08:15,110 --> 00:08:16,270
-[S10] Pake aturan pangkat,
+[S10] Pakai aturan pangkat,
 
 260
 00:08:16,470 --> 00:08:17,750
@@ -1052,7 +1052,7 @@
 
 264
 00:08:24,350 --> 00:08:26,530
-[S10] X sama dengan X pangkat satu.
+[S10] x sama dengan x pangkat satu.
 
 265
 00:08:26,870 --> 00:08:28,030
@@ -1064,7 +1064,7 @@
 
 267
 00:08:29,570 --> 00:08:31,610
-[S10] Hasilnya X Quadrat per dua.
+[S10] Hasilnya x kuadrat per dua.
 
 268
 00:08:32,330 --> 00:08:32,650
@@ -1072,11 +1072,11 @@
 
 269
 00:08:33,110 --> 00:08:35,210
-[S10] Turunan X Quadrat per dua memang
+[S10] Turunan x kuadrat per dua memang
 
 270
 00:08:35,210 --> 00:08:35,690
-[S10] X.
+[S10] x.
 
 271
 00:08:36,430 --> 00:08:38,650
@@ -1096,7 +1096,7 @@
 
 275
 00:08:44,350 --> 00:08:46,130
-[S10] Masukkan X sama dengan satu.
+[S10] Masukkan x sama dengan satu.
 
 276
 00:08:46,590 --> 00:08:47,970
@@ -1104,7 +1104,7 @@
 
 277
 00:08:47,970 --> 00:08:50,270
-[S10] Masukkan X sama dengan nol.
+[S10] Masukkan x sama dengan nol.
 
 278
 00:08:50,530 --> 00:08:51,570
@@ -1188,11 +1188,11 @@
 
 298
 00:09:29,210 --> 00:09:29,970
-[S10] Satu jatatan.
+[S10] Satu catatan.
 
 299
 00:09:30,570 --> 00:09:32,350
-[S10] Kalau sumbu putarnya sumbu ye,
+[S10] Kalau sumbu putarnya sumbu y,
 
 300
 00:09:32,750 --> 00:09:33,750
@@ -1200,15 +1200,15 @@
 
 301
 00:09:34,170 --> 00:09:36,990
-[S10] Jari-jarinya geye dan integralnya terhadap
+[S10] Jari-jarinya g(y) dan integralnya terhadap
 
 302
 00:09:36,990 --> 00:09:37,250
-[S10] ye.
+[S10] y.
 
 303
 00:09:37,690 --> 00:09:38,970
-[S10] Ide nya persis sama.
+[S10] Idenya persis sama.
 
 304
 00:09:41,230 --> 00:09:44,270
@@ -1220,7 +1220,7 @@
 
 306
 00:09:44,850 --> 00:09:47,730
-[S11] Dipake ketika ada celah antara daerah
+[S11] Dipakai ketika ada celah antara daerah
 
 307
 00:09:47,730 --> 00:09:50,390
@@ -1232,11 +1232,11 @@
 
 309
 00:09:51,970 --> 00:09:54,070
-[S11] daerah yang dibatasi ye sama dengan
+[S11] daerah yang dibatasi y sama dengan
 
 310
 00:09:54,070 --> 00:09:56,590
-[S11] x dan ye sama dengan x²
+[S11] x dan y sama dengan x²
 
 311
 00:09:56,590 --> 00:09:58,810
@@ -1248,7 +1248,7 @@
 
 313
 00:10:00,850 --> 00:10:02,070
-[S11] yang satu lagi para bola.
+[S11] yang satu lagi parabola.
 
 314
 00:10:02,690 --> 00:10:03,170
@@ -1276,7 +1276,7 @@
 
 320
 00:10:12,550 --> 00:10:14,930
-[S11] X dikali x kurang 1 sama
+[S11] x dikali x kurang 1 sama
 
 321
 00:10:14,930 --> 00:10:15,550
@@ -1296,7 +1296,7 @@
 
 325
 00:10:22,630 --> 00:10:23,530
-[S11] Mana yang diatas?
+[S11] Mana yang di atas?
 
 326
 00:10:24,050 --> 00:10:24,350
@@ -1312,19 +1312,19 @@
 
 329
 00:10:28,510 --> 00:10:30,190
-[S11] Para bola memberi 0,25.
+[S11] Parabola memberi 0,25.
 
 330
 00:10:30,790 --> 00:10:32,810
-[S11] Jadi diantara 0 dan 1,
+[S11] Jadi di antara 0 dan 1,
 
 331
 00:10:33,250 --> 00:10:34,670
-[S11] garis ada diatas para bola.
+[S11] garis ada di atas parabola.
 
 332
 00:10:34,670 --> 00:10:37,470
-[S11] Daerah diantara keduanya inilah yang diputar.
+[S11] Daerah di antara keduanya inilah yang diputar.
 
 333
 00:10:37,950 --> 00:10:38,550
@@ -1332,7 +1332,7 @@
 
 334
 00:10:38,930 --> 00:10:40,890
-[S11] ada celah diantara daerah ini dan
+[S11] ada celah di antara daerah ini dan
 
 335
 00:10:40,890 --> 00:10:41,490
@@ -1380,7 +1380,7 @@
 
 346
 00:10:59,470 --> 00:11:00,830
-[S12] Ditulis air besar x.
+[S12] Ditulis R besar x.
 
 347
 00:11:00,830 --> 00:11:03,070
@@ -1396,7 +1396,7 @@
 
 350
 00:11:06,510 --> 00:11:08,370
-[S12] jadi air besar x sama dengan
+[S12] jadi R besar x sama dengan
 
 351
 00:11:08,370 --> 00:11:08,850
@@ -1412,7 +1412,7 @@
 
 354
 00:11:11,390 --> 00:11:12,790
-[S12] Ditulis air kecil x.
+[S12] Ditulis r kecil x.
 
 355
 00:11:13,190 --> 00:11:14,650
@@ -1424,11 +1424,11 @@
 
 357
 00:11:16,390 --> 00:11:17,750
-[S12] Ujung itu ada di para bola.
+[S12] Ujung itu ada di parabola.
 
 358
 00:11:18,110 --> 00:11:20,150
-[S12] Jadi air kecil x sama dengan
+[S12] Jadi r kecil x sama dengan
 
 359
 00:11:20,150 --> 00:11:20,710
@@ -1448,15 +1448,15 @@
 
 363
 00:11:25,790 --> 00:11:27,550
-[S12] Jari-jari dalam bukan panjang irisanya.
+[S12] Jari-jari dalam bukan panjang irisannya.
 
 364
 00:11:27,550 --> 00:11:30,170
-[S12] Panjang irisan hanyalah selisi air dan
+[S12] Panjang irisan hanyalah selisih R dan
 
 365
 00:11:30,170 --> 00:11:30,470
-[S12] air.
+[S12] r.
 
 366
 00:11:31,670 --> 00:11:34,710
@@ -1468,7 +1468,7 @@
 
 368
 00:11:37,930 --> 00:11:38,590
-[S13] -jari air.
+[S13] -jari R.
 
 369
 00:11:38,870 --> 00:11:41,570
@@ -1476,7 +1476,7 @@
 
 370
 00:11:41,570 --> 00:11:42,150
-[S13] -jari air.
+[S13] -jari r.
 
 371
 00:11:43,390 --> 00:11:45,410
@@ -1508,7 +1508,7 @@
 
 378
 00:11:52,570 --> 00:11:54,250
-[S13] chakram yang berlubang di tengah.
+[S13] cakram yang berlubang di tengah.
 
 379
 00:11:54,470 --> 00:11:55,490
@@ -1548,7 +1548,7 @@
 
 388
 00:12:13,670 --> 00:12:15,770
-[S13] Dinding rongganya berasal dari para bola
+[S13] Dinding rongganya berasal dari parabola
 
 389
 00:12:15,770 --> 00:12:17,290
@@ -1568,7 +1568,7 @@
 
 393
 00:12:23,590 --> 00:12:26,150
-[S13] Lalu menyempit sampai ketitik di x
+[S13] Lalu menyempit sampai ke titik di x
 
 394
 00:12:26,150 --> 00:12:26,890
@@ -1600,11 +1600,11 @@
 
 401
 00:12:39,490 --> 00:12:40,330
-[S14] air besar.
+[S14] R besar.
 
 402
 00:12:40,950 --> 00:12:42,850
-[S14] Luasnya PR².
+[S14] Luasnya πR².
 
 403
 00:12:43,730 --> 00:12:44,310
@@ -1612,7 +1612,7 @@
 
 404
 00:12:44,550 --> 00:12:47,010
-[S14] keluarkan lingkaran berjari-jari air kecil
+[S14] keluarkan lingkaran berjari-jari r kecil
 
 405
 00:12:47,010 --> 00:12:47,710
@@ -1620,7 +1620,7 @@
 
 406
 00:12:48,250 --> 00:12:50,650
-[S14] Luas yang dibuang PR².
+[S14] Luas yang dibuang πr².
 
 407
 00:12:50,650 --> 00:12:53,650
@@ -1628,15 +1628,15 @@
 
 408
 00:12:54,250 --> 00:12:57,350
-[S14] PR² dikurangi PR².
+[S14] πR² dikurangi πr².
 
 409
 00:12:57,990 --> 00:12:59,310
-[S14] Pi bisa di faktorkan.
+[S14] Pi bisa difaktorkan.
 
 410
 00:12:59,570 --> 00:13:03,090
-[S14] Sehingga asama dengan pi dikali r²
+[S14] Sehingga A sama dengan pi dikali R²
 
 411
 00:13:03,090 --> 00:13:04,550
@@ -1652,11 +1652,11 @@
 
 414
 00:13:08,190 --> 00:13:10,470
-[S14] Pi dikali r kurang r,
+[S14] Pi dikali R kurang r,
 
 415
 00:13:10,630 --> 00:13:11,570
-[S14] lalu dikwadratkan.
+[S14] lalu dikuadratkan.
 
 416
 00:13:12,070 --> 00:13:12,530
@@ -1672,7 +1672,7 @@
 
 419
 00:13:18,010 --> 00:13:21,050
-[S14] Buktikan dengan angka di X sama
+[S14] Buktikan dengan angka di x sama
 
 420
 00:13:21,050 --> 00:13:22,370
@@ -1680,11 +1680,11 @@
 
 421
 00:13:22,930 --> 00:13:24,830
-[S14] Air sama dengan 0,6.
+[S14] R sama dengan 0,6.
 
 422
 00:13:25,150 --> 00:13:27,590
-[S14] Air kecil sama dengan 0,36.
+[S14] r kecil sama dengan 0,36.
 
 423
 00:13:28,470 --> 00:13:31,450
@@ -1704,11 +1704,11 @@
 
 427
 00:13:38,330 --> 00:13:40,990
-[S15] Cincin ini punya ketebalan DX.
+[S15] Cincin ini punya ketebalan dx.
 
 428
 00:13:41,550 --> 00:13:42,670
-[S15] Sama seperti chakram,
+[S15] Sama seperti cakram,
 
 429
 00:13:42,950 --> 00:13:45,230
@@ -1724,11 +1724,11 @@
 
 432
 00:13:47,590 --> 00:13:50,050
-[S15] volume-1 cincin dv sama dengan
+[S15] volume satu cincin, dV sama dengan
 
 433
 00:13:50,050 --> 00:13:53,650
-[S15] pi dikali r² dikurangi r² dikali
+[S15] pi dikali R² dikurangi r² dikali
 
 434
 00:13:53,650 --> 00:13:54,010
@@ -1736,11 +1736,11 @@
 
 435
 00:13:54,690 --> 00:13:56,850
-[S15] Jumlahkan semua cincin dari A sampai
+[S15] Jumlahkan semua cincin dari a sampai
 
 436
 00:13:56,850 --> 00:13:59,310
-[S15] B diperoleh rumus metode cincin.
+[S15] b diperoleh rumus metode cincin.
 
 437
 00:13:59,610 --> 00:14:01,990
@@ -1748,11 +1748,11 @@
 
 438
 00:14:01,990 --> 00:14:03,410
-[S15] dari A sampai B,
+[S15] dari a sampai b,
 
 439
 00:14:03,730 --> 00:14:06,750
-[S15] rx² dikurangi rx² dx.
+[S15] R(x)² dikurangi r(x)² dx.
 
 440
 00:14:07,290 --> 00:14:07,930
@@ -1780,7 +1780,7 @@
 
 446
 00:14:16,390 --> 00:14:18,110
-[S15] air sama dengan x dan air
+[S15] R sama dengan x dan r
 
 447
 00:14:18,110 --> 00:14:19,170
@@ -1792,7 +1792,7 @@
 
 449
 00:14:20,710 --> 00:14:23,690
-[S15] x² yang dikwadratkan lagi menjadi x².
+[S15] x² yang dikuadratkan lagi menjadi x⁴.
 
 450
 00:14:24,450 --> 00:14:24,990
@@ -1808,7 +1808,7 @@
 
 453
 00:14:28,930 --> 00:14:31,550
-[S15] x² dikurangi x² dx.
+[S15] x² dikurangi x⁴ dx.
 
 454
 00:14:33,310 --> 00:14:36,330
@@ -1820,11 +1820,11 @@
 
 456
 00:14:37,350 --> 00:14:41,090
-[S16] Antiturunan x² adalah x² per tiga.
+[S16] Antiturunan x² adalah x³ per tiga.
 
 457
 00:14:41,090 --> 00:14:45,600
-[S16] Antiturunan x²4 adalah x²5 per lima.
+[S16] Antiturunan x⁴ adalah x⁵ per lima.
 
 458
 00:14:45,870 --> 00:14:46,390
@@ -1832,11 +1832,11 @@
 
 459
 00:14:46,990 --> 00:14:50,870
-[S16] V sama dengan pi dikali x²3
+[S16] V sama dengan pi dikali x³
 
 460
 00:14:50,870 --> 00:14:54,750
-[S16] dikurangi x²5 per lima dengan batas
+[S16] dikurangi x⁵ per lima dengan batas
 
 461
 00:14:54,750 --> 00:14:56,090
@@ -1844,11 +1844,11 @@
 
 462
 00:14:56,530 --> 00:15:00,890
-[S16] Masukkan batas atas x²1 seperti 3
+[S16] Masukkan batas atas x sama dengan 1: 1 per 3
 
 463
 00:15:00,890 --> 00:15:01,690
-[S16] dikurangi 5.
+[S16] dikurangi 1 per 5.
 
 464
 00:15:02,350 --> 00:15:03,090
@@ -1856,7 +1856,7 @@
 
 465
 00:15:03,330 --> 00:15:05,010
-[S16] x²0 menghasilkan 0.
+[S16] x sama dengan 0 menghasilkan 0.
 
 466
 00:15:05,010 --> 00:15:07,910
@@ -1880,11 +1880,11 @@
 
 471
 00:15:16,070 --> 00:15:18,390
-[S16] Volume bendanya 2pi per lima belas.
+[S16] Volume bendanya 2π per lima belas.
 
 472
 00:15:18,650 --> 00:15:21,810
-[S16] Kira-kira 0.4191 volume.
+[S16] Kira-kira 0,419 satuan volume.
 
 473
 00:15:22,470 --> 00:15:23,950
@@ -1892,7 +1892,7 @@
 
 474
 00:15:24,290 --> 00:15:26,590
-[S16] Volume benda luar dikurangi volume orangga.
+[S16] Volume benda luar dikurangi volume rongga.
 
 475
 00:15:27,010 --> 00:15:28,730
@@ -1904,7 +1904,7 @@
 
 477
 00:15:30,750 --> 00:15:32,650
-[S16] Selisihnya 2pi per lima belas.
+[S16] Selisihnya 2π per lima belas.
 
 478
 00:15:33,870 --> 00:15:36,250
@@ -1916,7 +1916,7 @@
 
 480
 00:15:36,830 --> 00:15:38,490
-[S16] Misalnya garis Y sama dengan minu
+[S16] Misalnya garis y sama dengan minus
 
 481
 00:15:38,490 --> 00:15:38,770
@@ -1932,11 +1932,11 @@
 
 484
 00:15:42,530 --> 00:15:44,750
-[S16] Jadi R menjadi X tambah 1.
+[S16] Jadi R menjadi x tambah 1.
 
 485
 00:15:45,010 --> 00:15:47,510
-[S16] Dan semuanya R menjadi x² tambah
+[S16] Dan r menjadi x² tambah
 
 486
 00:15:47,510 --> 00:15:47,830
@@ -1944,7 +1944,7 @@
 
 487
 00:15:48,550 --> 00:15:50,370
-[S16] Kalau sumbu putarnya sumbu Y,
+[S16] Kalau sumbu putarnya sumbu y,
 
 488
 00:15:50,730 --> 00:15:51,650
@@ -1952,11 +1952,11 @@
 
 489
 00:15:52,030 --> 00:15:53,830
-[S16] Jari-jarinya dinyatakan dalam Y.
+[S16] Jari-jarinya dinyatakan dalam y.
 
 490
 00:15:54,190 --> 00:15:55,950
-[S16] Dan integralnya memakai deye.
+[S16] Dan integralnya memakai dy.
 
 491
 00:15:58,670 --> 00:16:01,910
@@ -1964,27 +1964,27 @@
 
 492
 00:16:01,910 --> 00:16:02,630
-[S17] imaginasi.
+[S17] imajinasi.
 
 493
 00:16:02,630 --> 00:16:04,710
-[S17] Metode kulitabung.
+[S17] Metode kulit tabung.
 
 494
 00:16:04,990 --> 00:16:07,930
-[S17] Soalnya daerah yang dibatasi Y sama
+[S17] Soalnya daerah yang dibatasi y sama
 
 495
 00:16:07,930 --> 00:16:10,950
-[S17] dengan 2x² dikurangi X pangka 3.
+[S17] dengan 2x² dikurangi x pangkat 3.
 
 496
 00:16:11,370 --> 00:16:13,870
-[S17] Dan Y sama dengan 0 diputar
+[S17] Dan y sama dengan 0 diputar
 
 497
 00:16:13,870 --> 00:16:15,630
-[S17] mengelilingi sumbu Y.
+[S17] mengelilingi sumbu y.
 
 498
 00:16:16,310 --> 00:16:18,250
@@ -2004,7 +2004,7 @@
 
 502
 00:16:24,030 --> 00:16:26,450
-[S17] Cari titik potong dengan Y sama
+[S17] Cari titik potong dengan y sama
 
 503
 00:16:26,450 --> 00:16:27,130
@@ -2012,7 +2012,7 @@
 
 504
 00:16:27,630 --> 00:16:30,490
-[S17] 2x² dikurangi X pangka 3 sama
+[S17] 2x² dikurangi x pangkat 3 sama
 
 505
 00:16:30,490 --> 00:16:31,150
@@ -2020,7 +2020,7 @@
 
 506
 00:16:31,150 --> 00:16:35,450
-[S17] Faktorkan X² dikali 2 kurang X
+[S17] Faktorkan x² dikali 2 kurang x
 
 507
 00:16:35,450 --> 00:16:36,390
@@ -2028,11 +2028,11 @@
 
 508
 00:16:36,710 --> 00:16:39,110
-[S17] Jadi X sama dengan 0 atau
+[S17] Jadi x sama dengan 0 atau
 
 509
 00:16:39,110 --> 00:16:40,490
-[S17] X sama dengan 2.
+[S17] x sama dengan 2.
 
 510
 00:16:41,170 --> 00:16:43,710
@@ -2040,7 +2040,7 @@
 
 511
 00:16:44,110 --> 00:16:46,250
-[S17] Puncak bukitnya ada di X sama
+[S17] Puncak bukitnya ada di x sama
 
 512
 00:16:46,250 --> 00:16:47,550
@@ -2088,7 +2088,7 @@
 
 523
 00:17:07,290 --> 00:17:09,350
-[S18] Jari-jari dalam adalah X di
+[S18] Jari-jari dalam adalah x di
 
 524
 00:17:09,350 --> 00:17:09,930
@@ -2096,7 +2096,7 @@
 
 525
 00:17:10,450 --> 00:17:12,190
-[S18] Jari-jari luar adalah X di
+[S18] Jari-jari luar adalah x di
 
 526
 00:17:12,190 --> 00:17:12,730
@@ -2108,11 +2108,11 @@
 
 528
 00:17:14,650 --> 00:17:16,610
-[S18] kita harus menyatakan X dalam Y
+[S18] kita harus menyatakan x dalam y
 
 529
 00:17:16,610 --> 00:17:18,330
-[S18] dari persamaan pangka 3 ini.
+[S18] dari persamaan pangkat 3 ini.
 
 530
 00:17:18,830 --> 00:17:21,110
@@ -2140,7 +2140,7 @@
 
 536
 00:17:33,050 --> 00:17:35,050
-[S19] X dengan lebar DX.
+[S19] x dengan lebar dx.
 
 537
 00:17:35,770 --> 00:17:37,410
@@ -2152,7 +2152,7 @@
 
 539
 00:17:38,910 --> 00:17:40,490
-[S19] jarak irisan ke sumbu Y.
+[S19] jarak irisan ke sumbu y.
 
 540
 00:17:40,950 --> 00:17:42,450
@@ -2160,11 +2160,11 @@
 
 541
 00:17:42,770 --> 00:17:44,190
-[S19] Besarnya persis X,
+[S19] Besarnya persis x,
 
 542
 00:17:44,430 --> 00:17:46,230
-[S19] jadi R sama dengan X.
+[S19] jadi r sama dengan x.
 
 543
 00:17:46,850 --> 00:17:47,210
@@ -2176,7 +2176,7 @@
 
 545
 00:17:49,070 --> 00:17:50,530
-[S19] Dia berdiri dari Y sama dengan
+[S19] Dia berdiri dari y sama dengan
 
 546
 00:17:50,530 --> 00:17:52,270
@@ -2184,11 +2184,11 @@
 
 547
 00:17:52,270 --> 00:17:55,230
-[S19] Jadi H sama dengan 2x² di
+[S19] Jadi h sama dengan 2x² di
 
 548
 00:17:55,230 --> 00:17:56,570
-[S19] kurangi X pangka 3.
+[S19] kurangi x pangkat 3.
 
 549
 00:17:57,130 --> 00:17:57,690
@@ -2200,7 +2200,7 @@
 
 551
 00:17:58,830 --> 00:17:59,870
-[S19] yaitu DX.
+[S19] yaitu dx.
 
 552
 00:18:00,590 --> 00:18:01,750
@@ -2212,7 +2212,7 @@
 
 554
 00:18:04,370 --> 00:18:06,110
-[S19] Keduanya bergantung pada X.
+[S19] Keduanya bergantung pada x.
 
 555
 00:18:06,530 --> 00:18:06,930
@@ -2220,15 +2220,15 @@
 
 556
 00:18:07,450 --> 00:18:09,150
-[S19] di X sama dengan 1.2,
+[S19] di x sama dengan 1,2,
 
 557
 00:18:09,410 --> 00:18:11,870
-[S19] jari-jarinya 1.2 dan tingginya
+[S19] jari-jarinya 1,2 dan tingginya
 
 558
 00:18:11,870 --> 00:18:13,410
-[S19] 1.152.
+[S19] 1,152.
 
 559
 00:18:14,970 --> 00:18:15,770
@@ -2236,7 +2236,7 @@
 
 560
 00:18:16,050 --> 00:18:18,570
-[S20] putar irisan ini mengelilingi sumbu Y.
+[S20] putar irisan ini mengelilingi sumbu y.
 
 561
 00:18:19,250 --> 00:18:21,030
@@ -2248,7 +2248,7 @@
 
 563
 00:18:23,490 --> 00:18:26,330
-[S20] Dia menyapus sebuah dinding yang melingkar
+[S20] Dia menyapu sebuah dinding yang melingkar
 
 564
 00:18:26,330 --> 00:18:26,790
@@ -2268,7 +2268,7 @@
 
 568
 00:18:33,510 --> 00:18:35,310
-[S20] terbuka di atas dan dibawah.
+[S20] terbuka di atas dan di bawah.
 
 569
 00:18:35,770 --> 00:18:37,930
@@ -2284,11 +2284,11 @@
 
 572
 00:18:42,530 --> 00:18:43,030
-[S20] R.
+[S20] r.
 
 573
 00:18:43,430 --> 00:18:45,250
-[S20] Dan tebal dindingnya DX.
+[S20] Dan tebal dindingnya dx.
 
 574
 00:18:46,010 --> 00:18:46,730
@@ -2296,7 +2296,7 @@
 
 575
 00:18:47,090 --> 00:18:48,130
-[S20] tinggi dindingnya H.
+[S20] tinggi dindingnya h.
 
 576
 00:18:48,970 --> 00:18:51,790
@@ -2368,7 +2368,7 @@
 
 593
 00:19:22,890 --> 00:19:24,590
-[S21] Lingkaran itu berjari-jari R.
+[S21] Lingkaran itu berjari-jari r.
 
 594
 00:19:25,090 --> 00:19:25,890
@@ -2400,7 +2400,7 @@
 
 601
 00:19:36,650 --> 00:19:38,890
-[S21] tipis mirip sebuah balak pipih.
+[S21] tipis mirip sebuah balok pipih.
 
 602
 00:19:40,090 --> 00:19:42,070
@@ -2416,7 +2416,7 @@
 
 605
 00:19:46,830 --> 00:19:47,450
-[S22] -jari R.
+[S22] -jari r.
 
 606
 00:19:47,770 --> 00:19:50,030
@@ -2424,7 +2424,7 @@
 
 607
 00:19:50,330 --> 00:19:51,690
-[S22] yaitu 2PR.
+[S22] yaitu 2πr.
 
 608
 00:19:52,130 --> 00:19:52,930
@@ -2436,7 +2436,7 @@
 
 610
 00:19:54,250 --> 00:19:57,110
-[S22] Jadi panjang lembaran sama dengan 2PR.
+[S22] Jadi panjang lembaran sama dengan 2πr.
 
 611
 00:19:57,890 --> 00:20:00,070
@@ -2444,7 +2444,7 @@
 
 612
 00:20:00,310 --> 00:20:01,030
-[S22] tetap H.
+[S22] tetap h.
 
 613
 00:20:01,490 --> 00:20:03,730
@@ -2452,7 +2452,7 @@
 
 614
 00:20:04,070 --> 00:20:04,410
-[S22] DX.
+[S22] dx.
 
 615
 00:20:05,410 --> 00:20:08,150
@@ -2468,11 +2468,11 @@
 
 618
 00:20:11,230 --> 00:20:14,210
-[S22] DV sama dengan 2PR dikali H
+[S22] dV sama dengan 2πr dikali h
 
 619
 00:20:14,210 --> 00:20:14,910
-[S22] dikali DX.
+[S22] dikali dx.
 
 620
 00:20:15,630 --> 00:20:16,910
@@ -2504,23 +2504,23 @@
 
 627
 00:20:27,610 --> 00:20:29,930
-[S22] R luar quadrat dikurangi R dalam
+[S22] r luar kuadrat dikurangi r dalam
 
 628
 00:20:29,930 --> 00:20:31,190
-[S22] quadrat dikali H.
+[S22] kuadrat dikali h.
 
 629
 00:20:31,190 --> 00:20:34,930
-[S22] Faktorkan selisih quadratnya menjadi R luar
+[S22] Faktorkan selisih kuadratnya menjadi r luar
 
 630
 00:20:34,930 --> 00:20:37,170
-[S22] tambah R dalam dikali R luar
+[S22] tambah r dalam dikali r luar
 
 631
 00:20:37,170 --> 00:20:38,250
-[S22] kurang R dalam.
+[S22] kurang r dalam.
 
 632
 00:20:38,610 --> 00:20:39,310
@@ -2528,11 +2528,11 @@
 
 633
 00:20:39,350 --> 00:20:41,710
-[S22] misalkan R adalah rata-rata keduanya.
+[S22] misalkan r adalah rata-rata keduanya.
 
 634
 00:20:42,070 --> 00:20:45,410
-[S22] Maka jumlahnya 2R dan selisihnya tebal
+[S22] Maka jumlahnya 2r dan selisihnya tebal
 
 635
 00:20:45,410 --> 00:20:45,750
@@ -2540,15 +2540,15 @@
 
 636
 00:20:46,010 --> 00:20:46,210
-[S22] DX.
+[S22] dx.
 
 637
 00:20:47,330 --> 00:20:50,550
-[S22] Hasilnya tepat 2PR dikali H dikali
+[S22] Hasilnya tepat 2πr dikali h dikali
 
 638
 00:20:50,550 --> 00:20:51,030
-[S22] DX.
+[S22] dx.
 
 639
 00:20:51,430 --> 00:20:53,590
@@ -2560,7 +2560,7 @@
 
 641
 00:20:54,190 --> 00:20:56,330
-[S22] Asalkan R diukur sampai ke tengah
+[S22] Asalkan r diukur sampai ke tengah
 
 642
 00:20:56,330 --> 00:20:56,570
@@ -2572,11 +2572,11 @@
 
 644
 00:21:00,630 --> 00:21:02,470
-[S23] Jadi jarinya X,
+[S23] Jadi jari-jarinya x,
 
 645
 00:21:02,810 --> 00:21:05,510
-[S23] tingginya 2X quadrat dikurangi X pangka
+[S23] tingginya 2x kuadrat dikurangi x pangkat
 
 646
 00:21:05,510 --> 00:21:05,890
@@ -2584,23 +2584,23 @@
 
 647
 00:21:06,350 --> 00:21:07,330
-[S23] tebalnya DX.
+[S23] tebalnya dx.
 
 648
 00:21:08,110 --> 00:21:10,830
-[S23] Volume satu kulit menjadi DV sama
+[S23] Volume satu kulit menjadi dV sama
 
 649
 00:21:10,830 --> 00:21:14,550
-[S23] dengan 2PX dikali 2X quadrat dikurangi
+[S23] dengan 2πx dikali 2x kuadrat dikurangi
 
 650
 00:21:14,550 --> 00:21:15,490
-[S23] X pangka 3,
+[S23] x pangkat 3,
 
 651
 00:21:15,870 --> 00:21:16,290
-[S23] DX.
+[S23] dx.
 
 652
 00:21:17,130 --> 00:21:18,450
@@ -2608,7 +2608,7 @@
 
 653
 00:21:18,570 --> 00:21:20,730
-[S23] mulai dari yang paling dalam DX
+[S23] mulai dari yang paling dalam x
 
 654
 00:21:20,730 --> 00:21:22,850
@@ -2616,7 +2616,7 @@
 
 655
 00:21:22,850 --> 00:21:24,430
-[S23] luar DX sama dengan 2.
+[S23] luar x sama dengan 2.
 
 656
 00:21:25,150 --> 00:21:26,730
@@ -2668,15 +2668,15 @@
 
 668
 00:21:43,710 --> 00:21:47,270
-[S23] 2PX dikali 2X quadrat dikurangi X
+[S23] 2πx dikali 2x kuadrat dikurangi x
 
 669
 00:21:47,270 --> 00:21:47,890
-[S23] pangka 3,
+[S23] pangkat 3,
 
 670
 00:21:48,170 --> 00:21:48,570
-[S23] DX.
+[S23] dx.
 
 671
 00:21:49,430 --> 00:21:50,410
@@ -2684,15 +2684,15 @@
 
 672
 00:21:50,770 --> 00:21:53,170
-[S23] V sama dengan integral dari A
+[S23] V sama dengan integral dari a
 
 673
 00:21:53,170 --> 00:21:53,770
-[S23] sampai B,
+[S23] sampai b,
 
 674
 00:21:54,090 --> 00:21:57,950
-[S23] 2PX FX DX dengan A tidak
+[S23] 2πx f(x) dx dengan a tidak
 
 675
 00:21:57,950 --> 00:21:58,450
@@ -2700,15 +2700,15 @@
 
 676
 00:21:58,770 --> 00:22:00,310
-[S23] 2PX itu keliling,
+[S23] 2πx itu keliling,
 
 677
 00:22:00,670 --> 00:22:03,010
-[S23] FX tinggi dan DX tebal.
+[S23] f(x) tinggi dan dx tebal.
 
 678
 00:22:04,410 --> 00:22:05,810
-[S24] Itahitung pelan-pelan.
+[S24] Kita hitung pelan-pelan.
 
 679
 00:22:06,190 --> 00:22:06,710
@@ -2716,7 +2716,7 @@
 
 680
 00:22:07,190 --> 00:22:09,890
-[S24] keluarkan konstanta 2P dari integral.
+[S24] keluarkan konstanta 2π dari integral.
 
 681
 00:22:10,810 --> 00:22:11,650
@@ -2724,23 +2724,23 @@
 
 682
 00:22:11,730 --> 00:22:13,330
-[S24] kalikan X ke dalam korung.
+[S24] kalikan x ke dalam kurung.
 
 683
 00:22:13,750 --> 00:22:16,870
-[S24] X kali 2X quadrat menjadi 2X
+[S24] x kali 2x kuadrat menjadi 2x
 
 684
 00:22:16,870 --> 00:22:17,410
-[S24] pangka 3.
+[S24] pangkat 3.
 
 685
 00:22:17,410 --> 00:22:20,250
-[S24] X kali X pangka 3 menjadi
+[S24] x kali x pangkat 3 menjadi
 
 686
 00:22:20,250 --> 00:22:21,570
-[S24] X pangkat 4.
+[S24] x pangkat 4.
 
 687
 00:22:22,630 --> 00:22:23,430
@@ -2748,7 +2748,7 @@
 
 688
 00:22:23,510 --> 00:22:26,630
-[S24] integralnya 2P kali integral 0 sampai
+[S24] integralnya 2π kali integral 0 sampai
 
 689
 00:22:26,630 --> 00:22:26,970
@@ -2756,15 +2756,15 @@
 
 690
 00:22:27,330 --> 00:22:29,970
-[S24] 2X pangka 3 dikurangi X pangkat
+[S24] 2x pangkat 3 dikurangi x pangkat
 
 691
 00:22:29,970 --> 00:22:30,670
-[S24] 4 DX.
+[S24] 4 dx.
 
 692
 00:22:31,510 --> 00:22:35,070
-[S24] Antiturunan 2X pangka 3 adalah 2X
+[S24] Antiturunan 2x pangkat 3 adalah 2x
 
 693
 00:22:35,070 --> 00:22:36,370
@@ -2772,7 +2772,7 @@
 
 694
 00:22:36,810 --> 00:22:39,670
-[S24] Disederhanakan menjadi X pangkat 4 per
+[S24] Disederhanakan menjadi x pangkat 4 per
 
 695
 00:22:39,670 --> 00:22:39,950
@@ -2780,7 +2780,7 @@
 
 696
 00:22:40,650 --> 00:22:43,490
-[S24] Antiturunan X pangkat 4 adalah X
+[S24] Antiturunan x pangkat 4 adalah x
 
 697
 00:22:43,490 --> 00:22:44,830
@@ -2792,11 +2792,11 @@
 
 699
 00:22:46,050 --> 00:22:48,590
-[S24] V sama dengan 2P dikali X
+[S24] V sama dengan 2π dikali x
 
 700
 00:22:48,590 --> 00:22:51,270
-[S24] pangkat 4 per 2 dikurangi X
+[S24] pangkat 4 per 2 dikurangi x
 
 701
 00:22:51,270 --> 00:22:53,370
@@ -2808,7 +2808,7 @@
 
 703
 00:22:54,730 --> 00:22:56,670
-[S24] Masukkan X sama dengan 2.
+[S24] Masukkan x sama dengan 2.
 
 704
 00:22:57,150 --> 00:22:58,890
@@ -2848,11 +2848,11 @@
 
 713
 00:23:18,950 --> 00:23:21,650
-[S24] 2P dikali 8 per 5 hasilnya
+[S24] 2π dikali 8 per 5 hasilnya
 
 714
 00:23:21,650 --> 00:23:23,050
-[S24] 16P per 5.
+[S24] 16π per 5.
 
 715
 00:23:23,510 --> 00:23:24,490
@@ -2892,7 +2892,7 @@
 
 724
 00:23:43,290 --> 00:23:45,150
-[S24] Kalau sumbu putarnya sumbu X,
+[S24] Kalau sumbu putarnya sumbu x,
 
 725
 00:23:45,410 --> 00:23:46,190
@@ -2900,23 +2900,23 @@
 
 726
 00:23:46,550 --> 00:23:47,910
-[S24] Jari-jarinya Y.
+[S24] Jari-jarinya y.
 
 727
 00:23:48,290 --> 00:23:49,490
-[S24] Tingginya G,
+[S24] Tingginya g,
 
 728
 00:23:49,890 --> 00:23:49,970
-[S24] Y.
+[S24] y.
 
 729
 00:23:50,330 --> 00:23:51,530
-[S24] Dan tebalnya D,
+[S24] Dan tebalnya d,
 
 730
 00:23:51,870 --> 00:23:51,950
-[S24] Y.
+[S24] y.
 
 731
 00:23:54,470 --> 00:23:56,450
@@ -2940,7 +2940,7 @@
 
 736
 00:24:05,310 --> 00:24:06,190
-[S25] Pada chakram,
+[S25] Pada cakram,
 
 737
 00:24:06,610 --> 00:24:07,910
@@ -2972,7 +2972,7 @@
 
 744
 00:24:20,950 --> 00:24:22,430
-[S25] Hasilnya chakram penuh,
+[S25] Hasilnya cakram penuh,
 
 745
 00:24:22,730 --> 00:24:24,510
@@ -2984,7 +2984,7 @@
 
 747
 00:24:26,450 --> 00:24:28,090
-[S25] bendanya chakram padat.
+[S25] bendanya cakram padat.
 
 748
 00:24:28,450 --> 00:24:30,130
@@ -3012,15 +3012,15 @@
 
 754
 00:24:39,150 --> 00:24:42,970
-[S25] Chakram P r² di kali tebal.
+[S25] Cakram π r² dikali tebal.
 
 755
 00:24:43,450 --> 00:24:47,210
-[S25] Cincin P r² besar dikurangi r²
+[S25] Cincin π R² besar dikurangi π r²
 
 756
 00:24:47,210 --> 00:24:48,470
-[S25] kecil di kali tebal.
+[S25] kecil dikali tebal.
 
 757
 00:24:49,110 --> 00:24:49,770
@@ -3028,7 +3028,7 @@
 
 758
 00:24:49,970 --> 00:24:51,950
-[S25] keliling di kali tinggi di kali
+[S25] keliling dikali tinggi dikali
 
 759
 00:24:51,950 --> 00:24:52,310
@@ -3036,7 +3036,7 @@
 
 760
 00:24:53,310 --> 00:24:55,750
-[S26] Mau pake dx atau deye?
+[S26] Mau pakai dx atau dy?
 
 761
 00:24:56,050 --> 00:24:58,010
@@ -3048,11 +3048,11 @@
 
 763
 00:25:00,150 --> 00:25:01,870
-[S26] chakram dan cincin memakai dx.
+[S26] cakram dan cincin memakai dx.
 
 764
 00:25:02,250 --> 00:25:04,110
-[S26] Sedangkan kulit tabung memakai deye.
+[S26] Sedangkan kulit tabung memakai dy.
 
 765
 00:25:04,490 --> 00:25:05,790
@@ -3064,7 +3064,7 @@
 
 767
 00:25:06,530 --> 00:25:08,730
-[S26] Chakram dan cincin memakai deye.
+[S26] Cakram dan cincin memakai dy.
 
 768
 00:25:08,970 --> 00:25:10,310
@@ -3072,7 +3072,7 @@
 
 769
 00:25:11,270 --> 00:25:12,470
-[S26] Cara memilih metodonya.
+[S26] Cara memilih metodenya.
 
 770
 00:25:12,870 --> 00:25:13,450
@@ -3100,7 +3100,7 @@
 
 776
 00:25:22,370 --> 00:25:22,930
-[S26] pake chakram.
+[S26] pakai cakram.
 
 777
 00:25:23,290 --> 00:25:23,950
@@ -3108,7 +3108,7 @@
 
 778
 00:25:24,250 --> 00:25:24,790
-[S26] pake cincin.
+[S26] pakai cincin.
 
 779
 00:25:25,310 --> 00:25:27,090
@@ -3140,7 +3140,7 @@
 
 786
 00:25:37,210 --> 00:25:37,430
-[S26] ye,
+[S26] y,
 
 787
 00:25:37,710 --> 00:25:39,250
@@ -3184,19 +3184,19 @@
 
 797
 00:25:56,810 --> 00:25:57,790
-[S27] Metode chakram,
+[S27] Metode cakram,
 
 798
 00:25:58,150 --> 00:26:00,450
-[S27] luas lingkaran di kali tebal.
+[S27] luas lingkaran dikali tebal.
 
 799
 00:26:00,450 --> 00:26:03,990
-[S27] V sama dengan p kali integral
+[S27] V sama dengan π kali integral
 
 800
 00:26:03,990 --> 00:26:06,830
-[S27] fx² dx.
+[S27] f(x)² dx.
 
 801
 00:26:07,450 --> 00:26:08,550
@@ -3212,11 +3212,11 @@
 
 804
 00:26:12,770 --> 00:26:15,250
-[S27] V sama dengan p kali integral
+[S27] V sama dengan π kali integral
 
 805
 00:26:15,250 --> 00:26:19,150
-[S27] r² dikurangi r² dx.
+[S27] R(x)² dikurangi r(x)² dx.
 
 806
 00:26:20,010 --> 00:26:21,210
@@ -3224,7 +3224,7 @@
 
 807
 00:26:21,530 --> 00:26:23,570
-[S27] keliling di kali tinggi di kali
+[S27] keliling dikali tinggi dikali
 
 808
 00:26:23,570 --> 00:26:23,930
@@ -3232,11 +3232,11 @@
 
 809
 00:26:24,270 --> 00:26:27,370
-[S27] V sama dengan integral dua px
+[S27] V sama dengan integral dua πx
 
 810
 00:26:27,370 --> 00:26:29,170
-[S27] fx dx.
+[S27] f(x) dx.
 
 811
 00:26:29,170 --> 00:26:31,410
@@ -3276,7 +3276,7 @@
 
 820
 00:26:44,390 --> 00:26:47,130
-[S28] kenapa luas cincin pi kali r²
+[S28] kenapa luas cincin pi kali R²
 
 821
 00:26:47,130 --> 00:26:48,230
@@ -3284,7 +3284,7 @@
 
 822
 00:26:48,650 --> 00:26:50,990
-[S28] Bukan pi kali r kurang r
+[S28] Bukan pi kali R kurang r
 
 823
 00:26:50,990 --> 00:26:51,670
@@ -3320,7 +3320,7 @@
 
 831
 00:27:05,670 --> 00:27:06,310
-[S28] Pake cakram,
+[S28] Pakai cakram,
 
 832
 00:27:06,750 --> 00:27:09,230
@@ -3336,7 +3336,7 @@
 
 835
 00:27:12,070 --> 00:27:13,210
-[S28] Bendahnya sebuah kerucut.
+[S28] Bendanya sebuah kerucut.
 
 836
 00:27:13,730 --> 00:27:14,190
@@ -3352,7 +3352,7 @@
 
 839
 00:27:18,010 --> 00:27:19,290
-[S28] fx dan dx?
+[S28] f(x) dan dx?
 
 840
 00:27:20,150 --> 00:27:20,610
@@ -3368,7 +3368,7 @@
 
 843
 00:27:23,690 --> 00:27:25,930
-[S28] daerah diantara y sama dengan x
+[S28] daerah di antara y sama dengan x
 
 844
 00:27:25,930 --> 00:27:28,530
@@ -3384,7 +3384,7 @@
 
 847
 00:27:31,390 --> 00:27:33,170
-[S28] Pake kulit tabung dari nol sampai
+[S28] Pakai kulit tabung dari nol sampai
 
 848
 00:27:33,170 --> 00:27:33,550
@@ -3392,7 +3392,7 @@
 
 849
 00:27:34,070 --> 00:27:36,650
-[S28] Dua pi dikali sepertiga dikurangi seperampat.
+[S28] Dua pi dikali sepertiga dikurangi seperempat.
 
 850
 00:27:36,990 --> 00:27:38,330
@@ -3400,7 +3400,7 @@
 
 851
 00:27:39,130 --> 00:27:39,910
-[S28] Tentangan terakhir,
+[S28] Tantangan terakhir,
 
 852
 00:27:40,290 --> 00:27:42,710
@@ -3425,4 +3425,3 @@
 857
 00:27:49,210 --> 00:27:50,790
 [S28] Selamat belajar dan sampai jumpa.
-

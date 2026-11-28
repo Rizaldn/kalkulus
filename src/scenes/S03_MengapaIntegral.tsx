@@ -98,8 +98,8 @@ export const S03_MengapaIntegral: React.FC = () => {
   const tLetterS = c(/Lambang integral/);
   const tReadAs = c(/Jadi bacanya/);
   const tSumAll = c(/Jumlahkan semua/);
-  const tDV = c(/dV mulai dari batas A/);
-  const tB = c(/batas B/);
+  const tDV = c(/dV mulai dari batas a/);
+  const tB = c(/batas b/);
   const tRecipe = c(/Ingat satu resep/);
   const tFirst = c(/^Pertama/);
   const tSecond = c(/^Kedua/);
