@@ -7,7 +7,9 @@
     "timing": "node scripts/generate-timing.mjs",
     "build": "remotion render src/index.ts Video out/video.mp4",
     "build:intro": "remotion render src/index.ts Intro out/intro.mp4",
-    "test": "tsc --noEmit"
+    "test": "tsc --noEmit && node scripts/cek-scene.mjs",
+    "cek": "node scripts/cek-scene.mjs",
+    "frame": "node scripts/frame.mjs"
   },
   "dependencies": {
     "react": "^18.2.0",

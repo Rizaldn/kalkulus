@@ -68,6 +68,7 @@ export const S01_HookJudul: React.FC = () => {
   const struckWords = ramp(frame, tNotMemorize + 6, tNotMemorize + 26);
 
   return (
+    <>
     <svg width="1920" height="1080" viewBox="0 0 1920 1080">
       <rect width="1920" height="1080" fill={WARNA.latar} />
 
@@ -210,7 +211,9 @@ export const S01_HookJudul: React.FC = () => {
         tetapi paham asal-usulnya
       </PanelLine>
 
-      {/* SFX */}
+    </svg>
+
+    {/* SFX di luar <svg>: elemen <audio> harus ada di namespace HTML */}
       {BENDA.map((b) => (
         <Sfx key={`sfx-${b.key}`} name="pop" at={cueFrame(ID, b.pat)} />
       ))}
@@ -220,6 +223,6 @@ export const S01_HookJudul: React.FC = () => {
       <Sfx name="click" at={tIntegral} />
       <Sfx name="click" at={tNotMemorize + 6} />
       <Sfx name="pop" at={tUnderstand} />
-    </svg>
+    </>
   );
 };

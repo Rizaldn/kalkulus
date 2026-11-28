@@ -94,6 +94,7 @@ export const S04_PetaTigaMetode: React.FC = () => {
   const allEqual = frame >= tOneByOne;
 
   return (
+    <>
     <svg width="1920" height="1080" viewBox="0 0 1920 1080">
       <rect width="1920" height="1080" fill={WARNA.latar} />
 
@@ -148,7 +149,9 @@ export const S04_PetaTigaMetode: React.FC = () => {
         kita bahas satu per satu
       </PanelLine>
 
-      {/* ====== SFX ====== */}
+    </svg>
+
+    {/* SFX di luar <svg>: elemen <audio> harus ada di namespace HTML */}
       <Sfx name="pop" at={tShapes} />
       <Sfx name="click" at={tThree} />
       {tAct.map((t, i) => (
@@ -158,6 +161,6 @@ export const S04_PetaTigaMetode: React.FC = () => {
         <Sfx key={`desc-${i}`} name="click" at={t} />
       ))}
       <Sfx name="chime" at={tOneByOne} />
-    </svg>
+    </>
   );
 };

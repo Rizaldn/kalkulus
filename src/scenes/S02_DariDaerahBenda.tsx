@@ -106,6 +106,7 @@ export const S02_DariDaerahBenda: React.FC = () => {
   const cutRy = f(cutX) * SY;
 
   return (
+    <>
     <svg width="1920" height="1080" viewBox="0 0 1920 1080">
       <rect width="1920" height="1080" fill={WARNA.latar} />
       <SceneTitle id={ID} frame={frame} />
@@ -341,7 +342,9 @@ export const S02_DariDaerahBenda: React.FC = () => {
         jari-jari = f(x)
       </PanelLine>
 
-      {/* ====== SFX ====== */}
+    </svg>
+
+    {/* SFX di luar <svg>: elemen <audio> harus ada di namespace HTML */}
       <Sfx name="click" at={tAxisX} />
       <Sfx name="pop" at={tLabelX} />
       <Sfx name="click" at={tAxisY} />
@@ -357,6 +360,6 @@ export const S02_DariDaerahBenda: React.FC = () => {
       <Sfx name="pop" at={tPoint} />
       <Sfx name="click" at={tRadius} />
       <Sfx name="pop" at={tSection} />
-    </svg>
+    </>
   );
 };
