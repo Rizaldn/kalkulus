@@ -70,7 +70,7 @@ export const washerPolys = (p: WasherBodyProps): { inner: Poly[]; cuts: Poly[]; 
       }
     }
   };
-  surface(rIn, -1, p.colIn, inner);
+  if (rIn(x0) + rIn(x1) + rIn((x0 + x1) / 2) > 1e-6) surface(rIn, -1, p.colIn, inner);
   surface(rOut, 1, p.colOut, outer);
 
   // bidang potong di θ = th0 dan θ = th1 (hanya bila bukan putaran penuh)
